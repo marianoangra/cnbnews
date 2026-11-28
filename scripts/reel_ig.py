@@ -180,8 +180,37 @@ def numeros(t):
     return set(re.findall(r"\d+(?:[.,]\d+)*", t))
 
 
+MESES = {m: k for k, m in enumerate(["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro",
+                                     "outubro", "novembro", "dezembro"], 1)}
+
+
+def datas(t, hoje):
+    """Datas citadas no texto (27/11, 7 de dezembro), no ano corrente; virada de ano: mês < mês atual - 6 = ano que vem."""
+    out = []
+    for d, m, a in re.findall(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{4}))?\b", t):
+        out.append((int(d), int(m), a))
+    for d, m, a in re.findall(r"\b(\d{1,2})o? de (" + "|".join(MESES) + r")(?: de (\d{4}))?\b", sem_acento(t)):
+        out.append((int(d), MESES[m], a))
+    res = []
+    for d, m, a in out:
+        try:
+            ano = int(a) if a else hoje.year + (1 if m < hoje.month - 6 else 0)
+            res.append(datetime.date(ano, m, d))
+        except ValueError:
+            pass
+    return res
+
+
+def data_vencida(roteiro, hoje):
+    """True se o roteiro só cita datas que já passaram (evento de ontem não vira reel)."""
+    ds = datas(roteiro, hoje)
+    return bool(ds) and max(ds) < hoje
+
+
 def checar(roteiro, fonte_txt):
     alertas = []
+    if re.search(r"\b(hoje|amanh[aã]|ontem|nesta (segunda|ter[cç]a|quarta|quinta|sexta)|neste (s[aá]bado|domingo))\b", roteiro, re.I):
+        alertas.append("fala em 'hoje/amanhã/neste dia': confira se ainda vale quando o reel sair")
     fora = sorted(numeros(roteiro) - numeros(fonte_txt))
     if fora:
         alertas.append("número que não está na matéria: " + ", ".join(fora))
@@ -228,6 +257,10 @@ def propor(n, seco):
             print(f"[reel] roteiro vazio: {i['t'][:60]}")
             continue
         roteiro = f"{gancho} {corpo_r} {CTA}"
+        if data_vencida(gancho + " " + corpo_r + " " + i["t"], agora().date()):
+            print(f"[reel] data já passou, fora: {i['t'][:70]}")
+            ja[i["u"]] = agora().strftime("%Y-%m-%d")
+            continue
         f = C.foto_de(i)
         fonte_txt = " ".join([i["t"], i.get("d", ""), corpo])
         alertas = checar(gancho + " " + corpo_r, fonte_txt)
