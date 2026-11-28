@@ -13,6 +13,7 @@ import dotenv from 'dotenv';
 import { CANAL_LIVE_PADRAO, criarVigiaAoVivo } from './aovivo.ts';
 import { lerItem, listarFila, moverParaSite, recusar, type Raizes } from './fila.ts';
 import { dispararAlerta, listarUrgentes, registrarDecisao } from './urgentes.ts';
+import { decidirReel, listarReels } from './reels.ts';
 import { audiencia } from './audiencia.ts';
 import { painel } from './painel.ts';
 
@@ -215,6 +216,15 @@ export function criarServidor(token: string) {
         registrarDecisao(raizes, arquivo, { acao: 'enviado', em: new Date().toISOString(), enviados: r.enviados ?? 0 });
         console.log(`[admin] alerta urgente enviado: ${u.titulo} (${r.enviados ?? 0})`);
         return json(res, 200, { ok: true, enviados: r.enviados ?? 0, pulado: r.pulado });
+      }
+      if (req.method === 'GET' && rota === '/api/reels') return json(res, 200, { itens: listarReels(raizes) });
+      if (req.method === 'POST' && rota === '/api/reel') {
+        const b = await corpoJson(req);
+        const acao = b.acao === 'recusar' ? 'recusar' : b.acao === 'aprovar' ? 'aprovar' : null;
+        if (!acao) return json(res, 400, { erro: 'ação inválida' });
+        const p = decidirReel(raizes, String(b.id ?? ''), { acao, manchete: b.manchete, roteiro: b.roteiro, legenda: b.legenda, motivo: b.motivo }, new Date().toISOString());
+        console.log(`[admin] reel ${acao}: ${p.id}`);
+        return json(res, 200, { ok: true, item: p });
       }
       if (req.method === 'POST' && rota === '/api/recusar') {
         const b = await corpoJson(req);

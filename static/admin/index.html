@@ -151,6 +151,19 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
 #wa-texto{width:100%;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px;font-family:var(--f-mono);font-size:.82rem;resize:vertical}
 .wa-acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.wa-acoes a.btn{text-decoration:none;color:inherit}
 @media (max-width:760px){.wa{grid-template-columns:minmax(0,1fr)}}
+.reels{display:grid;gap:14px;margin-top:16px}
+.reel{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.reel .capa{width:150px;aspect-ratio:9/16;border-radius:8px;background:#181a20 center/cover no-repeat;position:relative;overflow:hidden}
+.reel .capa span{position:absolute;left:8px;right:8px;bottom:30%;background:#fff;color:#0c0d10;border-left:4px solid var(--red);font:700 .68rem/1.25 var(--f-head);padding:5px 6px}
+.reel h3{font-family:var(--f-head);font-size:1.1rem;line-height:1.25;margin:2px 0 6px}
+.reel label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+.reel textarea,.reel input[type=text]{width:100%;min-height:0;border:1px solid var(--rule);border-radius:8px;padding:9px 11px;background:var(--bg);font-family:var(--f-head);font-size:.95rem;line-height:1.45;resize:vertical}
+.reel .leg{font-family:var(--f-mono);font-size:.8rem}
+.reel .dur{font-size:.78rem;color:var(--muted);margin-top:3px}
+.reel .est{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:var(--rule);color:var(--ink-2)}
+.reel .est.postado{background:#dcfce7;color:#166534}.reel .est.erro{background:#fee2e2;color:#991b1b}.reel .est.andando{background:color-mix(in srgb,var(--warn) 25%,transparent)}
+.reel .acoes{padding:12px 0 0;border:0}
+@media (max-width:760px){.reel{grid-template-columns:minmax(0,1fr)}.reel .capa{width:120px}}
 </style>
 </head>
 <body>
@@ -234,6 +247,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     if (!estado.painel) app.innerHTML = '<p class="carregando">Falando com a rig…</p>';
     api("/api/audiencia").then(function (a) { estado.audiencia = a; if (estado.painel) render(); }, function () {});
     var urg = api("/api/urgentes").then(function (x) { return x.itens || []; }, function () { return []; });
+    reelsCarregar();
     return Promise.all([api("/api/painel"), api("/api/fila"), urg]).then(function (r) {
       estado.painel = r[0]; estado.fila = r[1].itens || []; estado.urgentes = r[2];
       estado.atualizadoEm = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }); render();
@@ -250,7 +264,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     app.innerHTML =
       '<header class="top"><div class="wrap"><div class="marca"><span class="badge">CNB</span><b>Redação</b><small>empresa de uma pessoa só</small></div>' +
       '<nav class="abas" role="tablist">' +
-      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") +
+      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
       '<main class="wrap"><div class="kpis">' +
       kpi("no site agora", (estado.audiencia && estado.audiencia.agora != null) ? estado.audiencia.agora : "–") + kpi("agentes ON", contaOn().on + " de " + contaOn().total) + kpi("publicadas hoje", r.publicadasHoje) + kpi("na sua fila", r.naFila, true) + kpi("setores", r.setores) +
@@ -258,7 +272,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     document.querySelectorAll("nav.abas button").forEach(function (b) { b.onclick = function () { estado.aba = b.dataset.aba; render(); }; });
     document.getElementById("sair").onclick = function () { salvarToken(""); estado.painel = null; telaLogin(); };
     var c = document.getElementById("conteudo");
-    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else c.innerHTML = htmlNumeros();
+    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else c.innerHTML = htmlNumeros();
     ligar();
   }
   function aba(id, rotulo) { return '<button role="tab" data-aba="' + id + '" aria-selected="' + (estado.aba === id) + '">' + rotulo + "</button>"; }
@@ -577,8 +591,75 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(feito, manual); else manual();
   }
 
+  // ---------- Reels do Instagram (scripts/reel_ig.py na rig) ----------
+  // O robô propõe pauta + roteiro de manhã; aqui o Rafael edita e aprova. Só depois da aprovação a rig grava a
+  // narração com a voz dele (HeyGen), monta o vídeo e posta no @cnbnewstv. O que ele digita fica em estado.reelEd,
+  // para a atualização automática não apagar a edição.
+  var REEL_ANDANDO = ["aprovado", "gravando", "montando", "pronto", "postando"];
+  var REEL_ROTULO = { proposta: "proposta", aprovado: "na fila", gravando: "gravando voz", montando: "montando", pronto: "montado", postando: "postando", postado: "postado", erro: "erro", recusado: "recusado" };
+  function reelsPendentes() { return (estado.reels || []).filter(function (r) { return r.estado === "proposta"; }).length; }
+  function reelsCarregar() {
+    return api("/api/reels").then(function (x) {
+      estado.reels = x.itens || [];
+      var digitando = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.reel;
+      if (estado.painel && !digitando && (estado.aba === "reels" || !estado.reelsVistos)) { estado.reelsVistos = true; render(); }
+      clearTimeout(estado.reelTimer);
+      if (estado.reels.some(function (r) { return REEL_ANDANDO.indexOf(r.estado) > -1; })) estado.reelTimer = setTimeout(reelsCarregar, 15000);
+    }, function () {});
+  }
+  function reelEd(r) { estado.reelEd = estado.reelEd || {}; return estado.reelEd[r.id] || (estado.reelEd[r.id] = { manchete: r.manchete, roteiro: r.roteiro, legenda: r.legenda }); }
+  function reelSeg(t) { return Math.round(String(t).replace(/\s+/g, " ").length / 18.5); }
+  function htmlReels() {
+    var l = estado.reels;
+    if (!l) return '<div class="vazio" style="margin-top:16px">Carregando…</div>';
+    var topo = '<p class="sub" style="margin-top:16px">O robô propõe até 3 pautas de serviço por dia (7h30). Edite o roteiro e aprove só o que estiver certo: ' +
+      "a rig grava com a <b>sua voz</b>, monta o vídeo e posta no @cnbnewstv em uns 5 minutos. Custa ~US$ 0,30 por reel no HeyGen; proposta recusada não custa nada.</p>";
+    if (!l.length) return topo + '<div class="vazio">Nenhum reel proposto ainda. O robô roda todo dia às 7h30.</div>';
+    return topo + '<div class="reels">' + l.map(function (r) {
+      var e = reelEd(r), dec = r.estado === "proposta" || r.estado === "erro";
+      var capa = '<div class="capa" style="background-image:url(' + (r.foto ? "https://news.cnbmobile.com" + esc(r.foto) : "") + ')"><span>' + esc(e.manchete) + "</span></div>";
+      var cls = r.estado === "postado" ? "postado" : r.estado === "erro" ? "erro" : REEL_ANDANDO.indexOf(r.estado) > -1 ? "andando" : "";
+      var cab = '<div class="meta"><span class="est ' + cls + '">' + esc(REEL_ROTULO[r.estado] || r.estado) + "</span> <span class=\"tipo\">" + esc(r.chip) + "</span></div>" +
+        '<h3><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.titulo) + "</a></h3>" +
+        (r.fonte ? '<p class="sub" style="margin:0">Fonte: ' + (r.fonte_url ? '<a href="' + esc(r.fonte_url) + '" target="_blank" rel="noopener">' + esc(r.fonte) + "</a>" : esc(r.fonte)) + "</p>" : "") +
+        (r.msg ? '<p class="sub" style="margin:4px 0 0">' + esc(r.msg) + "</p>" : "") +
+        (r.alertas && r.alertas.length && dec ? '<div class="tags" style="margin-top:6px">' + r.alertas.map(function (a) { return "<span>" + esc(a) + "</span>"; }).join("") + "</div>" : "");
+      if (!dec) return '<div class="reel">' + capa + "<div>" + cab + '<label>Roteiro</label><p style="margin:0">' + esc(r.roteiro) + "</p></div></div>";
+      var conf = estado.reelConfirma === r.id;
+      return '<div class="reel">' + capa + "<div>" + cab +
+        '<label for="rm-' + r.id + '">Manchete na tela</label><input type="text" maxlength="90" id="rm-' + r.id + '" data-reel="' + r.id + '" data-campo="manchete" value="' + esc(e.manchete) + '">' +
+        '<label for="rr-' + r.id + '">Roteiro (o que a sua voz vai falar)</label><textarea rows="6" id="rr-' + r.id + '" data-reel="' + r.id + '" data-campo="roteiro">' + esc(e.roteiro) + "</textarea>" +
+        '<div class="dur" id="rd-' + r.id + '">~' + reelSeg(e.roteiro) + " s de fala · confira números, datas e nomes na matéria</div>" +
+        '<label for="rl-' + r.id + '">Legenda do post</label><textarea class="leg" rows="7" id="rl-' + r.id + '" data-reel="' + r.id + '" data-campo="legenda">' + esc(e.legenda) + "</textarea>" +
+        '<div class="acoes">' + (conf
+          ? '<b>Gravar com a sua voz e postar no @cnbnewstv?</b><button class="btn ok" type="button" data-reel-sim="' + r.id + '">Sim, postar</button><button class="btn" type="button" data-reel-nao>Voltar</button>'
+          : '<button class="btn ok" type="button" data-reel-aprovar="' + r.id + '">' + (r.estado === "erro" ? "Tentar de novo" : "Aprovar, gravar e postar") + '</button><button class="btn nao" type="button" data-reel-recusar="' + r.id + '">Recusar</button>') +
+        "</div></div></div>";
+    }).join("") + "</div>";
+  }
+  function reelDecidir(id, acao, botao) {
+    var e = (estado.reelEd || {})[id] || {};
+    if (botao) { botao.disabled = true; botao.textContent = acao === "aprovar" ? "Mandando…" : "Recusando…"; }
+    api("/api/reel", { id: id, acao: acao, manchete: e.manchete, roteiro: e.roteiro, legenda: e.legenda }).then(function (r) {
+      estado.reelConfirma = null;
+      estado.reels = estado.reels.map(function (x) { return x.id === id ? r.item : x; });
+      render(); reelsCarregar();
+      toast(acao === "aprovar" ? "Aprovado. A rig está gravando sua voz; o reel sai no Instagram em uns 5 minutos." : "Recusado. Não custa nada e não vai ao ar.", 8000);
+    }, function (err) { estado.reelConfirma = null; render(); toast("Não deu: " + esc(err.message), 9000); });
+  }
+
   function ligar() {
     var x;
+    document.querySelectorAll("[data-reel][data-campo]").forEach(function (c) {
+      c.oninput = function () {
+        estado.reelEd[c.dataset.reel][c.dataset.campo] = c.value;
+        if (c.dataset.campo === "roteiro") document.getElementById("rd-" + c.dataset.reel).firstChild.nodeValue = "~" + reelSeg(c.value) + " s de fala · confira números, datas e nomes na matéria";
+      };
+    });
+    document.querySelectorAll("[data-reel-aprovar]").forEach(function (b) { b.onclick = function () { estado.reelConfirma = b.dataset.reelAprovar; render(); }; });
+    document.querySelectorAll("[data-reel-nao]").forEach(function (b) { b.onclick = function () { estado.reelConfirma = null; render(); }; });
+    document.querySelectorAll("[data-reel-sim]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelSim, "aprovar", b); }; });
+    document.querySelectorAll("[data-reel-recusar]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelRecusar, "recusar", b); }; });
     document.querySelectorAll("[data-wa]").forEach(function (b) { b.onchange = function () { if (b.checked) estado.wa.sel[b.dataset.wa] = 1; else delete estado.wa.sel[b.dataset.wa]; render(); }; });
     if ((x = document.getElementById("wa-copiar"))) x.onclick = waCopiar;
     if ((x = document.getElementById("wa-recarregar"))) x.onclick = waCarregar;
@@ -600,7 +681,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
   }
 
   carregar();
-  setInterval(function () { if (!estado.atual && estado.aba !== "whatsapp" && document.visibilityState === "visible" && estado.painel && !estado.confirmandoLote && !estado.confirmandoAlerta && !estado.confirmandoNota) carregar(); }, 60000);
+  setInterval(function () { if (!estado.atual && estado.aba !== "whatsapp" && estado.aba !== "reels" && document.visibilityState === "visible" && estado.painel && !estado.confirmandoLote && !estado.confirmandoAlerta && !estado.confirmandoNota) carregar(); }, 60000);
 })();
 </script>
 </body>
