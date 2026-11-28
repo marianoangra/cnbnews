@@ -1,9 +1,9 @@
 """Reel de serviço diário do Instagram @cnbnewstv, narrado com a voz clonada do Rafael (HeyGen). Roda na rig.
 
-    python3 scripts/reel_ig.py propor [--n 3] [--seco]   # timer cnbnews-reel: escolhe pautas e escreve roteiros
+    python3 scripts/reel_ig.py propor [--n 1] [--seco]   # timer cnbnews-reel: escolhe a pauta do dia e escreve o roteiro
     python3 scripts/reel_ig.py aprovar <id>              # o /admin chama: grava no HeyGen, monta e posta
     python3 scripts/reel_ig.py produzir <id>             # só grava e monta (teste; não posta)
-    python3 scripts/reel_ig.py postar <id>               # só posta um reel já montado
+    python3 scripts/reel_ig.py postar <id> [--quando 2026-11-28T20:00]   # só posta (ou agenda) um reel já montado
 
 NADA vai ao ar sem o Rafael aprovar no /admin (aba Reels): é a voz dele dizendo a notícia.
 Fluxo: propor → fila-aprovacao/reels/<id>/proposta.json (estado "proposta") → Rafael edita/aprova →
@@ -379,7 +379,8 @@ def produzir(id_):
         raise
 
 
-def postar(id_):
+def postar(id_, quando=None):
+    """quando = "AAAA-MM-DDTHH:MM" no horário de Brasília (agenda no Zernio); sem ele, publica na hora."""
     e, p = env(), ler(id_)
     if p.get("post_id"):
         print("[reel] já postado:", p["post_id"])
@@ -396,12 +397,14 @@ def postar(id_):
         r = P.chamar("POST", "/posts", chave, {
             "content": p["legenda"],
             "mediaItems": [{"type": "video", "url": pre["publicUrl"]}],
-            "publishNow": True,
+            **({"scheduledFor": quando + ":00" if len(quando) == 16 else quando, "timezone": "America/Sao_Paulo"} if quando else {"publishNow": True}),
             "platforms": [{"platform": "instagram", "accountId": conta}],
         }, {"Idempotency-Key": "cnb-ig-reel-" + id_})
         post = r.get("post", r)
         p["post_id"] = post.get("_id") or post.get("id")
-        marcar(p, "postado", f"post {p['post_id']} ({post.get('status', '?')})")
+        if quando:
+            p["agendado_para"] = quando
+        marcar(p, "postado", (f"agendado para {quando.replace('T', ' às ')} (Brasília)" if quando else "publicado") + f" · post {p['post_id']} ({post.get('status', '?')})")
         return p
     except SystemExit as x:
         marcar(p, "erro", str(x)[:300])
@@ -424,14 +427,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("acao", choices=["propor", "aprovar", "produzir", "postar"])
     ap.add_argument("id", nargs="?")
-    ap.add_argument("--n", type=int, default=3)
+    ap.add_argument("--n", type=int, default=1)  # 1 por dia (pedido do Rafael, 28/11/2026)
+    ap.add_argument("--quando", help="só com postar: agenda para AAAA-MM-DDTHH:MM (Brasília)")
     ap.add_argument("--seco", action="store_true")
     a = ap.parse_args()
     if a.acao == "propor":
         return propor(a.n, a.seco)
     if not a.id:
         raise SystemExit("falta o id")
-    {"aprovar": aprovar, "produzir": produzir, "postar": postar}[a.acao](a.id)
+    if a.acao == "postar":
+        postar(a.id, a.quando)
+    else:
+        {"aprovar": aprovar, "produzir": produzir}[a.acao](a.id)
     return 0
 
 

@@ -612,7 +612,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
   function htmlReels() {
     var l = estado.reels;
     if (!l) return '<div class="vazio" style="margin-top:16px">Carregando…</div>';
-    var topo = '<p class="sub" style="margin-top:16px">O robô propõe até 3 pautas de serviço por dia (7h30). Edite o roteiro e aprove só o que estiver certo: ' +
+    var topo = '<p class="sub" style="margin-top:16px">O robô propõe 1 pauta de serviço por dia (7h30). Edite o roteiro e aprove só o que estiver certo: ' +
       "a rig grava com a <b>sua voz</b>, monta o vídeo e posta no @cnbnewstv em uns 5 minutos. Custa ~US$ 0,30 por reel no HeyGen; proposta recusada não custa nada.</p>";
     if (!l.length) return topo + '<div class="vazio">Nenhum reel proposto ainda. O robô roda todo dia às 7h30.</div>';
     return topo + '<div class="reels">' + l.map(function (r) {
