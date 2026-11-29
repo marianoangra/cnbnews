@@ -60,6 +60,7 @@ FEEDS_RESUMO = {
 
 # SEM RSS: página de listagem de notícias + padrão do caminho de uma notícia (testados em 27/11/2026).
 # Publica só link que apareceu desde a última visita (ESTADO); a 1ª visita só registra o que já existe.
+_PORTAL_SP = r"^/noticias/(?!licitacoes/)[a-z0-9-]+/[a-z0-9-]{12,}"
 PAGINAS_PREFEITURAS = {
     "sao-paulo": ("https://prefeitura.sp.gov.br/noticias", r"^/w/"),
     "brasilia": ("https://agenciabrasilia.df.gov.br/", r"^/w/"),
@@ -72,6 +73,25 @@ PAGINAS_PREFEITURAS = {
     # A página da notícia mostra "11/05/2026" perto do título em TODAS (data errada): vale só a regra do link novo.
     "pelotas": ("https://www.pelotas.com.br/listar-noticias", r"^/noticia/[a-z0-9-]{10,}", {"sem_data": True}),
     "natal": ("https://natal.rn.gov.br/noticias", r"^/news/post\d+/\d+"),
+    # +14 (29/11/2026): achadas por varredura de <cidade>.<uf>.gov.br/noticias e conferidas 6 notícias por cidade
+    # (texto completo + data). Muitas prefeituras pequenas de SP usam o mesmo portal: /noticias/<categoria> é LISTA
+    # de categoria e a notícia é /noticias/<categoria>/<slug> (por isso o 2º segmento no padrão). Licitação e edital
+    # saem pelo TITULO_FORA. Fora: Paraibuna (lista sem links), Igaratá (erro), Caçapava/Boa Vista/Francisco Beltrão/
+    # Vargem Grande Paulista/Paranaguá/São Luís (texto sai, data não).
+    "guararema": ("https://www.guararema.sp.gov.br/noticias", _PORTAL_SP),
+    "jambeiro": ("https://www.jambeiro.sp.gov.br/noticias", _PORTAL_SP),
+    "santo-antonio-do-pinhal": ("https://www.santoantoniodopinhal.sp.gov.br/noticias", _PORTAL_SP),
+    "taubate": ("https://www.taubate.sp.gov.br/noticias", _PORTAL_SP),
+    "tremembe": ("https://www.tremembe.sp.gov.br/noticias", _PORTAL_SP),
+    "lavrinhas": ("https://www.lavrinhas.sp.gov.br/noticias", _PORTAL_SP),
+    "mairipora": ("https://www.mairipora.sp.gov.br/noticias", _PORTAL_SP),
+    "cunha": ("https://www.cunha.sp.gov.br/noticias", _PORTAL_SP),
+    "embu-guacu": ("https://www.embuguacu.sp.gov.br/noticias", _PORTAL_SP),
+    "sao-luiz-do-paraitinga": ("https://www.saoluizdoparaitinga.sp.gov.br/noticias", _PORTAL_SP),
+    "porto-velho": ("https://www.portovelho.ro.gov.br/noticias", r"^/noticias/\d{4,}"),
+    "resende": ("https://resende.rj.gov.br/noticias", r"^/noticias/[a-z0-9-]{15,}"),
+    "maringa": ("https://www.maringa.pr.gov.br/noticias", r"^/noticias/[a-z0-9-]{15,}"),
+    "mogi-das-cruzes": ("https://www.mogidascruzes.sp.gov.br/noticias", r"^/noticia/[a-z0-9-]{15,}"),
     # Fora (28/11/2026): Curitiba bloqueia robôs na Akamai (403 até no robots.txt; não contornar com UA de navegador);
     # Recife (www2.recife.pe.gov.br) não responde. Essas cidades seguem só com o Google Notícias.
 }
@@ -85,7 +105,32 @@ ORGAOS = {
 }
 
 # Não é notícia para o leitor: pauta do dia para jornalistas, agenda de autoridade.
-TITULO_FORA = re.compile(r"previs[aã]o de pautas|^agenda\b|agenda (do|da) (prefeit|governad|vice)|^pauta", re.I)
+TITULO_FORA = re.compile(r"previs[aã]o de pautas|^agenda\b|agenda (do|da) (prefeit|governad|vice)|^pauta"
+                         # ato oficial não é notícia (portais pequenos misturam licitação e edital na lista de notícias)
+                         r"|^(edital|aviso de|preg[aã]o|licita|dispensa|chamamento|convoca|classifica|retifica|homologa"
+                         r"|resultado (final|preliminar)|extrato|portaria|decreto|errata|ata d)"
+                         r"|\bn[º°o]\.?\s*\d+\s*/\s*\d{4}", re.I)
+
+# "Prefeitura do Município de Maringá - Defesa Civil emite alerta" -> "Defesa Civil emite alerta"
+_PREFIXO_TITULO = re.compile(r"^\s*prefeitura (?:municipal |do munic[ií]pio )?d[aeo]s? [^-–|]{2,40}\s*[-–|]\s*", re.I)
+_PALAVRAS_VAZIAS = {"sobre", "entre", "partir", "durante", "nesta", "neste", "nessa", "desse", "dessa", "desta", "deste",
+                    "pelas", "pelos", "quando", "ainda", "segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"}
+
+
+def limpar_titulo(titulo):
+    return _PREFIXO_TITULO.sub("", titulo or "").strip()
+
+
+def titulo_bate(titulo, texto):
+    """O texto extraído é da notícia do título? Portal com barra lateral de "mais notícias" já fez o extrator
+    pegar o texto de OUTRA notícia (Cunha, 29/11/2026): o robô escreveria a matéria errada com o título certo.
+    Exige 40% das palavras do título (5+ letras) nos 6000 primeiros caracteres. Medido em 29/11/2026 com 115 notícias
+    reais: rejeitou 1 certa e barrou ~70% dos pares título/texto trocados (pega o erro grosseiro, não todos)."""
+    pal = {w for w in re.findall(r"[a-z0-9]{5,}", _n(limpar_titulo(titulo))) if w not in _PALAVRAS_VAZIAS}
+    if len(pal) < 3:
+        return True
+    inicio = _n(texto[:6000])
+    return sum(w in inicio for w in pal) / len(pal) >= 0.4
 
 ESTADO = os.environ.get("PREFEITURAS_ESTADO", ".prefeituras_vistos.json")  # fora do git (.gitignore)
 MAX_PAGINAS_POR_VISITA = 3
@@ -272,7 +317,11 @@ def pautas_html(slug, pular=None, agora=None):
         except Exception as e:
             print(f"[PREFEITURA {slug}] página falhou: {link} ({e})", flush=True)
             continue
+        titulo = limpar_titulo(titulo)
         if not titulo or TITULO_FORA.search(titulo) or len(texto) < MIN_CHARS_FONTE or not _recente(data, agora):
+            continue
+        if not titulo_bate(titulo, texto):
+            print(f"[PREFEITURA {slug}] texto não bate com o título, pulado: {link}", flush=True)
             continue
         out.append((titulo, link, texto, data or agora))
     return out
@@ -290,7 +339,7 @@ def pautas_resumo(slug, pular=None, agora=None):
         except Exception as e:
             print(f"[PREFEITURA {slug}] página falhou: {link} ({e})", flush=True)
             continue
-        if len(texto) >= MIN_CHARS_FONTE:
+        if len(texto) >= MIN_CHARS_FONTE and titulo_bate(titulo, texto):
             out.append((titulo, link, texto, data))
     return out
 
