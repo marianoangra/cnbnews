@@ -26,6 +26,7 @@
   "isBasedOn": {{ .Params.fonte_url }},
   "license": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt_BR",
   "author": [{"@type": "Organization", "name": "Redação CNB News", "url": "https://news.cnbmobile.com/"}],
+  "editor": {"@type": "Person", "name": "Rafael Mariano", "jobTitle": "Editor-chefe", "url": {{ "autor/rafael-mariano/" | absURL }}},
   "publisher": {"@type": "Organization", "name": "CNB News", "url": "https://news.cnbmobile.com/", "logo": {"@type": "ImageObject", "url": {{ "img/logo-cnb-news.png" | absURL }}, "width": 600, "height": 120}}
 }
 </script>
@@ -38,7 +39,7 @@
   {{ with .Description }}<p class="fina">{{ . }}</p>{{ end }}
   <div class="byline">
     <div>
-      <b>Redação CNB News — Editor-Chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}" rel="author">Rafael Mariano</a></b>
+      <b>Redação CNB News — Editor-Chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}">Rafael Mariano</a></b>
       <time class="time" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">Publicado em {{ .Date.Format "02/01/2006" }}</time>
     </div>
     <div class="share">

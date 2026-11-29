@@ -30,7 +30,8 @@
   "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" }},
   "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }},
   "articleSection": {{ partial "editoria-nome.html" $ed }},
-  "author": [{"@type": "Person", "name": "Rafael Mariano", "url": {{ "autor/rafael-mariano/" | absURL }}}],
+  "author": [{"@type": "Organization", "name": "Redação CNB News", "url": "https://news.cnbmobile.com/"}],
+  "editor": {"@type": "Person", "name": "Rafael Mariano", "jobTitle": "Editor-chefe", "url": {{ "autor/rafael-mariano/" | absURL }}},
   "publisher": {"@type": "Organization", "name": "CNB News", "logo": {"@type": "ImageObject", "url": {{ "img/logo-cnb-news.png" | absURL }}, "width": 600, "height": 120}}
 }
 </script>
@@ -48,7 +49,7 @@
   <div class="byline">
     <div>
       <b>Redação CNB News</b>{{ with .Params.fonte }}, com informações de {{ . }}{{ end }}
-      <span class="time">Editor-chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}" rel="author">Rafael Mariano</a></span>
+      <span class="time">Editor-chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}">Rafael Mariano</a></span>
       <time class="time" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}" data-rel>Publicado em {{ .Date.Format "02/01/2006 às 15h04" }}</time>
     </div>
     <div class="share">
