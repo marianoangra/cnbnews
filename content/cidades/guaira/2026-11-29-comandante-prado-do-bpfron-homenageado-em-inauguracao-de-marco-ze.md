@@ -1,0 +1,11 @@
+---
+title: "Comandante Prado do BPFron homenageado em inauguração de marco zero em Guaíra"
+date: 2026-11-29T12:30:46.008896-03:00
+description: "O comandante da Polícia Federal no PR recebeu reconhecimento por serviços na segurança pública durante a inauguração do marco zero de Guaíra."
+fonte: "Marechal News"
+fonte_url: "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb0VIMUN2X1hjSjlyaTdraUhscGNVSTRzVVdiZWd5Qld2VHNKdWVVZjJ1OU9WUXdDdkFyZGNFOEZzWUgxRldlbDBtVVJfejFHaE5BejJNNFBvN3VadHE0MWIyTXNZQk5SdmNzRzFDU1BzN0h6cVNaS0pFOENMZmRRNDdsYzF5aGF1S0Q2S29HckJmYjMzZXRCY1NDX0dDQlVRTnc0WHcxckJaYXhKWEJ2UWIwSy0yalFQM19TaWJadXpuRW5ZRU93bVNCaHhISElvVEFWR0k0ZHBqWVdZSUFkYm5qY3ljTEhZcDRKaFFVNlhyN1F6REpEeTU1V1Q1U01VbjBtTndkeG9XZjl1a3VWSFBkRU5rMThH?oc=5"
+---
+
+No evento que inaugurou o marco zero de Guaíra, o comandante Prado do BPFron foi homenageado pelo reconhecimento dos serviços prestados à segurança pública na região.
+
+*A informação é de Marechal News. [Leia a matéria original](https://news.google.com/rss/articles/CBMimAJBVV95cUxQb0VIMUN2X1hjSjlyaTdraUhscGNVSTRzVVdiZWd5Qld2VHNKdWVVZjJ1OU9WUXdDdkFyZGNFOEZzWUgxRldlbDBtVVJfejFHaE5BejJNNFBvN3VadHE0MWIyTXNZQk5SdmNzRzFDU1BzN0h6cVNaS0pFOENMZmRRNDdsYzF5aGF1S0Q2S29HckJmYjMzZXRCY1NDX0dDQlVRTnc0WHcxckJaYXhKWEJ2UWIwSy0yalFQM19TaWJadXpuRW5ZRU93bVNCaHhISElvVEFWR0k0ZHBqWVdZSUFkYm5qY3ljTEhZcDRKaFFVNlhyN1F6REpEeTU1V1Q1U01VbjBtTndkeG9XZjl1a3VWSFBkRU5rMThH?oc=5).*
