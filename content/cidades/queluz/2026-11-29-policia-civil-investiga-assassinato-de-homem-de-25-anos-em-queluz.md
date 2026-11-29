@@ -1,0 +1,19 @@
+---
+title: "Polícia Civil investiga assassinato de homem de 25 anos em Queluz"
+description: "A Polícia Civil está investigando um caso de assassinato que envolve um homem com idade de 25 anos em Queluz."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3pXRFVudVVTRHRYcjhKNkRDVVQ5Qi15X29MRGJjS1FvRDRGTmxCbFFZT21held5TU1NdlVvbjVOVXFaaGZOV2hLTlFIa2RHaWdqd3p4LWZTTXZkSnpobjR2bThXQnFrNjlqUHU2Zmk4UWpWcl9DNVp1NVRsUndlbFhEV2I5UFNmTEsyYWNXQUtWcVZpdndRTW1OeVU1Q3VhMDVsLV9OVm54aC1ORWJwVFVES3Y2Mm5QVk9Ccm9pTE1ieUxMRTlNX2RRWEJWalhtWWg00gHiAUFVX3lxTE9ORWh0aVZKZmVuWGZmWWFhMHpwRl8tUHpmWkVvelJvWWliTFg5dnlzLWhIYVU4ZmNJWFFaR0RmTFhDMWIwbjNxNEpwb2szZ2xMUWJOWDdZSlg4cnlUQ1Fqc3ZTWWdRbjB6R2o2TVdzZUg1T2drdUhza0JlQktCOHFVQVRoZlhvRmlVWnV5UFN5UXQzMVp5UWx0X0ZwYkdpWlRjcl8zMzQ5bmVnM1VPRzVhX3YxZC1SeVowLUxQNjJiRFFfVFpZVXNuaGdyQUFLdHFGNm1Wb0NNZGxydEJsdThyV2c?oc=5"
+score_sensibilidade: 5
+requer_aprovacao_humana: false
+motivos_revisao:
+  - "crime violento"
+date: 2026-11-29T19:04:52-03:00
+criado_em: 2026-11-29T13:32:00.594984-03:00
+aprovado_por: "Rafael Mariano"
+aprovado_em: 2026-11-29T19:04:52-03:00
+draft: false
+---
+
+A Polícia Civil iniciou uma investigação para esclarecer o assassinato de um jovem de 25 anos ocorrido na região de Queluz.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3pXRFVudVVTRHRYcjhKNkRDVVQ5Qi15X29MRGJjS1FvRDRGTmxCbFFZT21held5TU1NdlVvbjVOVXFaaGZOV2hLTlFIa2RHaWdqd3p4LWZTTXZkSnpobjR2bThXQnFrNjlqUHU2Zmk4UWpWcl9DNVp1NVRsUndlbFhEV2I5UFNmTEsyYWNXQUtWcVZpdndRTW1OeVU1Q3VhMDVsLV9OVm54aC1ORWJwVFVES3Y2Mm5QVk9Ccm9pTE1ieUxMRTlNX2RRWEJWalhtWWg00gHiAUFVX3lxTE9ORWh0aVZKZmVuWGZmWWFhMHpwRl8tUHpmWkVvelJvWWliTFg5dnlzLWhIYVU4ZmNJWFFaR0RmTFhDMWIwbjNxNEpwb2szZ2xMUWJOWDdZSlg4cnlUQ1Fqc3ZTWWdRbjB6R2o2TVdzZUg1T2drdUhza0JlQktCOHFVQVRoZlhvRmlVWnV5UFN5UXQzMVp5UWx0X0ZwYkdpWlRjcl8zMzQ5bmVnM1VPRzVhX3YxZC1SeVowLUxQNjJiRFFfVFpZVXNuaGdyQUFLdHFGNm1Wb0NNZGxydEJsdThyV2c?oc=5).*
