@@ -1,5 +1,6 @@
-{{ define "titulo" }}{{ if .Sections }}Cidades · CNB News{{ else }}Notícias de {{ replaceRE " \\([A-Z]{2}\\)$" "" .Title }} hoje · CNB News{{ end }}{{ end }}
-{{ define "canonical" }}{{ if .Sections }}{{ .Permalink }}{{ else }}https://{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}.{{ site.Params.baseDomain }}/{{ end }}{{ end }}
+{{/* Arquivo da cidade: notícias depois das 10 primeiras, 30 por página (/page/2/...). Usar SEMPRE os mesmos argumentos no .Paginate. */}}
+{{ define "titulo" }}{{ if .Sections }}Cidades · CNB News{{ else }}{{ $n := (.Paginate (after 10 .Pages.ByDate.Reverse) 30).PageNumber }}Notícias de {{ replaceRE " \\([A-Z]{2}\\)$" "" .Title }}{{ if gt $n 1 }} · página {{ $n }}{{ else }} hoje{{ end }} · CNB News{{ end }}{{ end }}
+{{ define "canonical" }}{{ if .Sections }}{{ .Permalink }}{{ else }}{{ $n := (.Paginate (after 10 .Pages.ByDate.Reverse) 30).PageNumber }}https://{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}.{{ site.Params.baseDomain }}/{{ if gt $n 1 }}page/{{ $n }}/{{ end }}{{ end }}{{ end }}
 {{ define "descricao" }}{{ if .Sections }}Edições locais da CNB News: notícias de cada cidade, com a fonte citada.{{ else }}Notícias de {{ .Title }} hoje: prefeitura, serviços, saúde, trânsito e o que acontece na cidade, com a fonte citada.{{ end }}{{ end }}
 {{/* Cidade sem notícia é página vazia (soft 404 para o Google): fora do índice até ter conteúdo. */}}
 {{ define "robots" }}{{ if and (not .Sections) (not .Pages) }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
@@ -18,6 +19,11 @@
   {{ $base := printf "https://%s.%s/" $slug site.Params.baseDomain }}
   {{ $nome := replaceRE " \\([A-Z]{2}\\)$" "" .Title }}
   {{ $todas := .Pages.ByDate.Reverse }}
+  {{ $pag := .Paginate (after 10 $todas) 30 }}
+  {{ if gt $pag.PageNumber 1 }}
+  <div class="pg-h"><h1 class="pg-t">Notícias de {{ $nome }} · página {{ $pag.PageNumber }}</h1><p>Arquivo das notícias de {{ $nome }}, da mais nova para a mais antiga. <a href="{{ $base }}">Voltar para a capa de {{ $nome }}</a>.</p></div>
+  {{ partial "arquivo-cidade.html" (dict "pag" $pag "base" $base "nome" $nome) }}
+  {{ else }}
   {{ $usadas := newScratch }}
   {{ $hoje := now.Format "2006-01-02" }}
   {{ if not $todas }}<div class="pg-h"><h1 class="pg-t">Notícias de {{ $nome }}</h1></div><p style="padding:0 0 40px">Ainda sem notícias de {{ $nome }}. As primeiras chegam em breve.</p>{{ else }}
@@ -68,6 +74,7 @@
         {{ end }}
       </div>
       {{ end }}
+      {{ partial "arquivo-cidade.html" (dict "pag" $pag "base" $base "nome" $nome) }}
       {{ range $k := slice "policia" "cidade" "politica" "saude" "educacao" "transito" "empregos" "economia" "servico" "clima" }}{{ if or (not ($g.Get $k)) (le (len $todas) 10) }}<span id="ed-{{ $k }}"></span>{{ end }}{{ end }}
     </div>
 
@@ -96,6 +103,7 @@
       {{ partial "newsletter.html" (dict "variante" "lateral" "slug" $slug "nome" $nome) }}
     </aside>
   </div>
+  {{ end }}
   {{ end }}
 {{ end }}
 {{ end }}

@@ -1,0 +1,17 @@
+{{/* Arquivo paginado da cidade: mantém link interno para toda notícia que já saiu da capa (sem isso ela só existe no sitemap e o Google a descarta). */}}
+{{ $pag := .pag }}{{ $base := .base }}
+{{ with $pag.Pages }}
+<section class="arquivo" aria-label="Mais notícias de {{ $.nome }}">
+  <div class="bloco-t">{{ if gt $pag.PageNumber 1 }}Notícias{{ else }}Mais notícias de {{ $.nome }}{{ end }}</div>
+  <ul class="arq-lista">
+  {{ range . }}<li><a href="{{ $base }}{{ path.Base .RelPermalink }}/">{{ .Title }}</a> <span class="time">{{ .Date.Format "02/01/2006" }}</span></li>{{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ if gt $pag.TotalPages 1 }}
+<nav class="arq-nav" aria-label="Páginas do arquivo">
+  {{ if $pag.HasPrev }}<a rel="prev" href="{{ $base }}{{ if gt $pag.Prev.PageNumber 1 }}page/{{ $pag.Prev.PageNumber }}/{{ end }}">← Mais novas</a>{{ end }}
+  <span>Página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}</span>
+  {{ if $pag.HasNext }}<a rel="next" href="{{ $base }}page/{{ $pag.Next.PageNumber }}/">Mais antigas →</a>{{ end }}
+</nav>
+{{ end }}
