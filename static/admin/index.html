@@ -131,6 +131,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
 .linhas div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:6px}
 .linhas div:last-child{border-bottom:0}
 .linhas span:last-child{font-weight:700;text-align:right}
+.alerta-tv{margin:14px 0 0;padding:12px 14px;border-radius:8px;background:var(--red);color:#fff;font-size:.9rem;line-height:1.45}.alerta-tv a{color:#fff;font-weight:700;text-decoration:underline}
 .st-ok{color:var(--ok)}.st-mal{color:var(--red-ink)}.st-meio{color:var(--warn)}
 .medidor{height:8px;border-radius:4px;background:var(--bg);overflow:hidden;margin-top:6px}
 .medidor i{display:block;height:100%;background:var(--ink-2)}
@@ -266,7 +267,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
       '<nav class="abas" role="tablist">' +
       aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
-      '<main class="wrap"><div class="kpis">' +
+      '<main class="wrap">' + htmlAlertaTv(p) + '<div class="kpis">' +
       kpi("no site agora", (estado.audiencia && estado.audiencia.agora != null) ? estado.audiencia.agora : "–") + kpi("agentes ON", contaOn().on + " de " + contaOn().total) + kpi("publicadas hoje", r.publicadasHoje) + kpi("na sua fila", r.naFila, true) + kpi("setores", r.setores) +
       '</div><div id="conteudo"></div></main>';
     document.querySelectorAll("nav.abas button").forEach(function (b) { b.onclick = function () { estado.aba = b.dataset.aba; render(); }; });
@@ -274,6 +275,15 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     var c = document.getElementById("conteudo");
     if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else c.innerHTML = htmlNumeros();
     ligar();
+  }
+  // Faixa vermelha em TODAS as abas quando o vigia da rig (vigia_tv.py) vê a live fora do ar por 6 min ou mais.
+  function htmlAlertaTv(p) {
+    var v = p.vigiaTv;
+    if (!v || !v.alerta) return "";
+    var hora = function (iso) { return iso ? new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "?"; };
+    return '<div class="alerta-tv" role="alert"><b>TV CNB fora do ar</b> desde ' + esc(hora(v.foraDesde)) + ". " + esc(v.alerta) +
+      (v.ultimoReinicio ? " Último reinício automático: " + esc(hora(v.ultimoReinicio)) + "." : "") +
+      ' <a href="https://studio.youtube.com/channel/UC8JfkO0NzxMHi-X42lMdEpg/livestreaming" target="_blank" rel="noopener">Abrir YouTube Studio</a></div>';
   }
   function aba(id, rotulo) { return '<button role="tab" data-aba="' + id + '" aria-selected="' + (estado.aba === id) + '">' + rotulo + "</button>"; }
   function kpi(rot, v, dest) { return '<div class="kpi' + (dest && v ? " dest" : "") + '"><span>' + rot + "</span><b>" + esc(v) + "</b></div>"; }

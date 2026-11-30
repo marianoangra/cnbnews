@@ -1,0 +1,7 @@
+[Unit]
+Description=CNB News TV - vigia da live (reinicia o transmissor se o YouTube ficar sem transmissao)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/rafael/cnbnews/services/stream-engine/vigia_tv.py

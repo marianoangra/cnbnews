@@ -4,8 +4,32 @@
 // fica no neutro "TV CNB": nunca promete uma live que não está no ar.
 //   Ao vivo:     /live tem "isLiveNow":true e o canonical é /watch?v=<id>
 //   Fora do ar:  canonical é a página do canal; agendada ("isUpcoming") também NÃO conta.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 export const CANAL_LIVE_PADRAO = 'https://www.youtube.com/@rafaelmarianobr/live';
+
+// Estado do vigia da TV (services/stream-engine/vigia_tv.py, timer de 2 min como root): ele reinicia o
+// transmissor se a live sumir e grava /mnt/hd/tv/vigia.json. O /admin mostra a faixa vermelha com o `alerta`.
+export interface VigiaTv {
+  aoVivo?: boolean;
+  videoId?: string | null;
+  foraDesde?: string | null;
+  alerta?: string | null;
+  ultimoReinicio?: string;
+  reinicios?: string[];
+  transmissorAtivo?: boolean;
+  verificadoEm?: string;
+  erro?: string;
+}
+
+export function lerVigiaTv(env: NodeJS.ProcessEnv): VigiaTv | null {
+  try {
+    return JSON.parse(readFileSync(join(env.CNB_TV_DIR || '/mnt/hd/tv', 'vigia.json'), 'utf8')) as VigiaTv;
+  } catch {
+    return null;
+  }
+}
 
 export interface StatusAoVivo {
   aoVivo: boolean;

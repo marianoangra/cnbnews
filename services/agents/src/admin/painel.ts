@@ -5,7 +5,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { dataBrt } from '../publicador.ts';
-import type { StatusAoVivo } from './aovivo.ts';
+import { lerVigiaTv, type StatusAoVivo, type VigiaTv } from './aovivo.ts';
 import { listarFila, type Raizes } from './fila.ts';
 
 const run = promisify(execFile);
@@ -142,7 +142,7 @@ function ultimoFimDeCiclo(r: Raizes): string | undefined {
   return linhas.at(-1)?.replace(/^\[[^\]]*\]\s*/, '');
 }
 
-export function equipe(s: Saude, cidadesNoAr: number, live?: StatusAoVivo): Setor[] {
+export function equipe(s: Saude, cidadesNoAr: number, live?: StatusAoVivo, vigia?: VigiaTv | null): Setor[] {
   const nac: Estado = s.servicos.nacional === 'active' ? 'trabalhando' : 'parado';
   const cid: Estado = s.servicos.cidades === 'active' ? 'trabalhando' : 'parado';
   const rapidaOk = s.rapida.online;
@@ -232,7 +232,13 @@ export function equipe(s: Saude, cidadesNoAr: number, live?: StatusAoVivo): Seto
         },
         { nome: 'Diretor de programação', faz: 'Monta a grade de hora em hora: blocos de notícia, colunas e reprises', motor: 'a definir', estado: 'aguardando_rig' },
         { nome: 'Editor de cortes', faz: 'Transforma trechos da live em Reels e Shorts', motor: 'a definir', estado: 'aguardando_rig' },
-        { nome: 'Operador de transmissão', faz: 'Reinicia o stream se cair, chaveia o loop institucional e avisa', motor: 'a definir', estado: 'aguardando_rig' },
+        {
+          nome: 'Operador de transmissão',
+          faz: 'Confere a live a cada 2 min, reinicia o transmissor se o YouTube ficar sem transmissão e acende o alerta aqui',
+          motor: 'vigia_tv.py',
+          estado: vigia ? (vigia.alerta ? 'parado' : 'de_plantao') : 'em_montagem',
+          detalhe: vigia?.alerta ? 'TV FORA DO AR' : vigia?.ultimoReinicio ? `último reinício ${new Date(vigia.ultimoReinicio).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}` : undefined,
+        },
       ],
     },
     {
@@ -263,7 +269,8 @@ export async function painel(r: Raizes, env: NodeJS.ProcessEnv, agoraIso = new D
   const s = await saude(r, env);
   const prod = producao(r, agoraIso);
   const fila = listarFila(r);
-  const setores = equipe(s, prod.totais.cidadesNoAr, live);
+  const vigia = lerVigiaTv(env);
+  const setores = equipe(s, prod.totais.cidadesNoAr, live, vigia);
   const todos = setores.flatMap((x) => x.funcionarios);
   const vagas = todos.filter((f) => PLANEJADO.includes(f.estado)).length;
   const agentes = todos.length - vagas;
@@ -287,6 +294,7 @@ export async function painel(r: Raizes, env: NodeJS.ProcessEnv, agoraIso = new D
     producao: prod,
     saude: s,
     aoVivo: live ?? null,
+    vigiaTv: vigia,
     setores,
   };
 }
