@@ -428,7 +428,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("acao", choices=["propor", "aprovar", "produzir", "postar"])
     ap.add_argument("id", nargs="?")
-    ap.add_argument("--n", type=int, default=1)  # 1 por dia (pedido do Rafael, 28/11/2026)
+    ap.add_argument("--n", type=int, default=1)  # o timer cnbnews-reel roda com --n 4 desde 30/11/2026 (1 + 3 nacionais a mais, pedido do Rafael)
     ap.add_argument("--quando", help="só com postar: agenda para AAAA-MM-DDTHH:MM (Brasília)")
     ap.add_argument("--seco", action="store_true")
     a = ap.parse_args()
