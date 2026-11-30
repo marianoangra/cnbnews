@@ -86,7 +86,11 @@ def proximas(n, municipios=None):
 
 
 def palavra_comum(nome):
-    """True se o nome em minúsculas passa no corretor (é palavra do dicionário) ou se o corretor não respondeu."""
+    """True se o nome em minúsculas passa no corretor (é palavra do dicionário) ou se o corretor não respondeu.
+    Só nome de UMA palavra: o LanguageTool aceita "juiz de fora" e "ribeirão preto" e eles não são ambíguos.
+    Ainda pega topônimo que o dicionário conhece (Jundiaí, Piracicaba): perde manchete, mas não erra a cidade."""
+    if re.search(r"[\s-]", nome.strip()):
+        return False
     try:
         dados = urllib.parse.urlencode({"text": nome.lower(), "language": "pt-BR",
                                         "enabledCategories": "TYPOS", "enabledOnly": "true"}).encode()
