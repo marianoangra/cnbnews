@@ -1,0 +1,11 @@
+---
+title: "Leilão em Praia Grande oferece ambulâncias, carros e botes com lances a partir de R$ 300"
+date: 2026-11-30T17:30:06.602209-03:00
+description: "Praia Grande está realizando leilão para venda de ambulâncias, veículos e botes com preços mínimos de R$ 300."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYS1yeGZFeHp0c0RoMExvTGYwME0xY3lVOTRZc05iMXlWa0FRVWNnaXVUODZFNTI4ci0taVVuelRIN3BtdGFqYWdWaGJQUmsxdUdHaF80TXU5cUtRRW4yMVdaM3N3dk9fQkx4SV9aNDgzc202TFFjTk5Jb0ZJZUQ3OWdobmtIT1hCZGVOYmFwMXVSTkVfbTBfalBKWnNuQWZKZE9ibkJZVm91d9IBuAFBVV95cUxPb0REN205cUMzMDUtRFd1UVpjamR4Y0FfWUx4Z3NDV2J0WnJHNXltMU5zYWl6S25nQmxOZVUySTZTdXkxX2hZRWpvQmlEUkk3YkotOUh5VDZ1cnpXZHY4OU1XcUMwbUZPRENhMV9PNEZHSlhaaTNPeWlXOFM3cTk5Tlhud2lpZVVYQUNUS19xS0NJQzlscnd1ZmhzeHpnazhpUUhOYXA4UW1ybWxyTmotaEd3QUc4UWxL?oc=5"
+---
+
+A cidade de Praia Grande realiza um leilão público onde são oferecidos ambulâncias, carros e botes com lances iniciando a partir de R$ 300.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYS1yeGZFeHp0c0RoMExvTGYwME0xY3lVOTRZc05iMXlWa0FRVWNnaXVUODZFNTI4ci0taVVuelRIN3BtdGFqYWdWaGJQUmsxdUdHaF80TXU5cUtRRW4yMVdaM3N3dk9fQkx4SV9aNDgzc202TFFjTk5Jb0ZJZUQ3OWdobmtIT1hCZGVOYmFwMXVSTkVfbTBfalBKWnNuQWZKZE9ibkJZVm91d9IBuAFBVV95cUxPb0REN205cUMzMDUtRFd1UVpjamR4Y0FfWUx4Z3NDV2J0WnJHNXltMU5zYWl6S25nQmxOZVUySTZTdXkxX2hZRWpvQmlEUkk3YkotOUh5VDZ1cnpXZHY4OU1XcUMwbUZPRENhMV9PNEZHSlhaaTNPeWlXOFM3cTk5Tlhud2lpZVVYQUNUS19xS0NJQzlscnd1ZmhzeHpnazhpUUhOYXA4UW1ybWxyTmotaEd3QUc4UWxL?oc=5).*
