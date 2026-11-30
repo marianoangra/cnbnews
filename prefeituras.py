@@ -110,6 +110,10 @@ PAGINAS_PREFEITURAS = {
     "nova-friburgo": ("https://pmnf.rj.gov.br/", r"^/noticia/view/\d+/[a-z0-9-]{10,}"),
     "angra-dos-reis": ("https://angra.rj.gov.br/", r"^/noticias/\d{2}-\d{2}-\d{4}/[a-z0-9-]{10,}"),
     "teresopolis": ("https://teresopolis.rj.gov.br/noticias", r"^/noticias/[a-z0-9-]+/[a-z0-9-]{15,}"),
+    # Magé (30/11/2026): página da notícia não mostra data → vale só a regra do link novo (como Pelotas).
+    # Fora de vez: Mesquita (403 para robô; não contornar), Duque de Caxias e Itaguaí (portal sem links de notícia no HTML),
+    # Barra Mansa (página da notícia sai sem texto), Queimados (lista mistura páginas fixas, título não sai), Araruama.
+    "mage": ("https://mage.rj.gov.br/noticias/", r"^/informacoes/[a-z0-9-]{25,}/?$", {"sem_data": True}),
     # Fora (28/11/2026): Curitiba bloqueia robôs na Akamai (403 até no robots.txt; não contornar com UA de navegador);
     # Recife (www2.recife.pe.gov.br) não responde. Essas cidades seguem só com o Google Notícias.
 }
@@ -125,7 +129,7 @@ ORGAOS = {
 # Não é notícia para o leitor: pauta do dia para jornalistas, agenda de autoridade.
 TITULO_FORA = re.compile(r"previs[aã]o de pautas|^agenda\b|agenda (do|da) (prefeit|governad|vice)|^pauta"
                          # ato oficial não é notícia (portais pequenos misturam licitação e edital na lista de notícias)
-                         r"|^(edital|aviso de|preg[aã]o|licita|dispensa|chamamento|convoca|classifica|retifica|homologa"
+                         r"|^(edital|editais|aviso de|preg[aã]o|licita|dispensa|chamamento|convoca|classifica|retifica|homologa"
                          r"|resultado (final|preliminar)|extrato|portaria|decreto|errata|ata d)"
                          r"|\bn[º°o]\.?\s*\d+\s*/\s*\d{4}", re.I)
 
