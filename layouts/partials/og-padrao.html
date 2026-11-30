@@ -4,7 +4,7 @@
      Imagem: cartão 1200x630 de scripts/cartoes_og.py (< 200 KB: o WhatsApp não mostra imagem acima de ~300 KB). */}}
 {{- $img := "img/og/cnb-news.jpg" | absURL -}}
 {{- $alt := "CNB News · Notícias do Brasil e da sua cidade" -}}
-{{- with .slug -}}{{- $img = printf "img/og/%s.jpg" . | absURL -}}{{- $alt = printf "CNB News · notícias de %s" $.p.Title -}}{{- end }}
+{{- with .slug -}}{{- if fileExists (printf "static/img/og/%s.jpg" .) -}}{{- $img = printf "img/og/%s.jpg" . | absURL -}}{{- end -}}{{- $alt = printf "CNB News · notícias de %s" $.p.Title -}}{{- end }}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CNB News">
 <meta property="og:locale" content="pt_BR">

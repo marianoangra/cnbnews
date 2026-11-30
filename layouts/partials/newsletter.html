@@ -18,7 +18,7 @@
     <label class="sr" for="{{ $id }}-c">Sua cidade</label>
     <select id="{{ $id }}-c" name="cidade" class="nl-cid">
       <option value="">Só as notícias do Brasil</option>
-      {{ range .Sections.ByTitle }}<option value="{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}">{{ .Title }}</option>{{ end }}
+      {{ range .Sections.ByTitle }}{{ if .Pages }}<option value="{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}">{{ .Title }}</option>{{ end }}{{ end }}
     </select>
     {{ end }}{{ end }}
     <label class="nl-ok"><input type="checkbox" name="consentimento" required> <span>Aceito receber a newsletter e li a <a href="https://{{ site.Params.baseDomain }}/privacidade/#newsletter">Política de Privacidade</a>.</span></label>

@@ -1045,10 +1045,61 @@ def processar_prefeitura(slug, nome, pasta, tz, novos):
             print(f"[ERRO PREFEITURA] {e}", flush=True)
     return feitas
 
+RODIZIO_ARQ = ".robo_rodizio.json"  # fora do git: última visita de cada cidade
+MAX_CIDADES_CICLO = int(os.environ.get("ROBO_MAX_CIDADES", "200"))
+
+
+def cidades_do_ciclo():
+    """Lista fixa (CIDADES) + cidades criadas no automático (cidades_novas.py), em rodízio (30/11/2026).
+    Com 50 cidades novas por dia, visitar todas a cada ciclo deixaria o ciclo com horas. Entram sempre as que têm
+    fonte de prefeitura; o resto, até MAX_CIDADES_CICLO, pela visita mais antiga."""
+    import cidades_novas, prefeituras
+    try:
+        criadas = cidades_novas.adicionar_do_dia()
+        if criadas:
+            print(f"[CIDADES NOVAS] {len(criadas)} criadas: {', '.join(c['slug'] for c in criadas[:8])}...", flush=True)
+    except Exception as e:
+        print(f"[CIDADES NOVAS] falhou: {e}", flush=True)
+    todas = list(CIDADES)
+    fixas = {s for s, _, _ in CIDADES}
+    try:
+        municipios = json.load(open(cidades_novas.DADOS, encoding="utf-8"))
+        for slug, nome, busca, homonimo, uf, comum in cidades_novas.carregar_auto():
+            if slug in fixas:
+                continue
+            todas.append((slug, nome, busca))
+            # homônimo ou palavra do dicionário: a manchete precisa trazer o nome como lugar ("em X", "X (UF)")
+            if (homonimo or comum) and slug not in CIDADES_AMBIGUAS:
+                CIDADES_AMBIGUAS[slug] = cidades_novas.regex_homonimo(uf, nome.split(" (")[0], municipios) if homonimo else ""
+    except Exception as e:
+        print(f"[CIDADES NOVAS] lista automática falhou: {e}", flush=True)
+    fontes = set(prefeituras.FEEDS_PREFEITURAS) | set(prefeituras.FEEDS_RESUMO) | set(prefeituras.PAGINAS_PREFEITURAS)
+    try:
+        visitas = json.load(open(RODIZIO_ARQ, encoding="utf-8"))
+    except (OSError, ValueError):
+        visitas = {}
+    com_fonte = [c for c in todas if c[0] in fontes]
+    resto = sorted((c for c in todas if c[0] not in fontes), key=lambda c: visitas.get(c[0], 0))
+    escolha = com_fonte + resto[:max(0, MAX_CIDADES_CICLO - len(com_fonte))]
+    print(f"[RODIZIO] {len(escolha)} de {len(todas)} cidades neste ciclo ({len(com_fonte)} com fonte de prefeitura)", flush=True)
+    return escolha, visitas
+
+
+def marcar_visita(visitas, slug):
+    visitas[slug] = int(time.time())
+    try:
+        with open(RODIZIO_ARQ, "w", encoding="utf-8") as f:
+            json.dump(visitas, f)
+    except OSError:
+        pass
+
+
 def rodar_ciclo():
     tz = timezone(timedelta(hours=-3))
     novos = 0
-    for slug, nome, query in CIDADES:
+    lista, visitas = cidades_do_ciclo()
+    for slug, nome, query in lista:
+        marcar_visita(visitas, slug)
         pasta = f"content/cidades/{slug}"
         os.makedirs(pasta, exist_ok=True)
         idx = f"{pasta}/_index.md"
