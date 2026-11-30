@@ -7,7 +7,7 @@
 {{- range first 1000 (where site.RegularPages.ByDate.Reverse "Section" "in" (slice "noticias" "cidades")) }}
 {{- if and (ge .Date.Unix $limite) (or (ne .Section "cidades") (ge .WordCount 120)) }}
 {{- $loc := .Permalink }}
-{{- if eq .Section "cidades" }}{{ $loc = printf "https://%s.%s/%s/" (path.Base (strings.TrimSuffix "/" .Parent.RelPermalink)) site.Params.baseDomain (path.Base .RelPermalink) }}{{ end }}
+{{- if eq .Section "cidades" }}{{ $loc = printf "https://%s/%s/%s/" site.Params.baseDomain (path.Base (strings.TrimSuffix "/" .Parent.RelPermalink)) (path.Base .RelPermalink) }}{{ end }}
   <url>
     <loc>{{ $loc }}</loc>
     <news:news>

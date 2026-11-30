@@ -1,6 +1,6 @@
 {{ define "titulo" }}{{ $c := replaceRE " \\([A-Z]{2}\\)$" "" .Parent.Title }}{{ .Title }}{{ if not (in .Title $c) }} · {{ $c }}{{ end }} · CNB News{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}
-{{ define "canonical" }}https://{{ path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}.{{ site.Params.baseDomain }}/{{ path.Base .RelPermalink }}/{{ end }}
+{{ define "canonical" }}https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}/{{ path.Base .RelPermalink }}/{{ end }}
 {{/* Nota curta (< 120 palavras) fica fora do índice do Google: ver layouts/sitemap.xml. */}}
 {{ define "robots" }}{{ if lt .WordCount 120 }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
 {{ define "meta" }}
@@ -14,13 +14,13 @@
 <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ .Description }}">
-<meta property="og:url" content="https://{{ $slug }}.{{ site.Params.baseDomain }}/{{ path.Base .RelPermalink }}/">
+<meta property="og:url" content="https://{{ site.Params.baseDomain }}/{{ $slug }}/{{ path.Base .RelPermalink }}/">
 {{ with $f }}<meta property="og:image" content="{{ .arquivo | absURL }}">{{ with .legenda }}<meta property="og:image:alt" content="{{ . }}">{{ end }}{{ else }}<meta property="og:image" content="{{ printf "img/og/%s.jpg" $slug | absURL }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{{ end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
-  "mainEntityOfPage": {"@type": "WebPage", "@id": {{ printf "https://%s.%s/%s/" $slug site.Params.baseDomain (path.Base .RelPermalink) }}},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": {{ printf "https://%s/%s/%s/" site.Params.baseDomain $slug (path.Base .RelPermalink) }}},
   "headline": {{ .Title }},
   "description": {{ .Description }},
   {{/* Google Discover / Principais notícias exigem imagem: sem foto do banco, vai o cartão 1200x630 da cidade. */}}
@@ -38,7 +38,7 @@
 {{ end }}
 {{ define "main" }}
 {{ $slug := path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}
-{{ $base := printf "https://%s.%s/" $slug site.Params.baseDomain }}
+{{ $base := printf "https://%s/%s/" site.Params.baseDomain $slug }}
 {{ $nome := replaceRE " \\([A-Z]{2}\\)$" "" .Parent.Title }}
 {{ $ed := partial "editoria.html" . }}
 {{ $f := partial "foto.html" (dict "p" . "slug" $slug "ed" $ed) }}

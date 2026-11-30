@@ -13,8 +13,8 @@ Quando uma matéria tem erro, corrigimos o texto e registramos aqui o que mudou.
 ### 27/11/2026
 
 * **[Dezembro sem taxa extra nas contas de energia elétrica](/noticias/2026-11-27-dezembro-sem-taxa-extra-em-contas-de-energia-eletrica/).** O título saiu com erro de grafia ("Decembro") e a linha fina com redação confusa. Corrigidos; o endereço antigo leva à matéria.
-* **Caraguatatuba volta a cobrar taxa de lixo por boleto** ([matéria](https://caraguatatuba.news.cnbmobile.com/2026-11-27-caraguatatuba-reintroduce-taxa-de-lixo-para-cobranca-via-boleto/)). O título usava uma palavra em inglês ("reintroduce") e a linha fina dizia "do emissão". Corrigidos.
-* **Teto de shopping cai em praça de alimentação** ([matéria](https://sao-bernardo-do-campo.news.cnbmobile.com/2026-11-27-teto-de-shopping-cai-em-praca-de-alimentacao-durante-chuvas-no-sa/)). "São Bernardo doCampo" corrigido para "São Bernardo do Campo".
-* **ECAL 2026 em Guaíra** ([matéria](https://guaira.news.cnbmobile.com/2026-11-27-ecal-2026-oferece-programacao-de-circo-cinema-e-musica-em-guaira/)). "cirque" corrigido para "circo".
+* **Caraguatatuba volta a cobrar taxa de lixo por boleto** ([matéria](https://news.cnbmobile.com/caraguatatuba/2026-11-27-caraguatatuba-reintroduce-taxa-de-lixo-para-cobranca-via-boleto/)). O título usava uma palavra em inglês ("reintroduce") e a linha fina dizia "do emissão". Corrigidos.
+* **Teto de shopping cai em praça de alimentação** ([matéria](https://news.cnbmobile.com/sao-bernardo-do-campo/2026-11-27-teto-de-shopping-cai-em-praca-de-alimentacao-durante-chuvas-no-sa/)). "São Bernardo doCampo" corrigido para "São Bernardo do Campo".
+* **ECAL 2026 em Guaíra** ([matéria](https://news.cnbmobile.com/guaira/2026-11-27-ecal-2026-oferece-programacao-de-circo-cinema-e-musica-em-guaira/)). "cirque" corrigido para "circo".
 * **Nota publicada na cidade errada.** Uma nota sobre obras na rua Almirante Tamandaré, em Blumenau (SC), saiu na edição de Almirante Tamandaré (PR). Foi retirada, e o sistema passou a reconhecer nome de rua igual ao da cidade.
 * **Notas antigas das cidades retiradas.** As notas publicadas antes das travas editoriais atuais, que podiam trazer detalhes ausentes da fonte, foram tiradas do ar.

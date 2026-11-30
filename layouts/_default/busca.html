@@ -1,6 +1,5 @@
 {{/* /busca/?q=termo&cidade=slug — busca no navegador sobre /busca.json (sem servidor).
-     Mora só no domínio principal: no subdomínio da cidade, /busca/ cairia em /cidades/<slug>/busca/ (404),
-     por isso o formulário do cabeçalho aponta para https://news.cnbmobile.com/busca/. */}}
+     O formulário do cabeçalho aponta para https://news.cnbmobile.com/busca/ (na cidade, com &cidade=slug). */}}
 {{ define "titulo" }}Buscar notícias · CNB News{{ end }}
 {{ define "meta" }}<meta name="robots" content="noindex, follow">{{ end }}
 {{ define "main" }}

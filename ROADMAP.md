@@ -1,7 +1,7 @@
 # Roadmap · CNB News Brasil
 
 ## Fase 1: Rede de Portais Municipais (Concluída)
-- Portal nacional (`cnbmobile.com`) e subdomínios dinâmicos (`*.news.cnbmobile.com`) via Hugo + Vercel.
+- Portal nacional (`cnbmobile.com`) e edições por cidade (`news.cnbmobile.com/<cidade>/`; subdomínio até 30/11/2026) via Hugo + Vercel.
 - Automação local na rig (`qwen3:4b` via Ollama) gerando notícias de utilidade pública por município.
 - SEO (`sitemap.xml`, `robots.txt`, JSON-LD `NewsArticle`), Google Analytics 4 (`G-J3TJ3KJNNE`) e Google AdSense (`ca-pub-3552150640937820`).
 

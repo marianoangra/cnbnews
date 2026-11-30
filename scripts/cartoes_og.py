@@ -115,7 +115,7 @@ def cartao_cidade(slug, nome, uf):
     d.text((80 - bb[0], y_nome - bb[1]), nome, font=fn, fill=BRANCO)
     fim_nome = y_nome + (bb[3] - bb[1])
     d.text((84, fim_nome + 34), f'Notícias de {nome} ({uf}) hoje', font=fonte(40, 600), fill=BRANCO)
-    d.text((84, H - 86), f'{slug}.news.cnbmobile.com', font=fonte(30, 800), fill=(255, 96, 120))
+    d.text((84, H - 86), f'news.cnbmobile.com/{slug}', font=fonte(30, 800), fill=(255, 96, 120))
     return salvar(img, os.path.join(SAIDA, f'{slug}.jpg'))
 
 

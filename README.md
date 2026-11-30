@@ -1,5 +1,7 @@
 # CNB News
-Portal estático (Hugo). Uma cidade = uma pasta; cada cidade vira `<slug>.news.cnbmobile.com`.
+Portal estático (Hugo). Uma cidade = uma pasta; cada cidade vira `news.cnbmobile.com/<slug>/` (desde 30/11/2026; antes era subdomínio `<slug>.news.cnbmobile.com`, que agora redireciona com 301).
+
+**Como a pasta funciona:** o Hugo gera a cidade em `/cidades/<slug>/` e o `vercel.json` serve `/<slug>/...` a partir dela (rota depois do `filesystem`, então página que já existe na raiz sempre ganha). `/cidades/<slug>/...` e o subdomínio antigo dão 301 para `/<slug>/...`. URL de cidade nos templates: `printf "https://%s/%s/" site.Params.baseDomain $slug`. **Slug de cidade nova não pode ter o nome de uma página da raiz** (`noticias`, `colunas`, `saude`, `busca`, `sobre`…): a página da raiz ganharia e a cidade ficaria inacessível.
 
 ## Contrato para o robô
 - Cidade nova: `content/cidades/<slug>/_index.md` com `title: "Nome (UF)"`.
@@ -16,5 +18,5 @@ Portal estático (Hugo). Uma cidade = uma pasta; cada cidade vira `<slug>.news.c
 - **Polícia nunca recebe foto** (ECA e presunção de inocência).
 - Foto própria de uma matéria: `imagem` + `imagem_credito` (e opcional `imagem_legenda`) no front matter. `imagem` sozinho é ignorado.
 - Nunca usar foto de outro jornal (GZH, G1 etc.): é violação de direito autoral.
-- Estáticos são sempre linkados por `news.cnbmobile.com` (via `absURL`): no subdomínio da cidade, `/fotos/...` cai na rota `/cidades/<slug>/...` e dá 404.
+- Estáticos são sempre linkados com URL absoluta (via `absURL`), herança do tempo do subdomínio de cidade.
 - Editoria (Polícia, Clima, Trânsito…) é deduzida do título em `layouts/partials/editoria.html`; o campo opcional `editoria` no front matter tem prioridade.

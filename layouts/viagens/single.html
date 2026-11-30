@@ -53,7 +53,7 @@
     <span><b>Fonte:</b> texto baseado no verbete <a href="{{ .Params.fonte_url }}" rel="noopener" target="_blank">{{ .Params.fonte_titulo | default "da Wikipédia" }}</a> da Wikipédia, adaptado pela redação. Licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt_BR" rel="license noopener" target="_blank">CC BY-SA 4.0</a>: este guia pode ser reproduzido com o mesmo crédito e a mesma licença.</span>
     <span><i>Guia escrito com apoio de inteligência artificial e revisado pela redação antes de ir ao ar. Horários, preços e acessos mudam: confirme antes de viajar. Achou um erro? <a href="{{ "contato/" | absURL }}">Fale com a redação</a>.</i></span>
   </div>
-  {{ with .Params.cidade }}<p class="fonte"><span>Notícias da cidade: <a href="https://{{ . }}.{{ site.Params.baseDomain }}/">{{ $.Params.cidade_nome | default . }} na CNB News</a></span></p>{{ end }}
+  {{ with .Params.cidade }}<p class="fonte"><span>Notícias da cidade: <a href="https://{{ site.Params.baseDomain }}/{{ . }}/">{{ $.Params.cidade_nome | default . }} na CNB News</a></span></p>{{ end }}
   {{ $outros := first 4 (where (where site.RegularPages "Section" "viagens") "Permalink" "ne" .Permalink) }}
   {{ with $outros }}<div class="leia"><h2 class="bloco-t">Outros guias</h2>{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</div>{{ end }}
   <div class="wa-bar"><span>Mande para alguém</span><button class="btn wa" type="button" data-wa>{{ partial "icone-wa.html" }}WhatsApp</button></div>

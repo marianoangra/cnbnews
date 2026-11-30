@@ -128,7 +128,7 @@
     {{ range $cidades }}{{ if strings.HasSuffix .Title (printf "(%s)" $uf) }}
       {{ $nome := replaceRE ` \([A-Z]{2}\)$` "" .Title }}
       {{ $novo := false }}{{ with .Pages.ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
-      <li><a href="https://{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}.{{ site.Params.baseDomain }}/" data-nome="{{ $nome }}"{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }}</a></li>
+      <li><a href="https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}/" data-nome="{{ $nome }}"{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }}</a></li>
     {{ end }}{{ end }}
     </ul>
   </div>
@@ -140,7 +140,7 @@
       {{ $uf := replaceRE `^.*\(([A-Z]{2})\)$` "$1" .Title }}
       {{ $nome := replaceRE ` \([A-Z]{2}\)$` "" .Title }}
       {{ $novo := false }}{{ with .Pages.ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
-      <li><a href="https://{{ $s }}.{{ site.Params.baseDomain }}/" data-nome="{{ $nome }}"{{ if in $presentes $uf }} data-dup{{ end }}{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }} <small>{{ $uf }}</small></a></li>
+      <li><a href="https://{{ site.Params.baseDomain }}/{{ $s }}/" data-nome="{{ $nome }}"{{ if in $presentes $uf }} data-dup{{ end }}{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }} <small>{{ $uf }}</small></a></li>
     {{ end }}{{ end }}
     </ul>
   </div>

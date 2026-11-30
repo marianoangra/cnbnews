@@ -6,7 +6,7 @@
 {{- $u := .Permalink -}}{{- $c := "" -}}{{- $s := "" -}}{{- $e := "" -}}{{- $ed := "" -}}{{- if ne .Section "colunas" -}}{{- $ed = partial "editoria.html" . -}}{{- end -}}
 {{- if eq .Section "cidades" -}}
   {{- $s = path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) -}}
-  {{- $u = printf "https://%s.%s/%s/" $s site.Params.baseDomain (path.Base .RelPermalink) -}}
+  {{- $u = printf "https://%s/%s/%s/" site.Params.baseDomain $s (path.Base .RelPermalink) -}}
   {{- $c = replaceRE " \\([A-Z]{2}\\)$" "" .Parent.Title -}}
   {{- $e = partial "editoria-nome.html" (partial "editoria.html" .) -}}
 {{- else if eq .Section "noticias" -}}{{- $c = "Brasil" -}}{{- $e = "Brasil" -}}

@@ -57,41 +57,7 @@
       }
     },
     {
-      "src": "/cidades/([a-z0-9-]+)/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "^news[.]cnbmobile[.]com$"
-        }
-      ],
-      "status": 301,
-      "headers": {
-        "Location": "https://$1.news.cnbmobile.com/$2"
-      }
-    },
-    {
       "src": "/((?!api/).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "(?<city>[a-z0-9-]+)[.]news[.]cnbmobile[.]com"
-        }
-      ],
-      "dest": "/cidades/$city/$1",
-      "check": true
-    },
-    {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/cidades/([a-z0-9-]+)/[0-9]{4}-[0-9]{2}-[0-9]{2}-[^/]+/?",
-      "status": 301,
-      "headers": {
-        "Location": "https://$1.news.cnbmobile.com/"
-      }
-    },
-    {
-      "src": "/[0-9]{4}-[0-9]{2}-[0-9]{2}-[^/]+/?",
       "has": [
         {
           "type": "host",
@@ -100,7 +66,35 @@
       ],
       "status": 301,
       "headers": {
-        "Location": "https://$c.news.cnbmobile.com/"
+        "Location": "https://news.cnbmobile.com/$c/$1"
+      }
+    },
+    {
+      "src": "/cidades/([a-z0-9-]+)/?(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "^news[.]cnbmobile[.]com$"
+        }
+      ],
+      "status": 301,
+      "headers": {
+        "Location": "https://news.cnbmobile.com/$1/$2"
+      }
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/([a-z0-9-]+)/?(.*)",
+      "dest": "/cidades/$1/$2",
+      "check": true
+    },
+    {
+      "src": "/cidades/([a-z0-9-]+)/[0-9]{4}-[0-9]{2}-[0-9]{2}-[^/]+/?",
+      "status": 301,
+      "headers": {
+        "Location": "/$1/"
       }
     }
   ],

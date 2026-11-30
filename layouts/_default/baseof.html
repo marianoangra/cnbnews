@@ -1,7 +1,7 @@
 {{- $sec := false -}}
 {{- if eq .Section "cidades" -}}{{- if .IsPage -}}{{- $sec = .Parent -}}{{- else if and (not .IsHome) (not .Sections) -}}{{- $sec = . -}}{{- end -}}{{- end -}}
 {{- $cidade := "" -}}{{- $slug := "" -}}{{- $home := printf "https://%s/" .Site.Params.baseDomain -}}
-{{- with $sec -}}{{- $cidade = .Title -}}{{- $slug = path.Base (strings.TrimSuffix "/" .RelPermalink) -}}{{- $home = printf "https://%s.%s/" $slug site.Params.baseDomain -}}{{- end -}}
+{{- with $sec -}}{{- $cidade = .Title -}}{{- $slug = path.Base (strings.TrimSuffix "/" .RelPermalink) -}}{{- $home = printf "https://%s/%s/" site.Params.baseDomain $slug -}}{{- end -}}
 {{- /* Paleta do modo escuro: UMA fonte, usada no escuro do sistema e no escuro escolhido no botão do topo. */ -}}
 {{- $escuro := "--bg:#111214;--surface:#1b1c20;--ink:#f2f3f5;--ink-2:#cdd0d6;--muted:#9da2ac;--rule:#2b2d33;--red:#e5304b;--red-ink:#ff6078;--black:#000;--wa:#3ccf7a;--up:#3ccf7a;--dn:#ff6078;--mark:#7c5c0a;color-scheme:dark" -}}
 <!DOCTYPE html>
@@ -16,12 +16,12 @@
   <meta name="robots" content="{{ block "robots" . }}{{ .Params.robots | default "max-image-preview:large" }}{{ end }}">
   <meta name="theme-color" content="#0c0d10">
   <link rel="canonical" href="{{ block "canonical" . }}{{ .Permalink }}{{ end }}">
-  {{/* Estáticos SEMPRE pelo domínio principal: no subdomínio da cidade a rota do vercel.json manda /fotos/... para /cidades/<slug>/fotos/... e dá 404. */}}
+  {{/* Estáticos com URL absoluta (absURL). Até 30/11/2026 a cidade era subdomínio e /fotos/... relativo dava 404 lá. */}}
   <link rel="icon" href="{{ "favicon.svg" | absURL }}" type="image/svg+xml">
   <link rel="icon" href="{{ "favicon.png" | absURL }}" sizes="192x192" type="image/png">
   {{- $temOg := and .IsPage (in (slice "noticias" "cidades" "colunas" "viagens" "compras") .Section) -}}
   {{- if not $temOg -}}
-  {{- $url := .Permalink -}}{{- with $slug -}}{{- if not $.IsPage -}}{{- $url = printf "https://%s.%s/" . site.Params.baseDomain -}}{{- end -}}{{- end -}}
+  {{- $url := .Permalink -}}{{- with $slug -}}{{- if not $.IsPage -}}{{- $url = printf "https://%s/%s/" site.Params.baseDomain . -}}{{- end -}}{{- end -}}
   {{ partial "og-padrao.html" (dict "p" (cond (ne $sec false) $sec .) "slug" $slug "titulo" (trim (partial "titulo-pagina.html" .) " \n") "descricao" (trim (partial "descricao-pagina.html" .) " \n") "url" $url) }}
   {{- end }}
   {{ block "meta" . }}{{ end }}
@@ -33,7 +33,7 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J3TJ3KJNNE');</script>
   {{/* Schibsted Grotesk (desenhada para redações) nos títulos e na interface; Newsreader só no texto corrido.
        Fontes servidas pelo próprio site (static/fontes, licença OFL; antes vinham do Google Fonts, que bloqueava a renderização).
-       URL absoluta: no subdomínio da cidade /fontes/ cairia na rota da cidade. O CORS vem do vercel.json. */}}
+       URL absoluta (herança do tempo do subdomínio de cidade). O CORS vem do vercel.json. */}}
   <link rel="preload" href="{{ "fontes/schibsted-grotesk-normal-latin.woff2" | absURL }}" as="font" type="font/woff2" crossorigin>
   <style>
     {{ replace (partial "fontes.css.html" .) "url(/fontes/" (printf "url(%s" ("fontes/" | absURL)) | safeCSS }}
@@ -470,7 +470,7 @@
         {{ partial "clima.html" (dict "slug" $slug "nome" $nomeCidade) }}
         <div class="w w-cambio" data-cambio hidden><span>Dólar <b data-c="USD">–</b></span><span>Euro <b data-c="EUR">–</b></span></div>
       </div>
-      {{/* A busca mora no domínio principal (no subdomínio /busca/ dá 404); na cidade, já filtra por ela. */}}
+      {{/* Na cidade, a busca já filtra por ela. */}}
       <form class="busca" role="search" action="{{ $base }}busca/" method="get">
         <input type="search" name="q" placeholder="{{ if $slug }}Buscar na cidade{{ else }}Buscar na CNB{{ end }}" aria-label="{{ if $slug }}Buscar notícias de {{ $nomeCidade }}{{ else }}Buscar notícias{{ end }}">
         {{ with $slug }}<input type="hidden" name="cidade" value="{{ . }}">{{ end }}

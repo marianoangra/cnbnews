@@ -70,7 +70,7 @@ test('aprovar move pro content certo (com texto editado) e tira da fila', () => 
   const repo = repoFalso();
   const r = moverParaSite({ repo }, 'cidades/pelotas/2026-11-24-pm-apreende.md', undefined, '2026-11-27T15:00:00Z');
   assert.ok(existsSync(join(repo, 'content', 'cidades', 'pelotas', '2026-11-24-pm-apreende.md')));
-  assert.equal(r.url, 'https://pelotas.news.cnbmobile.com/2026-11-24-pm-apreende/');
+  assert.equal(r.url, 'https://news.cnbmobile.com/pelotas/2026-11-24-pm-apreende/');
   assert.equal(listarFila({ repo }).some((i) => i.tipo === 'cidades'), false);
   const editado = '---\ntitle: "Bolsa sobe 6% (editado)"\ndate: 2026-11-26T20:13:39-03:00\n---\n\nNovo texto.\n';
   moverParaSite({ repo }, 'nacional/2026-11-26-bolsa-sobe.md', editado, '2026-11-27T15:00:00Z');

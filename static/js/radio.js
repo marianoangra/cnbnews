@@ -2,7 +2,7 @@
    Sem rádio tocando, nada muda no site (cada clique recarrega a página: AdSense e GA4 como sempre).
    Com a rádio tocando: o clique em link interno busca a página, troca o #pagina (a barra fica), reexecuta
    os scripts da página, atualiza título/URL e manda page_view ao GA4. AdSense NÃO é reinserido (sem refresh de anúncio).
-   Subdomínio de cidade: o link vira news.cnbmobile.com/cidades/<cidade>/... (mesma página; canonical continua no subdomínio). */
+   Cidade mora em news.cnbmobile.com/<cidade>/ desde 30/11/2026. Link antigo de subdomínio vira a mesma página no principal. */
 (function () {
   "use strict";
   var barra = document.querySelector("[data-radio-barra]");
@@ -111,11 +111,11 @@
     barra.hidden = true; document.body.classList.remove("tem-radio"); pinta();
   });
 
-  /* ---------- subdomínio de cidade → mesma página no domínio principal ---------- */
+  /* ---------- subdomínio antigo de cidade (a Vercel já redireciona com 301) → mesma página no principal ---------- */
   function cidadeDoHost(host) { var m = host.match(/^([a-z0-9-]+)\.news\.cnbmobile\.com$/); return m ? m[1] : null; }
   function noPrincipal(u) {
     var c = cidadeDoHost(u.hostname);
-    return c ? new URL("https://" + PRINCIPAL + "/cidades/" + c + u.pathname + u.search + u.hash) : u;
+    return c ? new URL("https://" + PRINCIPAL + "/" + c + u.pathname + u.search + u.hash) : u;
   }
   /* Rádio só navega sem recarregar dentro de uma origem; no subdomínio, o play leva à mesma página no principal. */
   function irParaPrincipal() {
