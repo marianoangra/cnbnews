@@ -1,0 +1,11 @@
+---
+title: "Inscrições para vagas na Educação Infantil municipal de Porto Alegre terminam nesta segunda-feira"
+date: 2026-11-30T09:25:46.920912-03:00
+description: "O prazo final para inscrição nas vagas da educação infantil da rede municipal de Porto Alegre será este domingo."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMingJBVV95cUxNVmJxVHVJSG1wRVBkNE4yVDhTN2lQOVFLYWVOemhjanJ4ZG5Sb3ZwVzdVak5PTEFIVUVXOHhOOEhianVIcWpmZlh3M1l4REdlcHo3UkRMRVpmYTZ3N2RVVElNLUdYNWhLVnY0cjJlOHgzaDEteksxLUlRVDJGUDFRTUpTU2VLMzl5MUZFdDE4cWYxNV9tQUp0TUd6cDFhQ09KbXhMSVlWMUljTklLaVlJZWJuQVZqZHJ4akVCV0tHUGlRX0NTenI2a0diRGIzOE5TLTI3X0FHTVlLenBndTAtQmktN0VyZVRzNGdMWjMzazFnWTZrT2FmVXVvMFQ5Mm5wT3pzdFFSMFZGTENNakwweGR0UDVoVTMwM3pFWmZ3?oc=5"
+---
+
+As inscrições para a educação infantil na rede municipal de Porto Alegre concluem neste dia, com o término do período para candidaturas às vagas.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMingJBVV95cUxNVmJxVHVJSG1wRVBkNE4yVDhTN2lQOVFLYWVOemhjanJ4ZG5Sb3ZwVzdVak5PTEFIVUVXOHhOOEhianVIcWpmZlh3M1l4REdlcHo3UkRMRVpmYTZ3N2RVVElNLUdYNWhLVnY0cjJlOHgzaDEteksxLUlRVDJGUDFRTUpTU2VLMzl5MUZFdDE4cWYxNV9tQUp0TUd6cDFhQ09KbXhMSVlWMUljTklLaVlJZWJuQVZqZHJ4akVCV0tHUGlRX0NTenI2a0diRGIzOE5TLTI3X0FHTVlLenBndTAtQmktN0VyZVRzNGdMWjMzazFnWTZrT2FmVXVvMFQ5Mm5wT3pzdFFSMFZGTENNakwweGR0UDVoVTMwM3pFWmZ3?oc=5).*
