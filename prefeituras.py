@@ -49,6 +49,15 @@ FEEDS_PREFEITURAS = {
     "salvador": "https://salvador.ba.gov.br/feed/",
     "joao-pessoa": "https://www.joaopessoa.pb.gov.br/feed/",
     "macapa": "https://macapa.ap.gov.br/feed/",
+    # Grandes do RJ com texto completo no RSS (30/11/2026; conferidos: todos os itens passam no titulo_bate)
+    "niteroi": "https://niteroi.rj.gov.br/feed/",
+    "sao-goncalo": "https://www.saogoncalo.rj.gov.br/feed/",
+    "nova-iguacu": "https://novaiguacu.rj.gov.br/feed/",
+    "campos-dos-goytacazes": "https://campos.rj.gov.br/feed/",
+    "belford-roxo": "https://prefeituradebelfordroxo.rj.gov.br/feed/",
+    "marica": "https://marica.rj.gov.br/feed/",
+    "nilopolis": "https://nilopolis.rj.gov.br/feed/",
+    "sao-joao-de-meriti": "https://meriti.rj.gov.br/inicio/feed/",
 }
 
 # RSS só com RESUMO: segue o link de cada item e lê a matéria na página (paginas_oficiais.py).
@@ -56,6 +65,7 @@ FEEDS_RESUMO = {
     "rio-de-janeiro": "https://prefeitura.rio/feed/",
     "manaus": "https://www.manaus.am.gov.br/feed/",
     "maceio": "https://maceio.al.gov.br/feed/",
+    "itaborai": "https://site.ib.itaborai.rj.gov.br/feed/",  # RJ, 30/11/2026: página com 3,6-4,2 mil caracteres
 }
 
 # SEM RSS: página de listagem de notícias + padrão do caminho de uma notícia (testados em 27/11/2026).
@@ -92,6 +102,14 @@ PAGINAS_PREFEITURAS = {
     "resende": ("https://resende.rj.gov.br/noticias", r"^/noticias/[a-z0-9-]{15,}"),
     "maringa": ("https://www.maringa.pr.gov.br/noticias", r"^/noticias/[a-z0-9-]{15,}"),
     "mogi-das-cruzes": ("https://www.mogidascruzes.sp.gov.br/noticias", r"^/noticia/[a-z0-9-]{15,}"),
+    # Grandes do RJ sem RSS (30/11/2026): 4 notícias conferidas por cidade (texto >= 1.100 caracteres, data e título batem).
+    # Sem fonte achada: Duque de Caxias e Mesquita (site não respondeu), Barra Mansa (feed vazio), Magé (feed com 1 item),
+    # Itaguaí, Queimados e Araruama. Essas seguem só com o Google Notícias.
+    "petropolis": ("https://www.petropolis.rj.gov.br/noticias", r"^/index\.php/noticias-mobile/\d+-[a-z0-9-]{10,}"),
+    "volta-redonda": ("https://www.voltaredonda.rj.gov.br/noticias/", r"^/comunicacao/noticias/\d+-[a-z]+/\d+-"),
+    "nova-friburgo": ("https://pmnf.rj.gov.br/", r"^/noticia/view/\d+/[a-z0-9-]{10,}"),
+    "angra-dos-reis": ("https://angra.rj.gov.br/", r"^/noticias/\d{2}-\d{2}-\d{4}/[a-z0-9-]{10,}"),
+    "teresopolis": ("https://teresopolis.rj.gov.br/noticias", r"^/noticias/[a-z0-9-]+/[a-z0-9-]{15,}"),
     # Fora (28/11/2026): Curitiba bloqueia robôs na Akamai (403 até no robots.txt; não contornar com UA de navegador);
     # Recife (www2.recife.pe.gov.br) não responde. Essas cidades seguem só com o Google Notícias.
 }
