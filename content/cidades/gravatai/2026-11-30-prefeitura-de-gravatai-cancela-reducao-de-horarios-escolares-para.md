@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Gravataí cancela redução de horários escolares para 2027"
+date: 2026-11-30T10:17:18.881146-03:00
+description: "A prefeitura do município decidiu suspender a medida prevista para diminuir os horários de entrada e saída das escolas municipais no ano que vem."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcE9KQlowSVh5XzAybHRuN1pCTWU0TzIxekJ4SHBNaExwMTItTlQ1dFByVHhGMXlJYm5jU1BiSE56bmlNUHN1UjFYVlVJZ1hVMXBPb0JLWU54a2lxRUNwaFBld3lqQ0swRUhYaWZ2dy02ZXJ6Z2xxOE1fSmFoZWg0UXZhRzVhbFNUZnk5ZVRpZnVfWmpOdXh0cWVIZ3Q0eVBodEdIT0dwM1RSYnZWMkJPUFB2c05lcFZHMEhqTXI2UHdzclF5VDhMODBzT2VWYmVtbTN2QWVhazk3SzJiMldUdVptNGJRV0JUM1lHZzVFTnRPR0NvQ2xWYzltS2tPSDY5NnM3VkRXRlR5cW5kTVRBa0djb29iTXdTZjV4OVNZMUlHN2dSdXN1dQ?oc=5"
+---
+
+O governo municipal de Gravataí anunciou que não vai aplicar a redução nos horários de entrada e saída das escolas públicas programada para o ano de 2027.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcE9KQlowSVh5XzAybHRuN1pCTWU0TzIxekJ4SHBNaExwMTItTlQ1dFByVHhGMXlJYm5jU1BiSE56bmlNUHN1UjFYVlVJZ1hVMXBPb0JLWU54a2lxRUNwaFBld3lqQ0swRUhYaWZ2dy02ZXJ6Z2xxOE1fSmFoZWg0UXZhRzVhbFNUZnk5ZVRpZnVfWmpOdXh0cWVIZ3Q0eVBodEdIT0dwM1RSYnZWMkJPUFB2c05lcFZHMEhqTXI2UHdzclF5VDhMODBzT2VWYmVtbTN2QWVhazk3SzJiMldUdVptNGJRV0JUM1lHZzVFTnRPR0NvQ2xWYzltS2tPSDY5NnM3VkRXRlR5cW5kTVRBa0djb29iTXdTZjV4OVNZMUlHN2dSdXN1dQ?oc=5).*
