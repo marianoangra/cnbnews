@@ -102,6 +102,7 @@
     .badge{background:var(--red);color:#fff;font-weight:900;font-size:1.45rem;letter-spacing:-.02em;padding:9px 10px 8px;border-radius:6px;line-height:1;flex:none}
     .brand-news{font-weight:900;font-size:2.85rem;letter-spacing:-.055em;line-height:.8;color:var(--ink)}
     .brand-txt{display:flex;flex-direction:column;gap:7px;min-width:0}
+    .rod-top p strong{color:#fff}
     .city{font-weight:900;font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:.92;letter-spacing:-.045em}
     .city small{font-size:.78rem;font-weight:800;color:var(--muted);letter-spacing:.04em;margin-left:7px;vertical-align:1.2em}
     .tag{font-size:.78rem;color:var(--muted);font-weight:500}
@@ -461,8 +462,8 @@
       <a class="brand" href="{{ $home }}" aria-label="CNB News{{ with $nomeCidade }} {{ . }}{{ end }}, capa">
         <span class="badge">CNB</span>
         {{ if $cidade }}<span class="brand-txt"><span class="city">{{ $nomeCidade }}{{ with findRE "[A-Z]{2}\\)$" $cidade }}<small>{{ trim (index . 0) ")" }}</small>{{ end }}</span>
-          <span class="tag">CNB News · notícias de {{ $nomeCidade }} e região</span></span>
-        {{ else }}<span class="brand-news">NEWS</span>{{ end }}
+          <span class="tag">CNB News · {{ site.Params.slogan }}</span></span>
+        {{ else }}<span class="brand-txt"><span class="brand-news">NEWS</span><span class="tag">{{ site.Params.slogan }}</span></span>{{ end }}
       </a>
       <div class="widgets">
         {{ if not $slug }}<div class="w w-data"><b id="hoje-d">Hoje</b><span id="hoje">{{ now.Format "02/01/2006" }}</span></div>{{ end }}
@@ -501,7 +502,7 @@
   <footer class="rodape"><div class="wrap">
     <div class="rod-top">
       <a class="brand" href="{{ $base }}" aria-label="CNB News, capa"><span class="badge">CNB</span><span class="brand-news">NEWS</span></a>
-      <p>Notícias de cada cidade do Brasil, a qualquer hora. Redação CNB News · Editor-chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}">Rafael Mariano</a>.</p>
+      <p><strong>{{ site.Params.slogan }}</strong> Notícias de cada cidade do Brasil, a qualquer hora. Redação CNB News · Editor-chefe: <a href="{{ "autor/rafael-mariano/" | absURL }}">Rafael Mariano</a>.</p>
     </div>
     <div class="rod-cols">
       <nav aria-label="Seções"><h4>Seções</h4><a href="{{ $base }}noticias/">Brasil</a><a href="{{ $base }}colunas/">Opinião e colunas</a><a href="{{ $base }}cidades/">Todas as cidades</a><a href="{{ $base }}busca/">Busca</a><a href="{{ $base }}newsletter/">Newsletter</a></nav>
