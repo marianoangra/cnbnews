@@ -1,0 +1,11 @@
+---
+title: "Jovem morto por PM à paisana em confusão no condomínio de Almirante Tamandaré"
+date: 2026-11-30T20:43:49.258777-03:00
+description: "Um jovem foi morto por um policial militar durante uma confusão em condomínio na cidade de Almirante Tamandaré, conforme registrado em vídeo."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1lueUJMVFNuSnV5Y1h0RWZ6QUtkOXdKNXdHSk5Fc3FtNzRtaTZtSHZhMnptT3gzLWhMOEtFV0tucm4wNW80VmhHRGdaUW9PTVBoeDA2QzJNOHFKNjFZODJkSUdmZWoybWFGTzJRV3BJTUJjZ2lHamJTc09YOWpoTDJaUTl3cmpVNWdrU0Q2LWJtYUJaM3lWMDhLUy0wbFF60gGmAUFVX3lxTE55NDcxekFWRm1yNm52Y1RuNXhUQ3dhVnJuRjlTeDhLX3ZtNl9LaDRyNTViMTF3Sl9waHZ6YWhLeFc5TGZ6WEVzNl9tQ0RoeDc4NU91T21yT2dvYVVBZEROcW5hbDR6STR6U3BoSHlfeWlxSkpCVWpYYUQwT3Z1eGF5U2dUaEtwRWp4V2pncVduNjhacmM5Yk5KWlh3NjFjM1F0VHZEbkE?oc=5"
+---
+
+Em Almirante Tamandaré (PR), um jovem perdeu a vida após ser atingido por um policial militar durante uma confronto em condomínio, situação registrada em vídeo que mostra os eventos.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1lueUJMVFNuSnV5Y1h0RWZ6QUtkOXdKNXdHSk5Fc3FtNzRtaTZtSHZhMnptT3gzLWhMOEtFV0tucm4wNW80VmhHRGdaUW9PTVBoeDA2QzJNOHFKNjFZODJkSUdmZWoybWFGTzJRV3BJTUJjZ2lHamJTc09YOWpoTDJaUTl3cmpVNWdrU0Q2LWJtYUJaM3lWMDhLUy0wbFF60gGmAUFVX3lxTE55NDcxekFWRm1yNm52Y1RuNXhUQ3dhVnJuRjlTeDhLX3ZtNl9LaDRyNTViMTF3Sl9waHZ6YWhLeFc5TGZ6WEVzNl9tQ0RoeDc4NU91T21yT2dvYVVBZEROcW5hbDR6STR6U3BoSHlfeWlxSkpCVWpYYUQwT3Z1eGF5U2dUaEtwRWp4V2pncVduNjhacmM5Yk5KWlh3NjFjM1F0VHZEbkE?oc=5).*

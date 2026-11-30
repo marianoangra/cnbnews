@@ -1,0 +1,11 @@
+---
+title: "Procon Móvel realiza atendimento gratuito para consumidores em São Bento do Sapucaí"
+date: 2026-11-30T20:17:47.905785-03:00
+description: "O Procon Móvel está oferecendo serviço de atendimento gratuito aos residentes de São Bento do Sapucaí durante a semana atual."
+fonte: "MEON"
+fonte_url: "https://news.google.com/rss/articles/CBMilAJBVV95cUxNV0NIQXpDdW84SnpLRkZRcmduU1RTSlZ5SHNPWTJVSVZyZ1pmMnhRUU1rSjFPWHhRVUlKU0pBMjRhYVl6MGN6MElzU0d2bmVsYktMV3JaYkJZb2syOWE2RlVOZk5pX1h5ZWE4MnZkc0ZfNzNLVEtocFdSOWI0WUZfZndqSWwyazVNVkd5MGpwaDQ2NHF1bk5Gc2lzb3dsaExtNm5oTjA2NGVidmVBZHZ6R2lHeXdXZldvS0VFQ3oxUmpST2xkZ3E3RGxLbjlZU1BkU09PX3RBWXdkaFFkalN2d1lCdUlDUTlzMjRvdTN2Y3U3eHhpdW14aUNfaEpEbG9ERnBsaFBWNThpWG5EWjE1UFNEUkI?oc=5"
+---
+
+Durante esta semana, o Procon Móvel realizará atendimentos gratuitos para consumidores em São Bento do Sapucaí, sem necessidade de custo adicional para os usuários.
+
+*A informação é de MEON. [Leia a matéria original](https://news.google.com/rss/articles/CBMilAJBVV95cUxNV0NIQXpDdW84SnpLRkZRcmduU1RTSlZ5SHNPWTJVSVZyZ1pmMnhRUU1rSjFPWHhRVUlKU0pBMjRhYVl6MGN6MElzU0d2bmVsYktMV3JaYkJZb2syOWE2RlVOZk5pX1h5ZWE4MnZkc0ZfNzNLVEtocFdSOWI0WUZfZndqSWwyazVNVkd5MGpwaDQ2NHF1bk5Gc2lzb3dsaExtNm5oTjA2NGVidmVBZHZ6R2lHeXdXZldvS0VFQ3oxUmpST2xkZ3E3RGxLbjlZU1BkU09PX3RBWXdkaFFkalN2d1lCdUlDUTlzMjRvdTN2Y3U3eHhpdW14aUNfaEpEbG9ERnBsaFBWNThpWG5EWjE1UFNEUkI?oc=5).*
