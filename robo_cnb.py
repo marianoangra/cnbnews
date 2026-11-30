@@ -792,10 +792,10 @@ def atualizar_sitemap_e_git(novos):
         c_slug = os.path.basename(root_dir)
         if c_slug == "cidades":
             continue
-        urls.append(f"https://{c_slug}.news.cnbmobile.com/")
+        urls.append(f"https://news.cnbmobile.com/{c_slug}/")
         for f in sorted(files, reverse=True):
             if f.endswith(".md") and f != "_index.md":
-                urls.append(f"https://{c_slug}.news.cnbmobile.com/{f[:-3]}/")
+                urls.append(f"https://news.cnbmobile.com/{c_slug}/{f[:-3]}/")
 
     sm = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -806,11 +806,20 @@ def atualizar_sitemap_e_git(novos):
     with open("static/sitemap.xml", "w", encoding="utf-8") as f_sm:
         f_sm.write(sm)
 
+    # Trava velha do git (rig desligada no meio de um commit) bloqueou TODOS os pushes de 29/11 23h57 UTC
+    # a 30/11 14h45 UTC sem ninguém ver (30/11/2026). Só apaga se tiver mais de 10 min: git de verdade não demora isso.
+    trava = os.path.join(".git", "index.lock")
+    if os.path.exists(trava) and time.time() - os.path.getmtime(trava) > 600:
+        os.remove(trava)
+        print("[SYNC] trava velha do git (.git/index.lock) apagada", flush=True)
     subprocess.run(["git", "add", "content/", "static/sitemap.xml"], check=False)
     subprocess.run(["git", "commit", "-m", f"chore(news): publica {novos} noticias e atualiza sitemap"], check=False)
     subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-    subprocess.run(["git", "push", "origin", "main"], check=False)
-    print(f"[SYNC] {novos} noticias enviadas para GitHub/Vercel!", flush=True)
+    push = subprocess.run(["git", "push", "origin", "main"], check=False)
+    if push.returncode == 0:
+        print(f"[SYNC] {novos} noticias enviadas para GitHub/Vercel!", flush=True)
+    else:
+        print(f"[ERRO SYNC] push falhou (código {push.returncode}): {novos} noticias NÃO subiram", flush=True)
 
 def processar_prefeitura(slug, nome, pasta, tz, novos):
     """Comunicados da própria prefeitura (RSS com texto completo, prefeituras.py) viram matéria
