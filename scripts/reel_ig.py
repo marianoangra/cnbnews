@@ -93,7 +93,7 @@ def sem_acento(s):
 
 # ---------- pauta ----------
 def arquivo_local(item):
-    """URL do índice → .md no checkout (nacional: /noticias/<slug>/; cidade: <s>.news.../<slug>/)."""
+    """URL do índice → .md no checkout (nacional: /noticias/<slug>/; cidade: news.../<s>/<slug>/)."""
     slug = item["u"].rstrip("/").rsplit("/", 1)[-1]
     if item["c"] == "Brasil":
         c = os.path.join(RAIZ, "content", "noticias", slug + ".md")
