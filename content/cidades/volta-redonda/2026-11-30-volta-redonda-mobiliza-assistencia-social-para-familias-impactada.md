@@ -1,0 +1,11 @@
+---
+title: "Volta Redonda mobiliza assistência social para famílias impactadas pelas chuvas"
+date: 2026-11-30T06:42:51.026731-03:00
+description: "A prefeitura de Volta Redonda está atendendo famílias afetadas por eventos climáticos ocorridos no fim de semana."
+fonte: "Prefeitura de Volta Redonda"
+fonte_url: "https://news.google.com/rss/articles/CBMiowJBVV95cUxQOTdQQm1xeWx5UlFMNEZOVndOdFM0SW5iNnBpQVRUUUp3ZGs3djJnYmFKckROSnBHQ3JMTHhuRElYbU44bU5uMGY0dkxFMGNCa2dBVV83aHhBNzhZWXpFSUtfN25UekR3TTJjcGJBM3kzZDNEcmtMXzZvd0xGekNUeG9iOWh2Z1d3Z1lqZk04bkJWQWloUjZfN1BDV1hXdnVZQTBhNFZTWlowRnRtMHBUUzB1ZGxnb21hcWQ5RjdRbjNQNC1ibzI1S01YNkRLQU1NS2RCazV5RTBuZS1JQUp1MkR4S1V1dVFkVk0zaHFmT2RQUUpsazQyeDVYcE9oTF9HM3lxYnM1dVhsaGVNRWI1MHZ4RGZNdGRRX2IwSUpINGFRNmM?oc=5"
+---
+
+A administração municipal de Volta Redonda iniciou ações para auxiliar famílias que foram impactadas pelas chuvas registradas na região durante o final da semana.
+
+*A informação é de Prefeitura de Volta Redonda. [Leia a matéria original](https://news.google.com/rss/articles/CBMiowJBVV95cUxQOTdQQm1xeWx5UlFMNEZOVndOdFM0SW5iNnBpQVRUUUp3ZGs3djJnYmFKckROSnBHQ3JMTHhuRElYbU44bU5uMGY0dkxFMGNCa2dBVV83aHhBNzhZWXpFSUtfN25UekR3TTJjcGJBM3kzZDNEcmtMXzZvd0xGekNUeG9iOWh2Z1d3Z1lqZk04bkJWQWloUjZfN1BDV1hXdnVZQTBhNFZTWlowRnRtMHBUUzB1ZGxnb21hcWQ5RjdRbjNQNC1ibzI1S01YNkRLQU1NS2RCazV5RTBuZS1JQUp1MkR4S1V1dVFkVk0zaHFmT2RQUUpsazQyeDVYcE9oTF9HM3lxYnM1dVhsaGVNRWI1MHZ4RGZNdGRRX2IwSUpINGFRNmM?oc=5).*
