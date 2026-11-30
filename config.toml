@@ -11,7 +11,7 @@ enableRobotsTXT = true
   baseDomain = "news.cnbmobile.com"
   # Slogan da marca (cabeçalho e rodapé). Definido pelo Rafael em 30/11/2026.
   slogan = "A verdadeira notícia, sem viés."
-  descricao = "Notícias do Brasil e da sua cidade, 24 horas: política, economia, esportes, saúde e o que acontece em mais de 200 cidades, sempre com a fonte citada."
+  descricao = "Notícias do Brasil e da sua cidade, 24 horas: política, economia, esportes, saúde e o que acontece em mais de 240 cidades, sempre com a fonte citada."
   # Botão da TV CNB no cabeçalho (layouts/partials/ao-vivo.html). Vazio = botão escondido.
   # Use o endereço do canal terminando em /live (ex.: "https://www.youtube.com/@CANAL/live"):
   # o YouTube abre a transmissão atual ou, sem live, a página do canal.

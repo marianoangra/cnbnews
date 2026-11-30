@@ -58,6 +58,11 @@ FEEDS_PREFEITURAS = {
     "marica": "https://marica.rj.gov.br/feed/",
     "nilopolis": "https://nilopolis.rj.gov.br/feed/",
     "sao-joao-de-meriti": "https://meriti.rj.gov.br/inicio/feed/",
+    # RS com texto completo no RSS (30/11/2026; todos os itens passam no titulo_bate)
+    "canoas": "https://canoas.rs.gov.br/noticias/feed/",
+    "bento-goncalves": "https://www.bentogoncalves.rs.gov.br/feed/",
+    "campo-bom": "https://campobom.rs.gov.br/feed/",
+    "sapiranga": "https://sapiranga.rs.gov.br/feed/",
 }
 
 # RSS só com RESUMO: segue o link de cada item e lê a matéria na página (paginas_oficiais.py).
@@ -66,6 +71,8 @@ FEEDS_RESUMO = {
     "manaus": "https://www.manaus.am.gov.br/feed/",
     "maceio": "https://maceio.al.gov.br/feed/",
     "itaborai": "https://site.ib.itaborai.rj.gov.br/feed/",  # RJ, 30/11/2026: página com 3,6-4,2 mil caracteres
+    "alvorada-rs": "https://www.alvorada.rs.gov.br/feed/",  # RS, 30/11/2026
+    "sapucaia-do-sul": "https://sapucaiadosul.rs.gov.br/feed/",  # RS, 30/11/2026
 }
 
 # SEM RSS: página de listagem de notícias + padrão do caminho de uma notícia (testados em 27/11/2026).
@@ -114,6 +121,17 @@ PAGINAS_PREFEITURAS = {
     # Fora de vez: Mesquita (403 para robô; não contornar), Duque de Caxias e Itaguaí (portal sem links de notícia no HTML),
     # Barra Mansa (página da notícia sai sem texto), Queimados (lista mistura páginas fixas, título não sai), Araruama.
     "mage": ("https://mage.rj.gov.br/noticias/", r"^/informacoes/[a-z0-9-]{25,}/?$", {"sem_data": True}),
+    # RS (30/11/2026): 4 notícias conferidas por cidade. Santa Cruz, Vacaria e Ijuí: data some ou sai errada (Ijuí deu 2027)
+    # → só a regra do link novo. Fora: Viamão, Cachoeira do Sul, Uruguaiana, Cachoeirinha, Guaíba e Montenegro (texto não sai),
+    # Novo Hamburgo (título não sai), Livramento (só edital e página velha), Bagé (lista mistura páginas fixas e sem data),
+    # Passo Fundo (RSS só com resumo e a página não abre o texto). Sem lista achada: Gravataí, São Leopoldo, Rio Grande, Erechim,
+    # Lajeado, Esteio, Farroupilha, Gramado, Santa Rosa, Santo Ângelo, Alegrete, Venâncio Aires.
+    "caxias-do-sul": ("https://caxias.rs.gov.br/noticias", r"^/noticias/\d{4}/\d{2}/[a-z0-9-]{15,}"),
+    "santa-maria-rs": ("https://santamaria.rs.gov.br/", r"^/noticias/\d+-[a-z0-9-]{15,}"),
+    "capao-da-canoa": ("https://capaodacanoa.rs.gov.br/", r"^/noticia/view/\d+/[a-z0-9-]{10,}"),
+    "santa-cruz-do-sul": ("https://santacruz.rs.gov.br/", r"^/noticias/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
+    "vacaria": ("https://vacaria.rs.gov.br/", r"^/noticia/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
+    "ijui": ("https://ijui.rs.gov.br/", r"^/noticia/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
     # Fora (28/11/2026): Curitiba bloqueia robôs na Akamai (403 até no robots.txt; não contornar com UA de navegador);
     # Recife (www2.recife.pe.gov.br) não responde. Essas cidades seguem só com o Google Notícias.
 }
@@ -130,7 +148,7 @@ ORGAOS = {
 TITULO_FORA = re.compile(r"previs[aã]o de pautas|^agenda\b|agenda (do|da) (prefeit|governad|vice)|^pauta"
                          # ato oficial não é notícia (portais pequenos misturam licitação e edital na lista de notícias)
                          r"|^(edital|editais|aviso de|preg[aã]o|licita|dispensa|chamamento|convoca|classifica|retifica|homologa"
-                         r"|resultado (final|preliminar)|extrato|portaria|decreto|errata|ata d)"
+                         r"|resultado (final|preliminar)|extrato|portaria|decreto|errata|ata d|ata final)"
                          r"|\bn[º°o]\.?\s*\d+\s*/\s*\d{4}", re.I)
 
 # "Prefeitura do Município de Maringá - Defesa Civil emite alerta" -> "Defesa Civil emite alerta"

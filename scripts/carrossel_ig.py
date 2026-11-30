@@ -170,7 +170,7 @@ def slide_final():
     d.text((72, 640), "As matérias completas,", font=fonte(70), fill=BRANCO)
     d.text((72, 725), "com as fontes, estão no", font=fonte(70), fill=BRANCO)
     d.text((72, 810), "link da bio.", font=fonte(70), fill=VERMELHO)
-    d.text((72, 960), "Notícias do Brasil e de mais de 200 cidades.", font=fonte(38, 600), fill=CINZA)
+    d.text((72, 960), "Notícias do Brasil e de mais de 240 cidades.", font=fonte(38, 600), fill=CINZA)
     d.text((72, H - 110), "news.cnbmobile.com", font=fonte(38, 700), fill=BRANCO)
     return img
 

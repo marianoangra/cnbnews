@@ -220,6 +220,41 @@ CIDADES = [
     ("varre-sai", "Varre-Sai (RJ)", "Varre-Sai RJ"),
     ("vassouras", "Vassouras (RJ)", "Vassouras RJ"),
     ("volta-redonda", "Volta Redonda (RJ)", "Volta Redonda RJ"),
+    # Rio Grande do Sul: as 35 maiores pelo Censo 2022 + Gramado (30/11/2026).
+    ("caxias-do-sul", "Caxias do Sul (RS)", "Caxias do Sul RS"),
+    ("canoas", "Canoas (RS)", "Canoas RS"),
+    ("santa-maria-rs", "Santa Maria (RS)", "Santa Maria RS"),
+    ("gravatai", "Gravataí (RS)", "Gravatai RS"),
+    ("novo-hamburgo", "Novo Hamburgo (RS)", "Novo Hamburgo RS"),
+    ("viamao", "Viamão (RS)", "Viamao RS"),
+    ("sao-leopoldo", "São Leopoldo (RS)", "Sao Leopoldo RS"),
+    ("passo-fundo", "Passo Fundo (RS)", "Passo Fundo RS"),
+    ("rio-grande", "Rio Grande (RS)", "Rio Grande RS"),
+    ("alvorada-rs", "Alvorada (RS)", "Alvorada RS"),
+    ("cachoeirinha-rs", "Cachoeirinha (RS)", "Cachoeirinha RS"),
+    ("santa-cruz-do-sul", "Santa Cruz do Sul (RS)", "Santa Cruz do Sul RS"),
+    ("sapucaia-do-sul", "Sapucaia do Sul (RS)", "Sapucaia do Sul RS"),
+    ("bento-goncalves", "Bento Gonçalves (RS)", "Bento Goncalves RS"),
+    ("bage", "Bagé (RS)", "Bage RS"),
+    ("uruguaiana", "Uruguaiana (RS)", "Uruguaiana RS"),
+    ("erechim", "Erechim (RS)", "Erechim RS"),
+    ("lajeado-rs", "Lajeado (RS)", "Lajeado RS"),
+    ("guaiba", "Guaíba (RS)", "Guaiba RS"),
+    ("ijui", "Ijuí (RS)", "Ijui RS"),
+    ("santana-do-livramento", "Santana do Livramento (RS)", "Santana do Livramento RS"),
+    ("cachoeira-do-sul", "Cachoeira do Sul (RS)", "Cachoeira do Sul RS"),
+    ("santa-rosa", "Santa Rosa (RS)", "Santa Rosa RS"),
+    ("santo-angelo", "Santo Ângelo (RS)", "Santo Angelo RS"),
+    ("esteio", "Esteio (RS)", "Esteio RS"),
+    ("sapiranga", "Sapiranga (RS)", "Sapiranga RS"),
+    ("alegrete", "Alegrete (RS)", "Alegrete RS"),
+    ("farroupilha", "Farroupilha (RS)", "Farroupilha RS"),
+    ("venancio-aires", "Venâncio Aires (RS)", "Venancio Aires RS"),
+    ("montenegro", "Montenegro (RS)", "Montenegro RS"),
+    ("vacaria", "Vacaria (RS)", "Vacaria RS"),
+    ("capao-da-canoa", "Capão da Canoa (RS)", "Capao da Canoa RS"),
+    ("campo-bom", "Campo Bom (RS)", "Campo Bom RS"),
+    ("gramado", "Gramado (RS)", "Gramado RS"),
 ]
 
 # Nome que também é sobrenome, palavra comum ou outra cidade (Eduardo Cunha, "areias",
@@ -265,6 +300,20 @@ CIDADES_AMBIGUAS = {
     "sumare": r"estacao sumare|metro sumare|bairro sumare|sumare \(zona oeste\)|perdizes|alto de pinheiros|vila madalena|sumare, na zona",
     "manaus": "", "maceio": "", "macapa": "", "cuiaba": "", "teresina": "", "aracaju": "", "florianopolis": "",
     "porto-velho": "", "porto-alegre": "", "belo-horizonte": "",
+    # RS (30/11/2026): palavra comum, lago, revolução, país, estado ou cidade de outro estado
+    "rio-grande": r"rio grande do (sul|norte)|\(rn\)|gauch|governo do rio grande|estado do rio grande",
+    "santa-maria-rs": r"\(df\)|\(rn\)|distrito federal|santa maria (da|de|do|madalena)|nossa senhora|igreja|paroquia",
+    "alvorada-rs": r"palacio da alvorada|\(to\)|tocantins|alvorada (do|d.oeste)|(bairro|vila|jardim) alvorada",
+    "cachoeirinha-rs": r"\(pe\)|\(to\)|pernambuc|tocantins|bairro cachoeirinha|cachoeirinha (do|da|de)",
+    "lajeado-rs": r"\(to\)|tocantins|lajeado (novo|grande|do)|bairro lajeado",
+    "canoas": r"canoa havaiana|canoagem|remo|(duas|tres|quatro|cinco|as|das) canoas",
+    "esteio": r"(e|foi|era|como|o|um) esteio",
+    "vacaria": "",
+    "guaiba": r"lago guaiba|orla do guaiba|rio guaiba|margens? do guaiba|nivel do guaiba|cheia do guaiba|(o|no|do|ao) guaiba",
+    "farroupilha": r"revolucao farroupilha|semana farroupilha|farrapos|desfile farroupilha|acampamento farroupilha|parque farroupilha|20 de setembro",
+    "montenegro": r"fernanda montenegro|podgorica|balcas|selecao (de|da) montenegro|montenegro \(pais\)",
+    "gramado": r"gramado (sintetico|natural|do estadio|da arena)|(o|no|ao|pelo|do|um) gramado|estadio|campo de futebol",
+    "santa-rosa": r"(bairro|vila|jardim) santa rosa|niteroi|santa rosa (de|do|da) ",
     # Estado do RJ (30/11/2026): palavra comum, sobrenome, santo, rio, rádio ou cidade de outro estado
     "areal": "",
     "cordeiro": "",
@@ -301,7 +350,9 @@ CIDADES_AMBIGUAS = {
 # Capitais que a imprensa escreve com artigo ("Prefeitura do Recife", "no Rio de Janeiro").
 CIDADES_COM_ARTIGO = {"recife", "rio-de-janeiro"}
 # Capitais em que a manchete que COMEÇA pelo nome ("João Pessoa recebe voo...") é quase sempre a cidade.
-CIDADES_INICIO_OK = {"joao-pessoa", "recife", "salvador", "belem", "rio-de-janeiro"}
+CIDADES_INICIO_OK = {"joao-pessoa", "recife", "salvador", "belem", "rio-de-janeiro",
+                     # RS: a manchete que começa pelo nome ("Canoas abre...", "Gramado recebe...") é a cidade
+                     "canoas", "gramado", "santa-rosa", "vacaria", "esteio", "alvorada-rs", "rio-grande", "guaiba", "farroupilha", "montenegro"}
 
 def nome_como_lugar(slug, cidade_pura, manchete, uf="sp"):
     c = re.escape(normalizar(cidade_pura))
