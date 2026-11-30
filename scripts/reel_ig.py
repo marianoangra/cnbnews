@@ -142,8 +142,9 @@ def candidatos(itens, n):
         pontos = len(SERVICO.findall(i["t"] + " " + i.get("d", ""))) * 3 + len(SERVICO.findall(corpo[:1500]))
         if pontos < 3:
             continue
-        out.append((pontos + (2 if i["c"] == "Brasil" else 0), i, campos, corpo))
-    out.sort(key=lambda x: -x[0])
+        out.append((pontos, i, campos, corpo))
+    # Nacional primeiro, sempre (pedido do Rafael, 30/11/2026: alcança o país todo); cidade só completa a leva.
+    out.sort(key=lambda x: (x[1]["c"] != "Brasil", -x[0]))
     return out[:n]
 
 
