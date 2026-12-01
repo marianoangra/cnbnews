@@ -1,0 +1,11 @@
+---
+title: "Previsão do tempo em Cachoeiro de Itapemirim para segunda-feira"
+date: 2026-12-01T03:03:07.154514-03:00
+description: "A previsão climática atualizada para Cachoeiro de Itapemirim indica as condições meteorológicas esperadas nesta segunda-feira."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUXI5VU5XTFhGc3Q3UV9yU2VjYlBoOFh2VE51SndwR2FyQWZTR1pFV1A2RGtOb1BDendJclo4N2YzLVpEbjZyWUhVcWxwcTlHTjJYWlBUcjNhZjZHOTBOclJHOE9ETDY1NTZWX1J1UXozNExYUXFKZzJhbjMxMzR1clhKUlR6enF4bnVQWllDUjlERlZCQ2x6VDhMNEk0cG5ORGJ3eDdsMFUzRWx2ZDhGanY4VC0wT1FYamwzc00tTkpRcG1qUjl0SFBnSjlBM2dPU0w5V2ZPLWhfUHdoT3Rib01VbTFhOFFueV9KOHhZNHJFTDFzM21mLVlvb0tzN1V0QVFzS2JOckdtNGN3MDNGRXAzZlJVYW9oWnc?oc=5"
+---
+
+Cachoeiro de Itapemirim terá uma previsão do tempo detalhada hoje, com informações sobre o clima previsto para a segunda-feira.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMimgJBVV95cUxPUXI5VU5XTFhGc3Q3UV9yU2VjYlBoOFh2VE51SndwR2FyQWZTR1pFV1A2RGtOb1BDendJclo4N2YzLVpEbjZyWUhVcWxwcTlHTjJYWlBUcjNhZjZHOTBOclJHOE9ETDY1NTZWX1J1UXozNExYUXFKZzJhbjMxMzR1clhKUlR6enF4bnVQWllDUjlERlZCQ2x6VDhMNEk0cG5ORGJ3eDdsMFUzRWx2ZDhGanY4VC0wT1FYamwzc00tTkpRcG1qUjl0SFBnSjlBM2dPU0w5V2ZPLWhfUHdoT3Rib01VbTFhOFFueV9KOHhZNHJFTDFzM21mLVlvb0tzN1V0QVFzS2JOckdtNGN3MDNGRXAzZlJVYW9oWnc?oc=5).*
