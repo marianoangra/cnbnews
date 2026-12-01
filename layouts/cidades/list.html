@@ -4,6 +4,30 @@
 {{ define "descricao" }}{{ if .Sections }}Edições locais da CNB News: notícias de cada cidade, com a fonte citada.{{ else }}Notícias de {{ .Title }} hoje: prefeitura, serviços, saúde, trânsito e o que acontece na cidade, com a fonte citada.{{ end }}{{ end }}
 {{/* Cidade sem notícia é página vazia (soft 404 para o Google): fora do índice até ter conteúdo. */}}
 {{ define "robots" }}{{ if and (not .Sections) (not .Pages) }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
+{{/* Dados estruturados das capas: CollectionPage + ItemList (as matérias da página) + BreadcrumbList.
+     Cidade sem notícia (noindex) fica sem. O .Paginate repete os argumentos do resto do arquivo. */}}
+{{ define "meta" }}
+{{- $raiz := printf "https://%s/" site.Params.baseDomain -}}
+{{- $s := newScratch -}}
+{{- if .Sections -}}
+{{- $url := printf "%scidades/" $raiz -}}
+{{- range $i, $c := .Sections.ByTitle -}}{{- $s.Add "itens" (slice (dict "@type" "ListItem" "position" (add $i 1) "name" $c.Title "url" (printf "%s%s/" $raiz (path.Base (strings.TrimSuffix "/" $c.RelPermalink))))) -}}{{- end -}}
+{{- $s.Set "ld" (slice (dict "@context" "https://schema.org" "@type" "CollectionPage" "name" "Cidades · CNB News" "url" $url "inLanguage" "pt-BR" "isPartOf" (dict "@type" "WebSite" "name" "CNB News" "url" $raiz) "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len .Sections) "itemListElement" ($s.Get "itens")))  (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "CNB News" "item" $raiz) (dict "@type" "ListItem" "position" 2 "name" "Cidades" "item" $url)))) -}}
+{{- else if .Pages -}}
+{{- $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) -}}
+{{- $base := printf "%s%s/" $raiz $slug -}}
+{{- $nome := replaceRE " \\([A-Z]{2}\\)$" "" .Title -}}
+{{- $todas := .Pages.ByDate.Reverse -}}
+{{- $pag := .Paginate (after 10 $todas) 30 -}}
+{{- $url := $base -}}{{- $lista := first 10 $todas -}}
+{{- if gt $pag.PageNumber 1 -}}{{- $url = printf "%spage/%d/" $base $pag.PageNumber -}}{{- $lista = $pag.Pages -}}{{- end -}}
+{{- range $i, $p := $lista -}}{{- $s.Add "itens" (slice (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" (printf "%s%s/" $base (path.Base $p.RelPermalink)))) -}}{{- end -}}
+{{- $s.Set "ld" (slice (dict "@context" "https://schema.org" "@type" "CollectionPage" "name" (printf "Notícias de %s" $nome) "url" $url "inLanguage" "pt-BR" "about" (dict "@type" "City" "name" $nome) "isPartOf" (dict "@type" "WebSite" "name" "CNB News" "url" $raiz) "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $lista) "itemListElement" ($s.Get "itens")))  (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "CNB News" "item" $raiz) (dict "@type" "ListItem" "position" 2 "name" "Cidades" "item" (printf "%scidades/" $raiz)) (dict "@type" "ListItem" "position" 3 "name" $nome "item" $base)))) -}}
+{{- end -}}
+{{- with $s.Get "ld" }}
+<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end }}
+{{ end }}
 {{ define "main" }}
 {{ if .Sections }}
   {{/* /cidades/ : índice de todas as edições locais */}}
@@ -32,6 +56,8 @@
   {{ $g := newScratch }}
   {{ range $todas }}{{ $g.Add (partial "editoria.html" .) (slice .) }}{{ end }}
 
+  {{/* H1 da capa = assunto da página (o nome da cidade já aparece no cabeçalho); a manchete é h2.lead-t, como na editoria. */}}
+  <h1 class="sr">Notícias de {{ $nome }} hoje</h1>
   <div class="hm">
     <div class="hm-main">
       {{ with index $todas 0 }}
@@ -43,7 +69,7 @@
           {{ with $f }}<figure>{{ partial "fig.html" (dict "f" . "u" $u "w" 1280 "h" 853) }}{{ partial "foto-cred.html" . }}</figure>{{ end }}
           <div>
           <span class="ed">{{ partial "editoria-nome.html" $ed }}</span>
-          <h1><a href="{{ $u }}">{{ .Title }}</a></h1>
+          <h2 class="lead-t"><a href="{{ $u }}">{{ .Title }}</a></h2>
           {{ with .Description }}<p class="dek">{{ . }}</p>{{ end }}
           {{ partial "tempo.html" . }}
           {{ with first 3 (after 1 $todas) }}<ul class="rel">{{ range . }}<li><a href="{{ $base }}{{ path.Base .RelPermalink }}/">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}

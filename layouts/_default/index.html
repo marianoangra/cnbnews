@@ -9,12 +9,13 @@
 {{ $usadas := newScratch }}
 {{ $hoje := now.Format "2006-01-02" }}
 {{ with $fonte }}
+<h1 class="sr">CNB News: notícias do Brasil e da sua cidade</h1>
 <div class="hm">
   <div class="hm-main">
     {{ with index . 0 }}{{ $l := partial "link-capa.html" . }}
     <article class="lead">
       <span class="ed">{{ $l.rotulo }}</span>
-      <h1><a href="{{ $l.u }}">{{ .Title }}</a></h1>
+      <h2 class="lead-t"><a href="{{ $l.u }}">{{ .Title }}</a></h2>
       {{ with .Description }}<p class="dek">{{ . }}</p>{{ end }}
       <ul class="rel">
         {{ range first 4 (after 1 $fonte) }}{{ $m := partial "link-capa.html" . }}<li><a href="{{ $m.u }}">{{ .Title }}</a></li>{{ end }}
