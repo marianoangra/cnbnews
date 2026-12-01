@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Criciúma realiza última edição do mutirão de limpeza 'Criciúma, Quem Ama Cuida' em 2026"
+date: 2026-12-01T08:12:29.510566-03:00
+description: "A prefeitura de Criciúma realizará a última edição do evento de limpeza com o tema 'Criciúma, Quem Ama Cuida' para o ano de 2026."
+fonte: "Blog do Prisco"
+fonte_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm5MSEFBRkNqSmtXUTZJMzNBSlZ5ckg5cFV0LTRUMDdsb3JyTWpvWm5rSDBzYTZadUdERmY0UnZSRTdHOEE4a2FxRXptT2lHZ1IwcEFvSnBEdk5jVWR2NUZFd2NxUVROU250NWFoTExNUkZrRVJwN1gzQzVUOTJ1ZU94ZS1nTHhnclJxMU9NTlh6dUdLUFMyTTFJQUpwVzlOWlJyck95OWNMSzJySzMxZTQ2VmtqNVBrTlJRSm9B0gHDAUFVX3lxTFBlN2RUZkc5WFF0ZnJnR3k4UUVQeU1XREZ3N05ZT0NiRlNyc0ZNdUZHRnhhZWpPeGJEcGRrQ1owQlZZSC1JRmVCLTQwTTgyYlJpVnBUSEpsTENQZWtlMVNPUlpCYXhOUXdCZ0FVbHZkT2Zic2RxVU1Id2NqMi1tbmlCOEtBM3RWSld2ZTZiNFc5Z1NkQ0trTEwyMk9sMDJUaFJnZHdVODQtcFZueUxrN3N2dHJjT0YyMlR4X3FRSk5heWcyQQ?oc=5"
+---
+
+A Prefeitura Municipal de Criciúma está programando a última etapa do mutirão de limpeza denominado 'Criciúma, Quem Ama Cuida' que ocorrerá em 2026.
+
+*A informação é de Blog do Prisco. [Leia a matéria original](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm5MSEFBRkNqSmtXUTZJMzNBSlZ5ckg5cFV0LTRUMDdsb3JyTWpvWm5rSDBzYTZadUdERmY0UnZSRTdHOEE4a2FxRXptT2lHZ1IwcEFvSnBEdk5jVWR2NUZFd2NxUVROU250NWFoTExNUkZrRVJwN1gzQzVUOTJ1ZU94ZS1nTHhnclJxMU9NTlh6dUdLUFMyTTFJQUpwVzlOWlJyck95OWNMSzJySzMxZTQ2VmtqNVBrTlJRSm9B0gHDAUFVX3lxTFBlN2RUZkc5WFF0ZnJnR3k4UUVQeU1XREZ3N05ZT0NiRlNyc0ZNdUZHRnhhZWpPeGJEcGRrQ1owQlZZSC1JRmVCLTQwTTgyYlJpVnBUSEpsTENQZWtlMVNPUlpCYXhOUXdCZ0FVbHZkT2Zic2RxVU1Id2NqMi1tbmlCOEtBM3RWSld2ZTZiNFc5Z1NkQ0trTEwyMk9sMDJUaFJnZHdVODQtcFZueUxrN3N2dHJjT0YyMlR4X3FRSk5heWcyQQ?oc=5).*
