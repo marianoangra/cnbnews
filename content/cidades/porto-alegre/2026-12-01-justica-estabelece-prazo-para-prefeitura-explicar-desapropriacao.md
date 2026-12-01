@@ -1,0 +1,11 @@
+---
+title: "Justiça estabelece prazo para prefeitura explicar desapropriação da Casa Azul da Riachuelo em Porto Alegre"
+date: 2026-12-01T03:15:35.067661-03:00
+description: "A Justiça determinou que a prefeitura de Porto Alegre esclareça o andamento da desapropriação do imóvel conhecido como Casa Azul da Riachuelo."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMirgJBVV95cUxOd0xjNjluVDRKOTBaOUgzaHZra2dkbVl0R1NHT1JIR0VlRTBQOEhrSkFOdFRudlgzcnRTNWI3N2NlbEVBNXFVMldpdVlQLUZUcmcwd1Y5MFg3NXpFdFRiZldBTnREWERCTFFodll6bmloeDdmdEpIbXdMc0VvVFFaZ201ckR4djNaUXk3b3lWLXdYeG1HNFg1aE9ISnhfVFdMYlRuQVd2WFRDSkgtaVR6RlVrRnpVRmhsUFd0ZkJJa19UN2Y1SVlrN041Q0JJU2Zxd3Z6SDlBS3A0bXZQZEdDYmtObFowc3kzTl9GUC1rYkg0QkpHOWQ3QTFPRWpSd3cxSC1ldUpEVU9VQW5yNV9LNXM0UGJPZnkzNGFLckd6cmE1TWlLUGZiV2Ytd1FzZw?oc=5"
+---
+
+O juiz estabeleceu um prazo para que a prefeitura de Porto Alegre informe sobre os procedimentos relacionados à desapropriação do imóvel denominado Casa Azul da Riachuelo.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMirgJBVV95cUxOd0xjNjluVDRKOTBaOUgzaHZra2dkbVl0R1NHT1JIR0VlRTBQOEhrSkFOdFRudlgzcnRTNWI3N2NlbEVBNXFVMldpdVlQLUZUcmcwd1Y5MFg3NXpFdFRiZldBTnREWERCTFFodll6bmloeDdmdEpIbXdMc0VvVFFaZ201ckR4djNaUXk3b3lWLXdYeG1HNFg1aE9ISnhfVFdMYlRuQVd2WFRDSkgtaVR6RlVrRnpVRmhsUFd0ZkJJa19UN2Y1SVlrN041Q0JJU2Zxd3Z6SDlBS3A0bXZQZEdDYmtObFowc3kzTl9GUC1rYkg0QkpHOWQ3QTFPRWpSd3cxSC1ldUpEVU9VQW5yNV9LNXM0UGJPZnkzNGFLckd6cmE1TWlLUGZiV2Ytd1FzZw?oc=5).*
