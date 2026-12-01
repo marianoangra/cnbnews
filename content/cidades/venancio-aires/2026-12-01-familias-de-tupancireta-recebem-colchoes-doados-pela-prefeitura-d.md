@@ -1,0 +1,11 @@
+---
+title: "Famílias de Tupanciretã recebem colchões doados pela prefeitura de Venâncio Aires"
+date: 2026-12-01T13:00:35.436490-03:00
+description: "Famílias afetadas por um temporal em Tupanciretã foram beneficiadas com colchões oferecidos pela prefeitura de Venâncio Aires."
+fonte: "Correio do Povo"
+fonte_url: "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQmpCanVHS1dQZzJOWk8xVUs4LWR0X2dmQ3dZWGRHdG02bklwV3NaSXpHT28yRVYyc0JqbGx5dUZwNUNrdWJxbmxvTDBfbTBZZHgzNjJENUJYdWlBZWdLSUNIekJpZk1IWVFNSHp5a2lfd3Z6ZWhPYmZBbV9jNjQ4LUxPMk81N1RNdzRSd3pBcXUyWXhpcWkxUVJNRUJDYjlZVGVJcnlCSHY1QTJZMEQ2S05EOU05ZFpTY2ViQmZKN3dzQVloZ0xrMjdIR2QwV2kwMkRwQ0ZnM18xMWp2NXRHeE55N2JCSDA2OTZaWFQ3N2xXT251ZXpnUUwyZ0dPdkk?oc=5"
+---
+
+A prefeitura de Venâncio Aires realizou doação de colchões para famílias que perderam moradia durante o evento climático em Tupanciretã.
+
+*A informação é de Correio do Povo. [Leia a matéria original](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQmpCanVHS1dQZzJOWk8xVUs4LWR0X2dmQ3dZWGRHdG02bklwV3NaSXpHT28yRVYyc0JqbGx5dUZwNUNrdWJxbmxvTDBfbTBZZHgzNjJENUJYdWlBZWdLSUNIekJpZk1IWVFNSHp5a2lfd3Z6ZWhPYmZBbV9jNjQ4LUxPMk81N1RNdzRSd3pBcXUyWXhpcWkxUVJNRUJDYjlZVGVJcnlCSHY1QTJZMEQ2S05EOU05ZFpTY2ViQmZKN3dzQVloZ0xrMjdIR2QwV2kwMkRwQ0ZnM18xMWp2NXRHeE55N2JCSDA2OTZaWFQ3N2xXT251ZXpnUUwyZ0dPdkk?oc=5).*
