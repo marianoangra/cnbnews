@@ -1,0 +1,21 @@
+---
+title: "Último foragido por latrocínio em Rio das Ostras troca tiros com policiais e é baleado em Cantagalo"
+description: "Um suspeito de latrocínio que fugiu do Rio das Ostras foi atingido por disparos policiais após confronto em Cantagalo."
+fonte: "Clique Diário"
+fonte_url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjk4dGkyWDdJWVFuOGkyaGZVdS1ZTEFEa2RodXlkN0ZjYVdES0ZDV2xlZHB2V0ZUaVlmb3hYVXVkbTZ0b1pITmlBempDOXRJOHdHMHJvNXQzNGU0V3VfWkRneHhfS2dJWVVpajNoNXNXQ0VnSnd0NUdRRElWTGFnejk5MXpIX3h5NDA0M2R0aGRjNlpoYkRsbnVWUHRFaGxVVExUUXVKd1ltQ081VFg2TFdoamRHN1hxai1NbDFaUGxuNFJuSlJhSXJpVkU0UTdlZi1fYk5QVGFGTFUxUDlkZFlUUWVFb3pG0gHuAUFVX3lxTE9mRTVINnpQZUZHRVVmVW90M2dvNklUTHFwTGxGT3huLVM2TzNWU1ZWa3R1ejRqQUZVMEpXQnY3U0xTYkNMMFZxTE9LVHdKM0U2eWlqMldjenc0MzJZaXAzZzZhTzRsb3JjMFQ5WTIxd29ZQlIxVGUxMzBpU1NSN1lobVZfclJQUDkzQVM0azdsRl84VWhyOXpESERRcHE3MVdpeUpkdFlMUklvdTZOTEpOT1psUXhKb3R1bHN5QlJfR0FBa0hOT18zZ3FRSWl2ZU9KTDRXbEJNdWMwV281X1U2T3NhQlYyalBhOTA3THc?oc=5"
+score_sensibilidade: 5
+requer_aprovacao_humana: false
+motivos_revisao:
+  - "crime violento"
+date: 2026-12-01T13:45:58-03:00
+criado_em: 2026-11-30T19:39:06.845939-03:00
+aprovado_por: "Rafael Mariano"
+aprovado_em: 2026-12-01T13:45:58-03:00
+draft: false
+---
+
+O último foragido conhecido por cometimento de latrocínio em Rio das Ostras trocou tiros com agentes de segurança e acabou sendo baleado no município de Cantagalo.
+
+*A informação é de Clique Diário. [Leia a matéria original](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjk4dGkyWDdJWVFuOGkyaGZVdS1ZTEFEa2RodXlkN0ZjYVdES0ZDV2xlZHB2V0ZUaVlmb3hYVXVkbTZ0b1pITmlBempDOXRJOHdHMHJvNXQzNGU0V3VfWkRneHhfS2dJWVVpajNoNXNXQ0VnSnd0NUdRRElWTGFnejk5MXpIX3h5NDA0M2R0aGRjNlpoYkRsbnVWUHRFaGxVVExUUXVKd1ltQ081VFg2TFdoamRHN1hxai1NbDFaUGxuNFJuSlJhSXJpVkU0UTdlZi1fYk5QVGFGTFUxUDlkZFlUUWVFb3pG0gHuAUFVX3lxTE9mRTVINnpQZUZHRVVmVW90M2dvNklUTHFwTGxGT3huLVM2TzNWU1ZWa3R1ejRqQUZVMEpXQnY3U0xTYkNMMFZxTE9LVHdKM0U2eWlqMldjenc0MzJZaXAzZzZhTzRsb3JjMFQ5WTIxd29ZQlIxVGUxMzBpU1NSN1lobVZfclJQUDkzQVM0azdsRl84VWhyOXpESERRcHE3MVdpeUpkdFlMUklvdTZOTEpOT1psUXhKb3R1bHN5QlJfR0FBa0hOT18zZ3FRSWl2ZU9KTDRXbEJNdWMwV281X1U2T3NhQlYyalBhOTA3THc?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
