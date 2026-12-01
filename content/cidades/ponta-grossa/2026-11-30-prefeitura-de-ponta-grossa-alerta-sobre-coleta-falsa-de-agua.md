@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Ponta Grossa alerta sobre coleta falsa de água"
+date: 2026-11-30T22:45:23.192406-03:00
+description: "A prefeitura de Ponta Grossa informou que há boatos de coleta de água em áreas não autorizadas."
+fonte: "Diário dos Campos"
+fonte_url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVW8zaHMweV9tMlVVR1pnU3J1TW9Bay1BdmQwX1p4bjFlNjV5T19PTnpLSUpZQkxUZDd6LXU1Tlg4WmUtSlppaUFPZDgyVW4ycm40OEZPVldzdFc4VW9lYUJXQWJ0b1RUM0dQRWZHMnFpSEZtUjFKUEx6LWVkZGZabURWaG1qRmZrMzJTQlNJdFBxS2luNy1FNUFTWU3SAaIBQVVfeXFMTjF4LTRDbFJ3YUNyYWtjRHhwUGl5UVl4NVlTbUVqMlRsbE1ncEhLazlCT3NVWm1aMXFvZDNzRTB1amNuOVh5b094NExITzZoUEFpUVBZOU1BTnM4dW56Sl9HVVRYTnlCN1hwSVFrQ3hUaWV0U0xNdWZNRlRmOGx4WXIzUkZaY0MtT0lESXRrNTJCSE80WG54SlpaYjVGeTNreUVR?oc=5"
+---
+
+A Prefeitura Municipal de Ponta Grossa divulgou aviso para os moradores sobre possíveis falsas ações relacionadas à coleta de água, alertando contra medidas não oficiais.
+
+*A informação é de Diário dos Campos. [Leia a matéria original](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVW8zaHMweV9tMlVVR1pnU3J1TW9Bay1BdmQwX1p4bjFlNjV5T19PTnpLSUpZQkxUZDd6LXU1Tlg4WmUtSlppaUFPZDgyVW4ycm40OEZPVldzdFc4VW9lYUJXQWJ0b1RUM0dQRWZHMnFpSEZtUjFKUEx6LWVkZGZabURWaG1qRmZrMzJTQlNJdFBxS2luNy1FNUFTWU3SAaIBQVVfeXFMTjF4LTRDbFJ3YUNyYWtjRHhwUGl5UVl4NVlTbUVqMlRsbE1ncEhLazlCT3NVWm1aMXFvZDNzRTB1amNuOVh5b094NExITzZoUEFpUVBZOU1BTnM4dW56Sl9HVVRYTnlCN1hwSVFrQ3hUaWV0U0xNdWZNRlRmOGx4WXIzUkZaY0MtT0lESXRrNTJCSE80WG54SlpaYjVGeTNreUVR?oc=5).*
