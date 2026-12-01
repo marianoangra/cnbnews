@@ -1,0 +1,11 @@
+---
+title: "Previsão do tempo em Jaboatão dos Guararapes para segunda-feira"
+date: 2026-12-01T09:09:44.764677-03:00
+description: "A previsão climática atual de Jaboatão dos Guararapes indica como será o clima nesta segunda-feira."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTlRuY2tQYWYyTkM0VWJrYVJ2WGVrdHI1VG1ON3hrbE5saTd4VGtjNER4bjlELTk4VFFsaU5FSXhINmNJR25icHIzX1pmUzEzdUhwVW1mZEpwT014b0VyVmpNUlFDU0NoYkVOWXlES1E5LU15ZWtXa1ZKM1hGS3NBYW9ISWFhTnZyblI3d0xRTjU2WlQwdXh5c3lpQ2xmdGZxNGg0RElTbkhlbU9ldE11MzdOMG5IR1VNX2ZBTFAyMEZiQk5hMy1BWXh2V0ZndldpeEdZUnJJeFF6QW15bDZXbjBfcUJZakZ0ZVJJTUV6Y0JJWkkwcVVGdW84dVZpd3d2M1d4VHJOUTNqR25QVVFpQjFHWGVwd0Nnanc?oc=5"
+---
+
+Jaboatão dos Guararapes terá uma previsão do tempo detalhada hoje, mostrando as condições climáticas esperadas para a segunda-feira.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMimgJBVV95cUxNTlRuY2tQYWYyTkM0VWJrYVJ2WGVrdHI1VG1ON3hrbE5saTd4VGtjNER4bjlELTk4VFFsaU5FSXhINmNJR25icHIzX1pmUzEzdUhwVW1mZEpwT014b0VyVmpNUlFDU0NoYkVOWXlES1E5LU15ZWtXa1ZKM1hGS3NBYW9ISWFhTnZyblI3d0xRTjU2WlQwdXh5c3lpQ2xmdGZxNGg0RElTbkhlbU9ldE11MzdOMG5IR1VNX2ZBTFAyMEZiQk5hMy1BWXh2V0ZndldpeEdZUnJJeFF6QW15bDZXbjBfcUJZakZ0ZVJJTUV6Y0JJWkkwcVVGdW84dVZpd3d2M1d4VHJOUTNqR25QVVFpQjFHWGVwd0Nnanc?oc=5).*

@@ -1,0 +1,11 @@
+---
+title: "Rebouças repassa R$ 40 mil para campanha de Natal do comércio local"
+date: 2026-12-01T10:09:55.585385-03:00
+description: "A cidade de Rebouças destinou R$ 40 mil para a campanha de Natal do comércio local, conforme informado pela mídia."
+fonte: "aRede"
+fonte_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmctUVVLME9haXFvVE9vdkN6a0lERjl6bkNlMllPdFlFTGkyemE2dVp4NmRlSmRxc3FhU2hkVWZ0ZTRYZ01uUVFCYmNRQjA3aXIwQ0MwWi00UzV2QVN1Yl9sUFlGT2VTcGhvbmJXUmZuSk9RbHBmT3NqWVFZanFkVlNGd05DM2R1TFdIUDRSN1lFNV9GYU1yZTl0b2pQVXJJUlpSVFNzVkNrd9IBsgFBVV95cUxOMVI1Sy0wQlF5ejZFS0JRdGEtMGMtcC1qZlhwenRKeEZjZEQ5TlBwc0pUVjVNb1RhSXRVREZmS2xHRlJCX1gwZ1p0ajE1eHBGamlQLW9Dbm05aWdCZFlJYkEyanRLOExHZ2JVUUxhc2xLVW9wQW9YaHJOLXNWaHJzdXQ4dFYxaXdrcHBMNGFJNUtocHJ3bXZpQ254TVRmVkVRdEFNZlFCdjBHTy1mUzZ6cmVn?oc=5"
+---
+
+Rebouças repassou R$ 40 mil para financiar a campanha de Natal do comércio local, segundo dados divulgados por uma fonte.
+
+*A informação é de aRede. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmctUVVLME9haXFvVE9vdkN6a0lERjl6bkNlMllPdFlFTGkyemE2dVp4NmRlSmRxc3FhU2hkVWZ0ZTRYZ01uUVFCYmNRQjA3aXIwQ0MwWi00UzV2QVN1Yl9sUFlGT2VTcGhvbmJXUmZuSk9RbHBmT3NqWVFZanFkVlNGd05DM2R1TFdIUDRSN1lFNV9GYU1yZTl0b2pQVXJJUlpSVFNzVkNrd9IBsgFBVV95cUxOMVI1Sy0wQlF5ejZFS0JRdGEtMGMtcC1qZlhwenRKeEZjZEQ5TlBwc0pUVjVNb1RhSXRVREZmS2xHRlJCX1gwZ1p0ajE1eHBGamlQLW9Dbm05aWdCZFlJYkEyanRLOExHZ2JVUUxhc2xLVW9wQW9YaHJOLXNWaHJzdXQ4dFYxaXdrcHBMNGFJNUtocHJ3bXZpQ254TVRmVkVRdEFNZlFCdjBHTy1mUzZ6cmVn?oc=5).*
