@@ -1,0 +1,11 @@
+---
+title: "Previsão do tempo em Ribeirão das Neves para terça-feira"
+date: 2026-12-01T14:44:53.138394-03:00
+description: "A previsão climática atual de Ribeirão das Neves indica as condições meteorológicas esperadas nesta terça-feira."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS25WWkxnUVNBa1VMRXl6VVRWbmx2cm9jcjA4YUZJUDd4cWN2WnlSV3ctSEp5VmRtbTd4QzNRT0lENkV5MWxSeXRaZnFnUVN3clNzLVlkMFdvWG90akJ1NXh3Ti1qaUhFZ25UeEdHb2paWkxkdVR1NHM0ZWFQZFM0QVptSWc0MnlsOEtOUjRfNmxTRU1uaXQ2MlVudElydmJIa2dZOTFYLXNYSmpJeU52QndhLVA1dm9pcnJwWmJDUUl1a2NsanhnTHl2OVIxazVTYldxa2d2Yko3TkhKNWw4d2ozczB1WFUzU2JNbFBGOHV6elI0dXZ1RGc0aXU4TW1oUHdYczBrSDBmMXB6ckd3TA?oc=5"
+---
+
+Ribeirão das Neves terá a previsão do tempo divulgada hoje para o clima desta terça-feira, informando como ficará o cenário climático local.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMikAJBVV95cUxQS25WWkxnUVNBa1VMRXl6VVRWbmx2cm9jcjA4YUZJUDd4cWN2WnlSV3ctSEp5VmRtbTd4QzNRT0lENkV5MWxSeXRaZnFnUVN3clNzLVlkMFdvWG90akJ1NXh3Ti1qaUhFZ25UeEdHb2paWkxkdVR1NHM0ZWFQZFM0QVptSWc0MnlsOEtOUjRfNmxTRU1uaXQ2MlVudElydmJIa2dZOTFYLXNYSmpJeU52QndhLVA1dm9pcnJwWmJDUUl1a2NsanhnTHl2OVIxazVTYldxa2d2Yko3TkhKNWw4d2ozczB1WFUzU2JNbFBGOHV6elI0dXZ1RGc0aXU4TW1oUHdYczBrSDBmMXB6ckd3TA?oc=5).*
