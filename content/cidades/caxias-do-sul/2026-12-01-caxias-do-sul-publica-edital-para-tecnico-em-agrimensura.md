@@ -1,0 +1,11 @@
+---
+title: "Caxias do Sul publica edital para Técnico em Agrimensura"
+date: 2026-12-01T07:40:39.112520-03:00
+description: "A cidade de Caxias do Sul lançou um edital para seleção de profissionais qualificados em Agrimensura."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpN2x0Z2ktVVU4OWI3Y25zdzlBcnZjNFVIQnU1ZjFIZUwwWTY4ZE5RelVoYldJYW5tVGo3N1dVLUx1bjAzUGhrVjA5bXNXdVNOeHZfT0hyaUdlS2NlTXpMTzNfMVpiVEt0SVYxVFUybVRYTEZ1cS1RQkJScm5NeDjSAYQBQVVfeXFMUDFZN1ZWYUMyWjFYTldXc3c1eUFZdDM0dlluTVB6aHR4Tk8xWWlCUzFJaG9sWjVBcEs2YWQzYnFmV1RFbXNnVGp4U0Q1cnFOQmpfMUdEOFhWRXhaT2pyX1dxcWVLLVpHMkg0Vzk5Y2dCSHJJRDNLMlcyX0l2R0RqT2dXbW1T?oc=5"
+---
+
+Caxias do Sul divulgou o edital de concursos públicos destinado à contratação de Técnico em Agrimensura, com objetivo de preencher vagas específicas no setor.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpN2x0Z2ktVVU4OWI3Y25zdzlBcnZjNFVIQnU1ZjFIZUwwWTY4ZE5RelVoYldJYW5tVGo3N1dVLUx1bjAzUGhrVjA5bXNXdVNOeHZfT0hyaUdlS2NlTXpMTzNfMVpiVEt0SVYxVFUybVRYTEZ1cS1RQkJScm5NeDjSAYQBQVVfeXFMUDFZN1ZWYUMyWjFYTldXc3c1eUFZdDM0dlluTVB6aHR4Tk8xWWlCUzFJaG9sWjVBcEs2YWQzYnFmV1RFbXNnVGp4U0Q1cnFOQmpfMUdEOFhWRXhaT2pyX1dxcWVLLVpHMkg0Vzk5Y2dCSHJJRDNLMlcyX0l2R0RqT2dXbW1T?oc=5).*
