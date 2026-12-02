@@ -1,0 +1,11 @@
+---
+title: "Carreta tomba na BR-277 em Prudentópolis; veja vídeo"
+date: 2026-12-02T12:25:19.742614-03:00
+description: "Uma carreta descontrole e tombou na rodovia BR-277 em Prudentópolis, com um vídeo disponível para visualização."
+fonte: "aRede"
+fonte_url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGUzeUJ0djNlcDg4bUR4bXZBekd6MVdyRk9uNGFIdmZyUHQ2NGg4alp1RDE4LWJlMnoySlJaOVZVOENEWVM0Rk12VjFNWFp0ajk0OGFIZ2h2X2syeloxYzM5VkJLYlZFODU0RGZ6N0VOVTBfN3RRby1NRzJjYUM2dXJPdnFrblZsanNmVThmTkRWcVR4bmfSAZ4BQVVfeXFMTk5GVG9MUUFySG9Wcnd1ckRlcHhsMWpRY2RpcklkWmdCbDlFNDZhVjIySTY1Qi1fMURxVFd0WGJfbFh3QzdnSmRhb3ctOXJkUHVvWkhDanJPYk1aLVFGWXk2MjQ5c3JXdkMtLVJWVFI3QVdJalgwd05lVXAzZFlJRDQ1c3ZuWUZac1NMNVZBM0xvVWdxcjFxbGotOE5ESVE?oc=5"
+---
+
+Em Prudentópolis (PR), uma carreta perdeu o controle e tombou na via da BR-277, conforme registrado em um vídeo que está sendo compartilhado.
+
+*A informação é de aRede. [Leia a matéria original](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGUzeUJ0djNlcDg4bUR4bXZBekd6MVdyRk9uNGFIdmZyUHQ2NGg4alp1RDE4LWJlMnoySlJaOVZVOENEWVM0Rk12VjFNWFp0ajk0OGFIZ2h2X2syeloxYzM5VkJLYlZFODU0RGZ6N0VOVTBfN3RRby1NRzJjYUM2dXJPdnFrblZsanNmVThmTkRWcVR4bmfSAZ4BQVVfeXFMTk5GVG9MUUFySG9Wcnd1ckRlcHhsMWpRY2RpcklkWmdCbDlFNDZhVjIySTY1Qi1fMURxVFd0WGJfbFh3QzdnSmRhb3ctOXJkUHVvWkhDanJPYk1aLVFGWXk2MjQ5c3JXdkMtLVJWVFI3QVdJalgwd05lVXAzZFlJRDQ1c3ZuWUZac1NMNVZBM0xvVWdxcjFxbGotOE5ESVE?oc=5).*
