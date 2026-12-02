@@ -1,0 +1,11 @@
+---
+title: "Motoristas do transporte escolar de Votorantim paralisam atividades por falta de pão no café da manhã"
+date: 2026-12-02T00:10:42.104355-03:00
+description: "Motoristas que trabalham no transporte escolar de Votorantim interromperam suas atividades em protesto contra a ausência de pão no café da manhã."
+fonte: "Gazeta de Votorantim"
+fonte_url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSmZrcWdjZWg1TXpTVGk2X0NHRHFIQXRtQzFoZWQtdWc0SzhVUmcwd0N6UUlVaVR6WlgwLW9objhBUFZHdTBEQUZtMzJkMHZERWZYU2RVcVQ4dFJVV05QWnM4NmpRNEFLX2xDaDdvMWMxVG9acUVxTTR4YkVzclVCb3F1VUtBNGJONE5kdHM3ZmNROV9STnNpWGlpbjVVR1d5c05mbU4xVUdoWW9WVm9VVFk0dDg0TUdlWEoxMjFIek8tYlplSUhpSXkyUmJORzZ2WHNHRWlXdmpUZnJkSHRFcEg5QUJoZEZ3ZDFRZTFzamNhT282VFM1WmJMekpxcjI4R185czRnRTBrMlBpaFl2aDR6SjFXcDlLTmc?oc=5"
+---
+
+Os motoristas do serviço de transporte escolar em Votorantim suspenderam temporariamente as operações por reclamação sobre não haver pão disponível no café da manhã.
+
+*A informação é de Gazeta de Votorantim. [Leia a matéria original](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSmZrcWdjZWg1TXpTVGk2X0NHRHFIQXRtQzFoZWQtdWc0SzhVUmcwd0N6UUlVaVR6WlgwLW9objhBUFZHdTBEQUZtMzJkMHZERWZYU2RVcVQ4dFJVV05QWnM4NmpRNEFLX2xDaDdvMWMxVG9acUVxTTR4YkVzclVCb3F1VUtBNGJONE5kdHM3ZmNROV9STnNpWGlpbjVVR1d5c05mbU4xVUdoWW9WVm9VVFk0dDg0TUdlWEoxMjFIek8tYlplSUhpSXkyUmJORzZ2WHNHRWlXdmpUZnJkSHRFcEg5QUJoZEZ3ZDFRZTFzamNhT282VFM1WmJMekpxcjI4R185czRnRTBrMlBpaFl2aDR6SjFXcDlLTmc?oc=5).*
