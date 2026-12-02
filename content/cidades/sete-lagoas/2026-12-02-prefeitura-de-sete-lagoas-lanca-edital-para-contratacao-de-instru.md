@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Sete Lagoas lança edital para contratação de instrutores pedagógicos"
+date: 2026-12-02T07:00:26.693592-03:00
+description: "A prefeitura de Sete Lagoas publicou um edital que permite inscrições a partir do dia 1º de dezembro para contratação de profissionais que ensinem oficinas pedagógicas."
+fonte: "Sete Lagoas .com.br"
+fonte_url: "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSHRiX1Y1VEJKa0FkRVdQbk1MVVV1WVd1bXplR0VuWk5LTm5zY0YxU043NnVZWHpkdzVPd012WHhvcFRhNXRRX0l2X0o5d05lNmUzbmJDc28zZ3JKUklGdE8zQUVhOHZRajB1aFNKRHQtcm9iOFpMdHZYVnVCbXNfSEsxSUJldFFBOTBFUWdoUFdCMlZYeDdxRXpBbzlaUmFhTVgyTktiRGlycDlUYTl0ekZFX000eFd0WDNkSmVzVDFtdWdXZkZBdk11X3ZKcWdsVEt1dzNLd1E0MF85b3RUTVh0Q2E4WVhCMWhpbzRST1VOaHd3VXIxUDhUT2I5OUFtcW9BNkFGTUZFeVFOR1JpemZSSy0ydHdXbmxtVlc0aw?oc=5"
+---
+
+A Prefeitura Municipal de Sete Lagoas divulgou um edital com início das inscrições em 1º de dezembro para contratação de instrutores responsáveis por oficinas pedagógicas.
+
+*A informação é de Sete Lagoas .com.br. [Leia a matéria original](https://news.google.com/rss/articles/CBMinwJBVV95cUxQSHRiX1Y1VEJKa0FkRVdQbk1MVVV1WVd1bXplR0VuWk5LTm5zY0YxU043NnVZWHpkdzVPd012WHhvcFRhNXRRX0l2X0o5d05lNmUzbmJDc28zZ3JKUklGdE8zQUVhOHZRajB1aFNKRHQtcm9iOFpMdHZYVnVCbXNfSEsxSUJldFFBOTBFUWdoUFdCMlZYeDdxRXpBbzlaUmFhTVgyTktiRGlycDlUYTl0ekZFX000eFd0WDNkSmVzVDFtdWdXZkZBdk11X3ZKcWdsVEt1dzNLd1E0MF85b3RUTVh0Q2E4WVhCMWhpbzRST1VOaHd3VXIxUDhUT2I5OUFtcW9BNkFGTUZFeVFOR1JpemZSSy0ydHdXbmxtVlc0aw?oc=5).*
