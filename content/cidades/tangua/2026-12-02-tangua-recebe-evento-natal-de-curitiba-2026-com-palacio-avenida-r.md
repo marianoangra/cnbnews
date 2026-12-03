@@ -1,0 +1,11 @@
+---
+title: "Tanguá recebe evento Natal de Curitiba 2026 com Palácio Avenida, Roda-Gigante e show no Parque"
+date: 2026-12-02T21:24:57.363888-03:00
+description: "O evento Natal de Curitiba 2026 incluirá atividades como Palácio Avenida, Roda-Gigante e apresentação musical no Parque Tanguá."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmNnLVJIeE1zNEljSUpfa2JZZVlDYWZhZHp6U1Q2dk5kZGZQQTRHYmxlWnJmR19NWUJNR2IzVGhOVVBMYlQ1WTVBVjlIdDhVU1VYeWNIVHl4bGxnM0RUb0pyZlJSeUJ3ZVlabm1mRU92X21ncXFwMTNzMFJRSGl1N0taQnlMN1lCWUVXYkdqNUhvVUxSdkFPYTI3aWEtVTQ5Sm55UWFSWl9EcGFPbS0zSmRB0gG3AUFVX3lxTE1oTFNSaWlwcWNaQ1ZjTk9iV3hiY1Vuc2J4c0VFY01LcS1kc1otV0RBYzRhdmRjZnphTXpnNVdNc283VF8xaGs3Rm9CT0R0N0RTbUZTVEZlbGkxTDJHSjBLSGhLU01zQ1V5N2FBSkZ4NlY1UDhHN0hLOXpBb1RlMFJPY3BRWHIzV1dSWDdTYnNyRDJHZHlnd0dIaUZoTm5mTk5seGhwajM5MWlOWDVudUFNX092bXY0Zw?oc=5"
+---
+
+Tanguá vai sediar parte das celebrações do Natal de Curitiba 2026 com a presença de um Palácio Avenida, uma Roda-Gigante e um show ao ar livre no Parque Tanguá.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmNnLVJIeE1zNEljSUpfa2JZZVlDYWZhZHp6U1Q2dk5kZGZQQTRHYmxlWnJmR19NWUJNR2IzVGhOVVBMYlQ1WTVBVjlIdDhVU1VYeWNIVHl4bGxnM0RUb0pyZlJSeUJ3ZVlabm1mRU92X21ncXFwMTNzMFJRSGl1N0taQnlMN1lCWUVXYkdqNUhvVUxSdkFPYTI3aWEtVTQ5Sm55UWFSWl9EcGFPbS0zSmRB0gG3AUFVX3lxTE1oTFNSaWlwcWNaQ1ZjTk9iV3hiY1Vuc2J4c0VFY01LcS1kc1otV0RBYzRhdmRjZnphTXpnNVdNc283VF8xaGs3Rm9CT0R0N0RTbUZTVEZlbGkxTDJHSjBLSGhLU01zQ1V5N2FBSkZ4NlY1UDhHN0hLOXpBb1RlMFJPY3BRWHIzV1dSWDdTYnNyRDJHZHlnd0dIaUZoTm5mTk5seGhwajM5MWlOWDVudUFNX092bXY0Zw?oc=5).*

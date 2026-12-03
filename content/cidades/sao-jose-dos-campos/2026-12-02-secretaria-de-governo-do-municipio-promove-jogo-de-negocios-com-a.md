@@ -1,0 +1,11 @@
+---
+title: "Secretaria de Governo do município promove jogo de negócios com alunos da ETEC para vencedores do Parque de Inovação Tecnológica"
+date: 2026-12-02T21:49:48.525163-03:00
+description: "A Secretaria de Governo realizou um evento com alunos da ETEC que levaram seus projetos à Secretaria de Planejamento e Tecnologia da Informação e ao Parque de Inovação Tecnológica em São José dos Campos."
+fonte: "Prefeitura de Caraguatatuba"
+fonte_url: "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQNU9hckNaS28zamtEZm84SWZVLVZnNmZVM25MT2VXRVR2OWUwTjl1TlRIZ1l5bHFCVnNldUJLT0xzbjM2ekxBY1ExcnBPQnYzb3ByN1NCMnFoaFZHZDREZ1lMVnJNUU13TW5Rc016MXBuTUlNaDBCVkFXR0x4cTZsNm1IVmZJS09sLWIxUlpoZ3Y3TkREVEZWWVJsSnp6S3FmZDFlTFlzUFZpX21GeU9PamluVkpwRTQxTFRBUG52R0xuNm5aNjdySGp5UmRMRWYwSF9qLTk5aUtvQzVYdzc2Y2RIbWZIU0YxSldPM1M4MnVvU3VTOVNISHA4UEhlUXVieVlJUnhCcHVfZWNXOWppQUR4NmdZa2NRalNseWlZRkx1cEptcUxGb18yZHJ4WldHVHlwX2I2NHBEcUtEQVVSd25CWUpDSVVHaVdRRmJ3VnNaRGlBRHYzWHNFYVQ?oc=5"
+---
+
+A Secretaria de Governo do município organizou um jogo de negócios envolvendo alunos da ETEC, com os vencedores sendo conduzidos à Secretaria de Planejamento e Tecnologia da Informação e ao Parque de Inovação Tecnológica em São José dos Campos.
+
+*A informação é de Prefeitura de Caraguatatuba. [Leia a matéria original](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQNU9hckNaS28zamtEZm84SWZVLVZnNmZVM25MT2VXRVR2OWUwTjl1TlRIZ1l5bHFCVnNldUJLT0xzbjM2ekxBY1ExcnBPQnYzb3ByN1NCMnFoaFZHZDREZ1lMVnJNUU13TW5Rc016MXBuTUlNaDBCVkFXR0x4cTZsNm1IVmZJS09sLWIxUlpoZ3Y3TkREVEZWWVJsSnp6S3FmZDFlTFlzUFZpX21GeU9PamluVkpwRTQxTFRBUG52R0xuNm5aNjdySGp5UmRMRWYwSF9qLTk5aUtvQzVYdzc2Y2RIbWZIU0YxSldPM1M4MnVvU3VTOVNISHA4UEhlUXVieVlJUnhCcHVfZWNXOWppQUR4NmdZa2NRalNseWlZRkx1cEptcUxGb18yZHJ4WldHVHlwX2I2NHBEcUtEQVVSd25CWUpDSVVHaVdRRmJ3VnNaRGlBRHYzWHNFYVQ?oc=5).*
