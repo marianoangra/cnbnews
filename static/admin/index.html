@@ -249,6 +249,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     api("/api/audiencia").then(function (a) { estado.audiencia = a; if (estado.painel) render(); }, function () {});
     var urg = api("/api/urgentes").then(function (x) { return x.itens || []; }, function () { return []; });
     reelsCarregar();
+    api("/api/melhorias").then(function (m) { estado.melhorias = m; if (estado.painel) render(); }, function () {});
     return Promise.all([api("/api/painel"), api("/api/fila"), urg]).then(function (r) {
       estado.painel = r[0]; estado.fila = r[1].itens || []; estado.urgentes = r[2];
       estado.atualizadoEm = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }); render();
@@ -265,7 +266,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     app.innerHTML =
       '<header class="top"><div class="wrap"><div class="marca"><span class="badge">CNB</span><b>Redação</b><small>empresa de uma pessoa só</small></div>' +
       '<nav class="abas" role="tablist">' +
-      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) +
+      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) + aba("melhorias", "Melhorias" + (estado.melhorias && estado.melhorias.abertas && estado.melhorias.abertas.length ? '<span class="qtd">' + estado.melhorias.abertas.length + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
       '<main class="wrap">' + htmlAlertaTv(p) + htmlAlertaOperacao(p) + '<div class="kpis">' +
       kpi("no site agora", (estado.audiencia && estado.audiencia.agora != null) ? estado.audiencia.agora : "–") + kpi("agentes ON", contaOn().on + " de " + contaOn().total) + kpi("publicadas hoje", r.publicadasHoje) + kpi("na sua fila", r.naFila, true) + kpi("setores", r.setores) +
@@ -273,7 +274,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     document.querySelectorAll("nav.abas button").forEach(function (b) { b.onclick = function () { estado.aba = b.dataset.aba; render(); }; });
     document.getElementById("sair").onclick = function () { salvarToken(""); estado.painel = null; telaLogin(); };
     var c = document.getElementById("conteudo");
-    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else c.innerHTML = htmlNumeros();
+    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else if (estado.aba === "melhorias") c.innerHTML = htmlMelhorias(); else c.innerHTML = htmlNumeros();
     ligar();
   }
   // Faixa vermelha em TODAS as abas quando o vigia da rig (vigia_tv.py) vê a live fora do ar por 6 min ou mais.
@@ -292,6 +293,30 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     var grave = a.some(function (x) { return x.nivel === "grave"; });
     return '<div class="alerta-tv' + (grave ? "" : " alerta-atencao") + '" role="alert"><b>' + (grave ? "Operação com problema" : "Operação: atenção") + "</b><ul>" +
       a.map(function (x) { return "<li>" + esc(x.texto) + "</li>"; }).join("") + "</ul></div>";
+  }
+  // Agente de melhorias (melhorias.ts na rig): regras fixas sobre o que foi medido; só sugere, nunca altera.
+  function htmlMelhorias() {
+    var m = estado.melhorias;
+    if (!m) return '<div class="vazio" style="margin-top:16px">Medindo o portal…</div>';
+    var md = m.medidas || {};
+    var topo = '<p class="sub" style="margin-top:16px">O agente mede o portal na rig e sugere até 5 melhorias por vez, cada uma com o número que a motivou. Ele nunca altera nada: você aceita, adia (some por 7 dias) ou recusa (não volta).</p>' +
+      '<div class="caixa"><h3>Medição de agora</h3><div class="linhas">' +
+      "<div><span>Cidades no portal</span><span>" + md.cidades + "</span></div>" +
+      "<div><span>Com alguma notícia</span><span>" + md.comNoticia + "</span></div>" +
+      "<div><span>Com notícia nos últimos 7 dias</span><span>" + md.ativas7d + "</span></div>" +
+      "<div><span>Com fonte oficial (texto completo)</span><span>" + md.comFonte + "</span></div>" +
+      "<div><span>Com banco de fotos</span><span>" + md.comFotos + "</span></div></div></div>";
+    var abertas = (m.abertas || []).map(function (s) {
+      return '<div class="caixa"><h3>' + esc(s.titulo) + ' <small style="font-weight:600;color:var(--muted)">· esforço ' + esc(s.esforco) + "</small></h3><p>" + esc(s.porque) + "</p>" +
+        (s.exemplos && s.exemplos.length ? '<p class="sub">Exemplos: ' + esc(s.exemplos.join(", ")) + "</p>" : "") +
+        '<p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ok" type="button" data-melhoria="' + esc(s.id) + '" data-acao="aceita" data-titulo="' + esc(s.titulo) + '">Aceitar</button>' +
+        '<button class="btn" type="button" data-melhoria="' + esc(s.id) + '" data-acao="adiada" data-titulo="' + esc(s.titulo) + '">Adiar 7 dias</button>' +
+        '<button class="btn nao" type="button" data-melhoria="' + esc(s.id) + '" data-acao="recusada" data-titulo="' + esc(s.titulo) + '">Recusar</button></p></div>';
+    }).join("") || '<div class="vazio" style="margin-top:16px">Nenhuma sugestão aberta agora.</div>';
+    var aceitas = (m.aceitas || []).length ? '<div class="caixa"><h3>Aceitas, esperando execução</h3><div class="linhas">' + m.aceitas.map(function (a) {
+      return "<div><span>" + esc(a.titulo) + '</span><button class="btn" type="button" data-melhoria="' + esc(a.id) + '" data-acao="feita" data-titulo="' + esc(a.titulo) + '">Marcar como feita</button></div>';
+    }).join("") + "</div></div>" : "";
+    return topo + abertas + aceitas;
   }
   function htmlOperacao(p) {
     var o = p.operacao;
@@ -696,6 +721,12 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     document.querySelectorAll("[data-reel-sim]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelSim, "aprovar", b); }; });
     document.querySelectorAll("[data-reel-recusar]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelRecusar, "recusar", b); }; });
     document.querySelectorAll("[data-wa]").forEach(function (b) { b.onchange = function () { if (b.checked) estado.wa.sel[b.dataset.wa] = 1; else delete estado.wa.sel[b.dataset.wa]; render(); }; });
+    document.querySelectorAll("[data-melhoria]").forEach(function (b) {
+      b.onclick = function () {
+        b.disabled = true;
+        api("/api/melhoria", { id: b.dataset.melhoria, acao: b.dataset.acao, titulo: b.dataset.titulo }).then(function () { return api("/api/melhorias"); }).then(function (m) { estado.melhorias = m; render(); }, function (e) { b.disabled = false; toast(esc(e.message)); });
+      };
+    });
     if ((x = document.getElementById("wa-copiar"))) x.onclick = waCopiar;
     if ((x = document.getElementById("wa-recarregar"))) x.onclick = waCarregar;
     document.querySelectorAll("[data-alerta]").forEach(function (b) { b.onclick = function () { estado.confirmandoAlerta = b.dataset.alerta; render(); }; });

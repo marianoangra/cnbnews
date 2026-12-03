@@ -16,6 +16,7 @@ import { dispararAlerta, listarUrgentes, registrarDecisao } from './urgentes.ts'
 import { decidirReel, listarReels } from './reels.ts';
 import { audiencia } from './audiencia.ts';
 import { painel } from './painel.ts';
+import { decidir as decidirMelhoria, melhorias, type Acao } from './melhorias.ts';
 
 const run = promisify(execFile);
 const AGENTS = resolve(import.meta.dirname, '..', '..');
@@ -225,6 +226,13 @@ export function criarServidor(token: string) {
         const p = decidirReel(raizes, String(b.id ?? ''), { acao, manchete: b.manchete, roteiro: b.roteiro, legenda: b.legenda, motivo: b.motivo }, new Date().toISOString());
         console.log(`[admin] reel ${acao}: ${p.id}`);
         return json(res, 200, { ok: true, item: p });
+      }
+      if (req.method === 'GET' && rota === '/api/melhorias') return json(res, 200, await melhorias(raizes));
+      if (req.method === 'POST' && rota === '/api/melhoria') {
+        const b = await corpoJson(req);
+        decidirMelhoria(raizes, String(b.id ?? ''), String(b.acao ?? '') as Acao, new Date().toISOString(), typeof b.titulo === 'string' ? b.titulo : undefined);
+        console.log(`[admin] melhoria ${b.acao}: ${b.id}`);
+        return json(res, 200, { ok: true });
       }
       if (req.method === 'POST' && rota === '/api/recusar') {
         const b = await corpoJson(req);
