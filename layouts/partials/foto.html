@@ -19,6 +19,11 @@
       {{- if ge (len $col) 3 -}}{{- $c = $col -}}{{- end -}}
       {{- $i := mod (add (add .p.Date.Unix (len .p.Title)) (.n | default 0)) (len $c) -}}
       {{- $r = index $c $i -}}
+      {{- /* Foto escolhida pelo assunto (fotos_assunto.py grava `foto_banco`). Vale se ainda está no banco; com "n" > 0 (capa pedindo
+             outra foto para não repetir) fica o sorteio. */ -}}
+      {{- if and .p.Params.foto_banco (not (.n | default 0)) -}}
+        {{- range where $banco "arquivo" .p.Params.foto_banco -}}{{- $r = . -}}{{- end -}}
+      {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

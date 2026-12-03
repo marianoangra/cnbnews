@@ -1,5 +1,6 @@
 import os, re, time, json, random, urllib.request, urllib.parse, unicodedata, subprocess
 import xml.etree.ElementTree as ET
+import fotos_assunto
 from datetime import datetime, timezone, timedelta
 
 CIDADES = [
@@ -1031,6 +1032,9 @@ def processar_prefeitura(slug, nome, pasta, tz, novos):
                 extra = (f"score_sensibilidade: {score}\nrequer_aprovacao_humana: true\nmotivos_revisao:\n"
                          + "".join(f'  - "{m}"\n' for m in motivos))
             q = lambda v: v.replace(chr(34), chr(92) + chr(34))
+            foto = fotos_assunto.escolher(slug, nome, title, desc, _gerar_json)
+            if foto:
+                extra = f'foto_banco: "{foto}"\n' + extra
             md = (f'---\ntitle: "{q(title)}"\ndate: {agora.isoformat()}\ndescription: "{q(desc)}"\n'
                   f'fonte: "{q(fonte)}"\nfonte_url: "{link}"\nfonte_tipo: "oficial"\n{extra}---\n\n{texto}\n')
             with open(arq, "w", encoding="utf-8") as f_out:
@@ -1155,6 +1159,9 @@ def rodar_ciclo():
                         "requer_aprovacao_humana: true\n"
                         "motivos_revisao:\n" + "".join(f'  - "{m}"\n' for m in motivos)
                     )
+                foto = fotos_assunto.escolher(slug, nome, title, desc, _gerar_json)
+                if foto:
+                    extra = f'foto_banco: "{foto}"\n' + extra
                 md = (
                     f'---\n'
                     f'title: "{title.replace(chr(34), chr(92)+chr(34))}"\n'
