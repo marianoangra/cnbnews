@@ -1,0 +1,180 @@
+{{/* /fotografos/ — cadastro de fotógrafo colaborador e, com ?t=<link pessoal>, envio de fotos.
+     Fala com a rig por /fotografos/api/* (vercel.json → services/agents/src/admin/servidor.ts, rotas /pub/).
+     Cadastro fica pendente até o Editor-Chefe aprovar a pessoa no /admin; foto de pessoa aprovada entra direto no banco. */}}
+{{ define "main" }}
+<style>
+.fot{max-width:720px;margin:28px auto 56px}
+.fot h1{font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.15;margin:0 0 10px}
+.fot .lead{font-size:1.08rem;color:var(--ink-2);margin:0 0 22px}
+.fot h2{font-size:1.15rem;margin:30px 0 10px}
+.fot ul{padding-left:20px;margin:0 0 14px}.fot li{margin:5px 0}
+.fot form{display:grid;gap:14px;margin-top:8px}
+.fot label{display:grid;gap:5px;font-weight:700;font-size:.92rem}
+.fot label small{font-weight:400;color:var(--muted)}
+.fot input[type=text],.fot select,.fot textarea{font:inherit;font-size:16px;height:48px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.fot .aceite{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.92rem;line-height:1.45}
+.fot .aceite input{margin-top:3px;width:18px;height:18px;flex:none}
+.fot button.enviar{font:inherit;font-weight:800;height:50px;border:0;border-radius:6px;background:var(--red);color:#fff;cursor:pointer;padding:0 22px;justify-self:start}
+.fot button.enviar[disabled]{opacity:.55;cursor:default}
+.fot .isca{position:absolute;left:-9999px}
+.fot .msg{margin:0;font-weight:700}.fot .msg.erro{color:var(--red)}
+.fot .termo{border:1px solid var(--rule);border-radius:8px;padding:14px 18px;font-size:.92rem}
+.fot .termo ol{padding-left:20px;margin:6px 0 0}.fot .termo li{margin:6px 0}
+.fot .fila{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.fot .fila li{display:flex;gap:12px;align-items:center;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;margin:0;font-size:.92rem}
+.fot .fila img{width:84px;height:56px;object-fit:cover;border-radius:4px;flex:none}
+.fot .fila input{height:40px}
+.fot .fila .st{margin-left:auto;font-weight:700;white-space:nowrap}.fot .fila .ok{color:#1d8f50}.fot .fila .mal{color:var(--red)}
+</style>
+<article class="fot">
+  <div id="fot-cadastro">
+    <h1>Fotografa a sua cidade? Mostre no CNB News</h1>
+    <p class="lead">Estamos montando um banco de fotos autênticas de cada cidade do Brasil, feitas por quem mora nela. Sua foto ilustra as notícias da cidade, sempre com o seu nome e o link do seu Instagram.</p>
+    <h2>Como funciona</h2>
+    <ul>
+      <li>Você faz o cadastro abaixo e a redação analisa.</li>
+      <li>Aprovado, você recebe um link pessoal para enviar fotos quando quiser.</li>
+      <li>As fotos entram no banco da cidade e passam a ilustrar as notícias de lá, com o crédito <b>Foto: seu nome</b>.</li>
+    </ul>
+    <h2>Que foto serve</h2>
+    <ul>
+      <li>Feita por você, da cidade: praças, ruas, prédios, igrejas, paisagens, eventos vistos de longe.</li>
+      <li>Deitada (paisagem), nítida, sem marca d'água, sem montagem.</li>
+      <li>Sem retrato: foto em que uma pessoa é o assunto e pode ser reconhecida não entra.</li>
+    </ul>
+    <div class="termo" id="termo">
+      <b>Termo de uso das fotos</b>
+      <ol>
+        <li>Você declara que é o autor das fotos que enviar e que pode autorizar o uso delas.</li>
+        <li>Você autoriza a CNB News a publicar as fotos no portal, nas redes sociais e na TV CNB News, de forma gratuita e não exclusiva. As fotos continuam sendo suas e você pode usá-las onde quiser.</li>
+        <li>A colaboração não é remunerada: a contrapartida é o crédito com o seu nome e o link do seu Instagram em toda publicação no portal.</li>
+        <li>A CNB News pode reduzir, recortar e ajustar a foto para caber no site, sem alterar o conteúdo dela, e pode deixar de usar qualquer foto.</li>
+        <li>Você pode pedir a retirada de uma foto ou de todas, a qualquer momento, pelo <a href="{{ "contato/" | absURL }}">contato da redação</a>.</li>
+        <li>Seu nome e seu Instagram aparecem publicamente no crédito. Seu WhatsApp ou e-mail fica só com a redação, para falar com você (<a href="{{ "privacidade/" | absURL }}">Política de Privacidade</a>).</li>
+      </ol>
+    </div>
+    <h2>Cadastro</h2>
+    <form id="f-cad" novalidate>
+      <label>Nome e sobrenome <small>É o nome que aparece no crédito da foto.</small><input type="text" name="nome" required maxlength="80" autocomplete="name"></label>
+      <label>Sua cidade e estado<input type="text" name="cidade" required maxlength="80" placeholder="Ex.: Lorena, SP"></label>
+      <label>WhatsApp ou e-mail <small>Só a redação vê. É por onde você recebe o link de envio.</small><input type="text" name="contato" required maxlength="120"></label>
+      <label>Instagram <small>Opcional. O crédito da foto leva link para ele.</small><input type="text" name="instagram" maxlength="60" placeholder="@seuusuario"></label>
+      <label class="aceite"><input type="checkbox" name="termo" required> <span>Li e aceito o termo de uso das fotos acima.</span></label>
+      <input class="isca" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="enviar" type="submit">Enviar cadastro</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div id="fot-envio" hidden>
+    <h1>Enviar fotos</h1>
+    <p class="lead" id="fot-ola"></p>
+    <form id="f-env" novalidate>
+      <label>Cidade das fotos
+        <select name="cidade" required>
+          <option value="">Escolha a cidade</option>
+          {{ with site.GetPage "/cidades" }}{{ range .Sections.ByTitle }}<option value="{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}">{{ .Title }}</option>{{ end }}{{ end }}
+        </select>
+      </label>
+      <label>Fotos <small>Deitadas, feitas por você. Pode escolher várias de uma vez.</small><input type="file" name="fotos" accept="image/jpeg,image/png,image/webp" multiple required></label>
+      <ul class="fila" id="fot-fila"></ul>
+      <button class="enviar" type="submit" disabled>Enviar fotos</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p style="margin-top:22px;font-size:.92rem;color:var(--muted)">Não achou a sua cidade na lista? <a href="{{ "contato/" | absURL }}">Avise a redação</a>. As fotos entram no ar em alguns minutos e valem o <a href="#termo" id="ver-termo">termo de uso</a> que você aceitou no cadastro.</p>
+  </div>
+</article>
+{{ end }}
+{{ define "scripts" }}
+<script>
+(function(){
+  var API = "/fotografos/api", t = new URLSearchParams(location.search).get("t") || "";
+  function $(s, r){ return (r || document).querySelector(s); }
+  function pedir(caminho, op){
+    return fetch(API + caminho, op).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok) throw new Error(j.erro || "Não deu certo agora. Tente de novo em alguns minutos."); return j; }); },
+      function(){ throw new Error("Sem conexão com a redação. Tente de novo em alguns minutos."); });
+  }
+
+  // ---------- cadastro ----------
+  var fc = $("#f-cad");
+  fc.addEventListener("submit", function(e){
+    e.preventDefault();
+    var m = $(".msg", fc), b = $("button", fc), d = new FormData(fc);
+    m.className = "msg"; m.textContent = "";
+    b.disabled = true;
+    pedir("/cadastro", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ nome: d.get("nome"), cidade: d.get("cidade"), contato: d.get("contato"), instagram: d.get("instagram"), termo: !!d.get("termo"), site: d.get("site") }) })
+      .then(function(){ fc.reset(); m.textContent = "Cadastro recebido. A redação analisa e entra em contato pelo WhatsApp ou e-mail que você informou."; },
+            function(err){ m.className = "msg erro"; m.textContent = err.message; })
+      .then(function(){ b.disabled = false; });
+  });
+  if (!t) return;
+
+  // ---------- envio (link pessoal) ----------
+  var cad = $("#fot-cadastro"), env = $("#fot-envio"), fe = $("#f-env"), fila = $("#fot-fila"), itens = [];
+  history.replaceState(null, "", location.pathname + "?t=" + encodeURIComponent(t));
+  pedir("/eu?t=" + encodeURIComponent(t)).then(function(eu){
+    cad.hidden = true; env.hidden = false;
+    $("#fot-ola").textContent = "Olá, " + eu.nome + ". O crédito das suas fotos sai como “Foto: " + eu.nome + "”" + (eu.instagram ? ", com link para @" + eu.instagram : "") + ". Você já enviou " + eu.enviadas + (eu.enviadas === 1 ? " foto." : " fotos.");
+    document.title = "Enviar fotos · CNB News";
+  }, function(err){
+    var p = document.createElement("p"); p.className = "msg erro"; p.textContent = err.message + " Se você já foi aprovado, peça um novo link à redação.";
+    cad.insertBefore(p, cad.firstChild);
+  });
+  $("#ver-termo").onclick = function(){ cad.hidden = false; };
+
+  // Reduz no navegador para até 2400 px (envio rápido no celular; o servidor ajusta o tamanho final e apaga os metadados).
+  function reduzir(arquivo){
+    return new Promise(function(ok, erro){
+      var img = new Image(), u = URL.createObjectURL(arquivo);
+      img.onload = function(){
+        var k = Math.min(1, 2400 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+        c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(u);
+        c.toBlob(function(b){ b ? ok({ blob: b, w: c.width, h: c.height }) : erro(new Error("Não consegui ler a foto.")); }, "image/jpeg", 0.9);
+      };
+      img.onerror = function(){ URL.revokeObjectURL(u); erro(new Error("Este arquivo não é uma foto que o navegador consiga abrir.")); };
+      img.src = u;
+    });
+  }
+  function conferir(){ $("button", fe).disabled = !itens.some(function(i){ return i.estado === "pronta"; }); }
+  fe.elements.fotos.addEventListener("change", function(){
+    Array.prototype.slice.call(this.files, 0, 20).forEach(function(arq){
+      var li = document.createElement("li"), im = document.createElement("img"), leg = document.createElement("input"), st = document.createElement("span");
+      leg.type = "text"; leg.maxLength = 140; leg.placeholder = "Legenda: o que aparece e onde fica";
+      st.className = "st"; st.textContent = "preparando";
+      li.appendChild(im); li.appendChild(leg); li.appendChild(st); fila.appendChild(li);
+      var item = { li: li, leg: leg, st: st, estado: "preparando" }; itens.push(item);
+      reduzir(arq).then(function(r){
+        if (r.h > r.w * 1.1) throw new Error("foto em pé: envie deitada");
+        if (Math.max(r.w, r.h) < 900) throw new Error("foto pequena demais");
+        item.blob = r.blob; item.estado = "pronta"; st.textContent = "pronta"; im.src = URL.createObjectURL(r.blob);
+      }).catch(function(err){ item.estado = "erro"; st.className = "st mal"; st.textContent = err.message; }).then(conferir);
+    });
+    this.value = "";
+  });
+  fe.addEventListener("submit", function(e){
+    e.preventDefault();
+    var m = $(".msg", fe), b = $("button", fe), cidade = fe.elements.cidade.value;
+    m.className = "msg"; m.textContent = "";
+    if (!cidade) { m.className = "msg erro"; m.textContent = "Escolha a cidade das fotos."; return; }
+    var prontas = itens.filter(function(i){ return i.estado === "pronta"; });
+    var semLegenda = prontas.filter(function(i){ return i.leg.value.trim().length < 8; });
+    if (semLegenda.length) { m.className = "msg erro"; m.textContent = "Escreva a legenda de cada foto (o que aparece e onde fica)."; semLegenda[0].leg.focus(); return; }
+    b.disabled = true;
+    var certo = 0;
+    prontas.reduce(function(antes, i){
+      return antes.then(function(){
+        i.st.textContent = "enviando";
+        return pedir("/foto?t=" + encodeURIComponent(t) + "&cidade=" + encodeURIComponent(cidade) + "&legenda=" + encodeURIComponent(i.leg.value.trim()), { method: "POST", headers: { "Content-Type": "image/jpeg" }, body: i.blob })
+          .then(function(){ certo++; i.estado = "enviada"; i.st.className = "st ok"; i.st.textContent = "enviada"; i.leg.disabled = true; },
+                function(err){ i.st.className = "st mal"; i.st.textContent = err.message; });
+      });
+    }, Promise.resolve()).then(function(){
+      m.textContent = certo ? certo + (certo === 1 ? " foto enviada." : " fotos enviadas.") + " Elas entram no ar em alguns minutos. Obrigado!" : "";
+      conferir();
+    });
+  });
+})();
+</script>
+{{ end }}

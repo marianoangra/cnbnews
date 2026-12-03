@@ -14,6 +14,9 @@
       {{- $c := where $banco "tema" "" -}}
       {{- if eq .ed "clima" -}}{{- with where $banco "tema" "clima" -}}{{- $c = . -}}{{- end -}}{{- end -}}
       {{- if not $c -}}{{- $c = $banco -}}{{- end -}}
+      {{- /* Foto de fotógrafo colaborador (autêntica, feita na cidade) tem preferência sobre a do Wikimedia quando a cidade já tem 3 ou mais (com menos, a mesma foto se repetiria em toda matéria; aí elas entram no sorteio junto com as outras). */ -}}
+      {{- $col := slice -}}{{- range $c -}}{{- if .colaborador -}}{{- $col = $col | append . -}}{{- end -}}{{- end -}}
+      {{- if ge (len $col) 3 -}}{{- $c = $col -}}{{- end -}}
       {{- $i := mod (add (add .p.Date.Unix (len .p.Title)) (.n | default 0)) (len $c) -}}
       {{- $r = index $c $i -}}
     {{- end -}}

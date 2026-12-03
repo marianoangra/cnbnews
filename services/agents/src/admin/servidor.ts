@@ -16,6 +16,7 @@ import { dispararAlerta, listarUrgentes, registrarDecisao } from './urgentes.ts'
 import { decidirReel, listarReels } from './reels.ts';
 import { audiencia } from './audiencia.ts';
 import { painel } from './painel.ts';
+import { cadastrar, decidir as decidirFotografo, MAX_BYTES, porToken, receberFoto, removerFoto, resumo as resumoFotografos } from './fotografos.ts';
 import { decidir as decidirMelhoria, melhorias, type Acao } from './melhorias.ts';
 
 const run = promisify(execFile);
@@ -134,6 +135,34 @@ async function corpoJson(req: IncomingMessage): Promise<Record<string, unknown>>
 }
 
 const raizes: Raizes = { repo: REPO };
+
+// Rotas públicas dos fotógrafos (/pub/...): sem senha, então com limite por IP.
+const usoPub = new Map<string, { n: number; desde: number }>();
+function limitePub(chave: string, max: number, janelaMs: number, agora: number): boolean {
+  const u = usoPub.get(chave);
+  if (!u || agora - u.desde > janelaMs) {
+    if (usoPub.size > 5000) usoPub.clear();
+    usoPub.set(chave, { n: 1, desde: agora });
+    return true;
+  }
+  return ++u.n <= max;
+}
+async function corpoBinario(req: IncomingMessage, max: number): Promise<Buffer> {
+  let tam = 0;
+  const partes: Buffer[] = [];
+  for await (const c of req) {
+    tam += (c as Buffer).length;
+    if (tam > max) throw new Error('Arquivo grande demais.');
+    partes.push(c as Buffer);
+  }
+  return Buffer.concat(partes);
+}
+// Várias fotos seguidas viram UM push (um deploy só).
+let pushFotos: NodeJS.Timeout | undefined;
+function empurrarFotos() {
+  clearTimeout(pushFotos);
+  pushFotos = setTimeout(() => empurrarDepois(), 90_000);
+}
 const vigia = criarVigiaAoVivo(process.env.YOUTUBE_LIVE_URL || CANAL_LIVE_PADRAO);
 
 export function criarServidor(token: string) {
@@ -152,6 +181,42 @@ export function criarServidor(token: string) {
 
     const ip = String(req.headers['x-forwarded-for'] ?? req.socket.remoteAddress ?? '?').split(',')[0].trim();
     const agora = Date.now();
+
+    if (rota.startsWith('/pub/')) {
+      try {
+        if (req.method === 'POST' && rota === '/pub/cadastro') {
+          if (!limitePub(`cad:${ip}`, 5, 3_600_000, agora)) return json(res, 429, { erro: 'Muitos cadastros deste endereço. Tente mais tarde.' });
+          const b = await corpoJson(req);
+          if (b.site) return json(res, 200, { ok: true }); // campo-isca: robô preenche, gente não
+          const f = cadastrar(raizes, b, new Date().toISOString());
+          console.log(`[admin] fotógrafo cadastrado: ${f.id}`);
+          return json(res, 200, { ok: true });
+        }
+        if (req.method === 'GET' && rota === '/pub/eu') {
+          if (!limitePub(`eu:${ip}`, 60, 3_600_000, agora)) return json(res, 429, { erro: 'Muitas tentativas. Tente mais tarde.' });
+          const f = porToken(raizes, url.searchParams.get('t') ?? '');
+          if (!f) return json(res, 404, { erro: 'Link de envio inválido.' });
+          return json(res, 200, { nome: f.nome, instagram: f.instagram ?? null, enviadas: f.enviadas });
+        }
+        if (req.method === 'POST' && rota === '/pub/foto') {
+          if (!limitePub(`foto:${ip}`, 80, 3_600_000, agora)) return json(res, 429, { erro: 'Muitos envios seguidos. Tente mais tarde.' });
+          const t = url.searchParams.get('t') ?? '';
+          if (!porToken(raizes, t)) return json(res, 404, { erro: 'Link de envio inválido.' });
+          const bytes = await corpoBinario(req, MAX_BYTES);
+          const r = await comGit(async () => {
+            const x = await receberFoto(raizes, t, url.searchParams.get('cidade') ?? '', url.searchParams.get('legenda') ?? '', bytes, new Date().toISOString());
+            await commitar(x.caminhos, `foto de colaborador: ${x.foto.arquivo.split('/')[2]} (${x.fotografo.slice(0, 40)})`);
+            return x;
+          });
+          empurrarFotos();
+          console.log(`[admin] foto recebida: ${r.foto.arquivo}`);
+          return json(res, 200, { ok: true });
+        }
+        return json(res, 404, { erro: 'rota não existe' });
+      } catch (e) {
+        return json(res, 400, { erro: e instanceof Error ? e.message : String(e) });
+      }
+    }
     if (bloqueado(ip, agora)) return json(res, 429, { erro: 'muitas tentativas; espere 15 minutos' });
     const auth = String(req.headers.authorization ?? '');
     if (!tokenConfere(auth.replace(/^Bearer\s+/i, ''), token)) {
@@ -226,6 +291,25 @@ export function criarServidor(token: string) {
         const p = decidirReel(raizes, String(b.id ?? ''), { acao, manchete: b.manchete, roteiro: b.roteiro, legenda: b.legenda, motivo: b.motivo }, new Date().toISOString());
         console.log(`[admin] reel ${acao}: ${p.id}`);
         return json(res, 200, { ok: true, item: p });
+      }
+      if (req.method === 'GET' && rota === '/api/fotografos') return json(res, 200, resumoFotografos(raizes));
+      if (req.method === 'POST' && rota === '/api/fotografo') {
+        const b = await corpoJson(req);
+        const acao = b.acao === 'aprovar' ? 'aprovar' : b.acao === 'recusar' ? 'recusar' : null;
+        if (!acao) return json(res, 400, { erro: 'ação inválida' });
+        const f = decidirFotografo(raizes, String(b.id ?? ''), acao, new Date().toISOString());
+        console.log(`[admin] fotógrafo ${acao}: ${f.id}`);
+        return json(res, 200, { ok: true });
+      }
+      if (req.method === 'POST' && rota === '/api/foto-remover') {
+        const b = await corpoJson(req);
+        await comGit(async () => {
+          const x = removerFoto(raizes, String(b.arquivo ?? ''));
+          await commitar(x.caminhos, `foto de colaborador removida: ${String(b.arquivo).split('/').pop()}`);
+        });
+        empurrarDepois();
+        console.log(`[admin] foto removida: ${b.arquivo}`);
+        return json(res, 200, { ok: true });
       }
       if (req.method === 'GET' && rota === '/api/melhorias') return json(res, 200, await melhorias(raizes));
       if (req.method === 'POST' && rota === '/api/melhoria') {

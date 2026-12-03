@@ -30,6 +30,13 @@
       }
     },
     {
+      "src": "/fotografos/api/(.*)",
+      "dest": "https://rig1660s.tail4a859f.ts.net/cnb-admin/pub/$1",
+      "headers": {
+        "Cache-Control": "no-store"
+      }
+    },
+    {
       "src": "/delete-account/?",
       "status": 308,
       "headers": {

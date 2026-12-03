@@ -32,3 +32,6 @@ Não vendemos nem publicamos informações de identificação pessoal. Os dados 
 * **Base legal:** o seu consentimento (art. 7º, I, da LGPD), dado ao marcar a caixa de aceite e confirmado pelo link enviado ao seu e-mail.
 * **Quem processa:** os envios são feitos pela plataforma **Brevo**, que atua como operadora dos dados em nome da CNB Mobile LTDA.
 * **Como sair:** todo e-mail traz um link de descadastro, com efeito imediato. Você também pode pedir a exclusão dos seus dados pelo e-mail contato@rafaelmariano.com.br.
+
+### Fotógrafos colaboradores {#fotografos}
+Quem se cadastra em [Fotógrafos colaboradores](/fotografos/) informa nome, cidade, um contato (WhatsApp ou e-mail) e, se quiser, o Instagram. O nome e o Instagram aparecem publicamente no crédito das fotos enviadas. O contato fica só com a redação, para falar com o fotógrafo, e não é publicado nem repassado a terceiros. Os metadados das fotos (localização e dados da câmera) são apagados no envio. Para retirar fotos ou apagar o cadastro, escreva para contato@rafaelmariano.com.br.

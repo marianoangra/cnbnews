@@ -250,6 +250,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     var urg = api("/api/urgentes").then(function (x) { return x.itens || []; }, function () { return []; });
     reelsCarregar();
     api("/api/melhorias").then(function (m) { estado.melhorias = m; if (estado.painel) render(); }, function () {});
+    fotografosCarregar();
     return Promise.all([api("/api/painel"), api("/api/fila"), urg]).then(function (r) {
       estado.painel = r[0]; estado.fila = r[1].itens || []; estado.urgentes = r[2];
       estado.atualizadoEm = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }); render();
@@ -266,7 +267,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     app.innerHTML =
       '<header class="top"><div class="wrap"><div class="marca"><span class="badge">CNB</span><b>Redação</b><small>A verdadeira notícia, sem viés.</small></div>' +
       '<nav class="abas" role="tablist">' +
-      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) + aba("melhorias", "Melhorias" + (estado.melhorias && estado.melhorias.abertas && estado.melhorias.abertas.length ? '<span class="qtd">' + estado.melhorias.abertas.length + "</span>" : "")) +
+      aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) + aba("fotografos", "Fotógrafos" + (estado.fotografos && estado.fotografos.pendentes && estado.fotografos.pendentes.length ? '<span class="qtd">' + estado.fotografos.pendentes.length + "</span>" : "")) + aba("melhorias", "Melhorias" + (estado.melhorias && estado.melhorias.abertas && estado.melhorias.abertas.length ? '<span class="qtd">' + estado.melhorias.abertas.length + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
       '<main class="wrap">' + htmlAlertaTv(p) + htmlAlertaOperacao(p) + '<div class="kpis">' +
       kpi("no site agora", (estado.audiencia && estado.audiencia.agora != null) ? estado.audiencia.agora : "–") + kpi("agentes ON", contaOn().on + " de " + contaOn().total) + kpi("publicadas hoje", r.publicadasHoje) + kpi("na sua fila", r.naFila, true) + kpi("setores", r.setores) +
@@ -274,7 +275,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     document.querySelectorAll("nav.abas button").forEach(function (b) { b.onclick = function () { estado.aba = b.dataset.aba; render(); }; });
     document.getElementById("sair").onclick = function () { salvarToken(""); estado.painel = null; telaLogin(); };
     var c = document.getElementById("conteudo");
-    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else if (estado.aba === "melhorias") c.innerHTML = htmlMelhorias(); else c.innerHTML = htmlNumeros();
+    if (estado.aba === "aprovar") c.innerHTML = htmlAprovar(); else if (estado.aba === "equipe") c.innerHTML = htmlEquipe(); else if (estado.aba === "whatsapp") c.innerHTML = htmlWA(); else if (estado.aba === "reels") c.innerHTML = htmlReels(); else if (estado.aba === "melhorias") c.innerHTML = htmlMelhorias(); else if (estado.aba === "fotografos") c.innerHTML = htmlFotografos(); else c.innerHTML = htmlNumeros();
     ligar();
   }
   // Faixa vermelha em TODAS as abas quando o vigia da rig (vigia_tv.py) vê a live fora do ar por 6 min ou mais.
@@ -317,6 +318,26 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
       return "<div><span>" + esc(a.titulo) + '</span><button class="btn" type="button" data-melhoria="' + esc(a.id) + '" data-acao="feita" data-titulo="' + esc(a.titulo) + '">Marcar como feita</button></div>';
     }).join("") + "</div></div>" : "";
     return topo + abertas + aceitas;
+  }
+  // Fotógrafos colaboradores (fotografos.ts na rig): você aprova a PESSOA; a foto de quem foi aprovado entra direto no banco.
+  function fotografosCarregar() { return api("/api/fotografos").then(function (f) { estado.fotografos = f; if (estado.painel) render(); }, function () {}); }
+  function htmlFotografos() {
+    var f = estado.fotografos;
+    if (!f) return '<div class="vazio" style="margin-top:16px">Carregando…</div>';
+    var ig = function (u) { return u ? ' · <a href="https://www.instagram.com/' + esc(u) + '/" target="_blank" rel="noopener">@' + esc(u) + "</a>" : " · sem Instagram"; };
+    var quando = function (iso) { return iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" }) : ""; };
+    var topo = '<p class="sub" style="margin-top:16px">Quem se cadastra em <a href="/fotografos/" target="_blank">news.cnbmobile.com/fotografos</a> aparece aqui. Confira o Instagram antes de aprovar: a foto de quem foi aprovado entra direto no banco da cidade. Depois de aprovar, copie o link de envio e mande para a pessoa.</p>';
+    var pend = f.pendentes.length ? f.pendentes.map(function (x) {
+      return '<div class="caixa"><h3>' + esc(x.nome) + ' <small style="font-weight:600;color:var(--muted)">· ' + esc(x.cidade) + " · " + quando(x.criadoEm) + "</small></h3><p>" + esc(x.contato) + ig(x.instagram) + "</p>" +
+        '<p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ok" type="button" data-fotografo="' + esc(x.id) + '" data-acao="aprovar">Aprovar</button><button class="btn nao" type="button" data-fotografo="' + esc(x.id) + '" data-acao="recusar">Recusar</button></p></div>';
+    }).join("") : '<div class="vazio" style="margin-top:16px">Nenhum cadastro esperando.</div>';
+    var apr = f.aprovados.length ? '<div class="caixa"><h3>Aprovados</h3><div class="linhas">' + f.aprovados.map(function (x) {
+      return "<div><span><b>" + esc(x.nome) + "</b> · " + esc(x.cidade) + " · " + esc(x.contato) + ig(x.instagram) + " · " + x.enviadas + (x.enviadas === 1 ? " foto" : " fotos") + '</span><span style="display:flex;gap:6px"><button class="btn" type="button" data-copiar="' + esc(x.link) + '">Copiar link de envio</button><button class="btn nao" type="button" data-fotografo="' + esc(x.id) + '" data-acao="recusar">Cortar acesso</button></span></div>';
+    }).join("") + "</div></div>" : "";
+    var fotos = f.fotos.length ? '<div class="caixa"><h3>Fotos de colaboradores no ar</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px">' + f.fotos.map(function (x) {
+      return '<figure style="margin:0"><a href="' + esc(x.arquivo) + '" target="_blank"><img src="' + esc(x.arquivo.replace(/\.jpg$/, "-480.jpg")) + '" alt="" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px"></a><figcaption style="font-size:.82rem;margin-top:4px"><b>' + esc(x.cidade) + "</b> · " + esc(x.legenda) + " · " + esc(x.autor) + '<br><button class="btn nao" type="button" style="margin-top:6px;padding:5px 12px" data-foto-remover="' + esc(x.arquivo) + '">Tirar do ar</button></figcaption></figure>';
+    }).join("") + "</div></div>" : "";
+    return topo + pend + apr + fotos + (f.recusados ? '<p class="sub" style="margin-top:12px">' + f.recusados + " cadastro(s) recusado(s).</p>" : "");
   }
   function htmlOperacao(p) {
     var o = p.operacao;
@@ -721,6 +742,18 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     document.querySelectorAll("[data-reel-sim]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelSim, "aprovar", b); }; });
     document.querySelectorAll("[data-reel-recusar]").forEach(function (b) { b.onclick = function () { reelDecidir(b.dataset.reelRecusar, "recusar", b); }; });
     document.querySelectorAll("[data-wa]").forEach(function (b) { b.onchange = function () { if (b.checked) estado.wa.sel[b.dataset.wa] = 1; else delete estado.wa.sel[b.dataset.wa]; render(); }; });
+    document.querySelectorAll("[data-fotografo]").forEach(function (b) {
+      b.onclick = function () { b.disabled = true; api("/api/fotografo", { id: b.dataset.fotografo, acao: b.dataset.acao }).then(fotografosCarregar, function (e) { b.disabled = false; toast(esc(e.message)); }); };
+    });
+    document.querySelectorAll("[data-copiar]").forEach(function (b) {
+      b.onclick = function () { navigator.clipboard.writeText(b.dataset.copiar).then(function () { toast("Link copiado. Mande para o fotógrafo."); }, function () { toast(esc(b.dataset.copiar)); }); };
+    });
+    document.querySelectorAll("[data-foto-remover]").forEach(function (b) {
+      b.onclick = function () {
+        if (b.dataset.certeza !== "1") { b.dataset.certeza = "1"; b.textContent = "Confirmar: tirar do ar"; return; }
+        b.disabled = true; api("/api/foto-remover", { arquivo: b.dataset.fotoRemover }).then(fotografosCarregar, function (e) { b.disabled = false; toast(esc(e.message)); });
+      };
+    });
     document.querySelectorAll("[data-melhoria]").forEach(function (b) {
       b.onclick = function () {
         b.disabled = true;
