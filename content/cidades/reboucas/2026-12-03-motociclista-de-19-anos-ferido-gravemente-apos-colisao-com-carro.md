@@ -1,0 +1,11 @@
+---
+title: "Motociclista de 19 anos ferido gravemente após colisão com carro em Rebouças"
+date: 2026-12-03T12:04:59.785327-03:00
+description: "Um jovem motociclistas de 19 anos ficou ferido em estado grave ao colidir com um veículo no bairro Rebouças, conforme câmera de segurança."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtRjJDcGhBVDNBbzJ1MDhBT1pSWkxUWHIzemhMZUQ2NWlOd0VwekFPUkxFbTBYdlBnTjItdkJWUGtJTGZRRGxKMDVqaGFZVGFfUFk0c2lhb2FqdFlzVXE4dl9NSm93bEF2eFFmZWdLMTdndllocHFBTU1kMWRWZS1PWEU3ZDVZYVJyZzVxcXBUWnhZVU9jTkJJQTNOQdIBowFBVV95cUxPRC1vU2Rrb1dGVDhJcndKM1JZS2lvWXI0eWxqbGNRcy1udnY0QVd4a0U2b19zcVVFT0s5X2VrSDBSZmFKWXhWX0gtbFRCUXBtTWZaN3g0cGdWb2wxeHc2VTZwUFBPMWpMOFJEak53YVNLVk0xQVJsMVRMc3A1dThDM2RQN04zVUFYZVpBaWpMaUFpUjVPanVHVHV2UW9aTVljZ2dz?oc=5"
+---
+
+Um motociclista de 19 anos sofreu lesões graves após colisão com carro no bairro Rebouças, registrado por câmera de segurança.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtRjJDcGhBVDNBbzJ1MDhBT1pSWkxUWHIzemhMZUQ2NWlOd0VwekFPUkxFbTBYdlBnTjItdkJWUGtJTGZRRGxKMDVqaGFZVGFfUFk0c2lhb2FqdFlzVXE4dl9NSm93bEF2eFFmZWdLMTdndllocHFBTU1kMWRWZS1PWEU3ZDVZYVJyZzVxcXBUWnhZVU9jTkJJQTNOQdIBowFBVV95cUxPRC1vU2Rrb1dGVDhJcndKM1JZS2lvWXI0eWxqbGNRcy1udnY0QVd4a0U2b19zcVVFT0s5X2VrSDBSZmFKWXhWX0gtbFRCUXBtTWZaN3g0cGdWb2wxeHc2VTZwUFBPMWpMOFJEak53YVNLVk0xQVJsMVRMc3A1dThDM2RQN04zVUFYZVpBaWpMaUFpUjVPanVHVHV2UW9aTVljZ2dz?oc=5).*
