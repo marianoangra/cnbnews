@@ -1,0 +1,11 @@
+---
+title: "Concurso de Educação em Porto Velho terá provas neste domingo com horários e locais"
+date: 2026-12-03T15:22:45.306988-03:00
+description: "Porto Velho realizará provas do concurso da educação no próximo domingo, com detalhamento dos horários e locais para os candidatos."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUdrWFQ5RFhKTlFxby1qQUdQbU1HRFVORVNUN0N4a1dwOUNacHctWnVWeWtVcHRFQm9INkhWNjczUGZrR2xjR3U1LU4wS01kODhSaWVqVUtTR1NYS0ZaRDJkbDhWcURhZy0wLTc5MUpRY0xJYVdkVklJdXJRS0RVU3cyS202NFJjWGZJVkpEVHZuR2FQNlRtb9IBpwFBVV95cUxNaXlINkJ6ODV0SUVEN2RBb296bzBPdzdKUDNxYmR1Nmg2aTRwTkVzSEJ6MXFhY2kzUWdBa0c5a3YybFVMSGxBN3ltOFJ4aTFvWldLREtveWg1LXNscHhiQzYyUGxJczJnemIxbi1SZXJEWGs2Wnk3MUdWQ3dIOTB3cUFoR0FOMkJxZDc1bU0yNl9fNHZaMVBBVU1tczBWOGxKaXdZUW5Eaw?oc=5"
+---
+
+O município de Porto Velho vai realizar as provas do concurso da Educação neste domingo, informando os horários e locais onde serão realizadas as avaliações.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUdrWFQ5RFhKTlFxby1qQUdQbU1HRFVORVNUN0N4a1dwOUNacHctWnVWeWtVcHRFQm9INkhWNjczUGZrR2xjR3U1LU4wS01kODhSaWVqVUtTR1NYS0ZaRDJkbDhWcURhZy0wLTc5MUpRY0xJYVdkVklJdXJRS0RVU3cyS202NFJjWGZJVkpEVHZuR2FQNlRtb9IBpwFBVV95cUxNaXlINkJ6ODV0SUVEN2RBb296bzBPdzdKUDNxYmR1Nmg2aTRwTkVzSEJ6MXFhY2kzUWdBa0c5a3YybFVMSGxBN3ltOFJ4aTFvWldLREtveWg1LXNscHhiQzYyUGxJczJnemIxbi1SZXJEWGs2Wnk3MUdWQ3dIOTB3cUFoR0FOMkJxZDc1bU0yNl9fNHZaMVBBVU1tczBWOGxKaXdZUW5Eaw?oc=5).*
