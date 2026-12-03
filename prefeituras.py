@@ -63,6 +63,8 @@ FEEDS_PREFEITURAS = {
     "bento-goncalves": "https://www.bentogoncalves.rs.gov.br/feed/",
     "campo-bom": "https://campobom.rs.gov.br/feed/",
     "sapiranga": "https://sapiranga.rs.gov.br/feed/",
+    # SP 50-100 mil (03/12/2026): RSS com texto completo, 10 de 10 itens passam no titulo_bate
+    "registro": "https://www.registro.sp.gov.br/feed/",
 }
 
 # RSS só com RESUMO: segue o link de cada item e lê a matéria na página (paginas_oficiais.py).
@@ -132,6 +134,20 @@ PAGINAS_PREFEITURAS = {
     "santa-cruz-do-sul": ("https://santacruz.rs.gov.br/", r"^/noticias/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
     "vacaria": ("https://vacaria.rs.gov.br/", r"^/noticia/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
     "ijui": ("https://ijui.rs.gov.br/", r"^/noticia/\d+/[a-z0-9-]{10,}", {"sem_data": True}),
+    # SP 50-100 mil (03/12/2026): varredura de <cidade>.sp.gov.br nas 43 cidades da faixa; 4 notícias conferidas por cidade
+    # (texto, data de 0 a 3 dias, título bate). Todas no portal comum de SP. Porto Feliz tem texto curto (metade < 600
+    # caracteres: o MIN_CHARS_FONTE segura). Fora: Ibiúna (RSS parado há 43 dias), Amparo (página sai sem texto),
+    # São José do Rio Pardo (texto não bate com o título), Itapira (403), e as demais sem /feed/ nem /noticias no padrão.
+    "sao-roque": ("https://www.saoroque.sp.gov.br/noticias", _PORTAL_SP),
+    "matao": ("https://www.matao.sp.gov.br/noticias", _PORTAL_SP),
+    "campo-limpo-paulista": ("https://www.campolimpopaulista.sp.gov.br/noticias", _PORTAL_SP),
+    "pirassununga": ("https://www.pirassununga.sp.gov.br/noticias", _PORTAL_SP),
+    "fernandopolis": ("https://www.fernandopolis.sp.gov.br/noticias", _PORTAL_SP),
+    "nova-odessa": ("https://www.novaodessa.sp.gov.br/noticias", _PORTAL_SP),
+    "mongagua": ("https://www.mongagua.sp.gov.br/noticias", _PORTAL_SP),
+    "porto-feliz": ("https://www.portofeliz.sp.gov.br/noticias", _PORTAL_SP),
+    "porto-ferreira": ("https://www.portoferreira.sp.gov.br/noticias", _PORTAL_SP),
+    "taquaritinga": ("https://www.taquaritinga.sp.gov.br/noticias", _PORTAL_SP),
     # Fora (28/11/2026): Curitiba bloqueia robôs na Akamai (403 até no robots.txt; não contornar com UA de navegador);
     # Recife (www2.recife.pe.gov.br) não responde. Essas cidades seguem só com o Google Notícias.
 }
