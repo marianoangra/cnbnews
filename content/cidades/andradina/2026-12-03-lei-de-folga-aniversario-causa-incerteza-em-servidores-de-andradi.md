@@ -1,0 +1,11 @@
+---
+title: "Lei de folga aniversário causa incerteza em servidores de Andradina"
+date: 2026-12-03T08:03:56.810743-03:00
+description: "A lei que estabelece a folga para aniversariantes gera dúvidas entre os servidores públicos da Prefeitura de Andradina sobre sua aplicação."
+fonte: "Hojemais.com.br"
+fonte_url: "https://news.google.com/rss/articles/CBMilwJBVV95cUxOX3d4TUd0QTBYYW53enpaUUxYUEdWTGh0el9ZV0dKSVNXb2JVMTUwTUVyMW55UzZfUEN5bFJ5WEt2andBR1F2Z0lHV0lTT0FybV9RaHFodFVoU2lSd2lieDV6YWVlVHp1QUlGM0tJajNGX0pXaF9DQ1czUlpXUDJEaVJoTEFYR0pvTUlzcTJreHpLOU5zbnptN3VjU1pEVk9FN3FQTzVYUW9uNG41YjhWYmMwMkFEVnd2NHlyNEY1WHcwV1UyWEJzNmNyVmtqLW5yc2pTMGVGMkI3d2lhbXJQYWViQ0RHMjFQeGRZOWx3ZVNkazdXdFlCeE03TllyX0lyY3hhVmlIVmM4R211bkdRV2E3d1FNTmM?oc=5"
+---
+
+A legislação que prevê folgas para aniversariantes em Andradina está gerando incerteza na equipe de servidores, com questionamentos acerca do cumprimento e transparência no processo.
+
+*A informação é de Hojemais.com.br. [Leia a matéria original](https://news.google.com/rss/articles/CBMilwJBVV95cUxOX3d4TUd0QTBYYW53enpaUUxYUEdWTGh0el9ZV0dKSVNXb2JVMTUwTUVyMW55UzZfUEN5bFJ5WEt2andBR1F2Z0lHV0lTT0FybV9RaHFodFVoU2lSd2lieDV6YWVlVHp1QUlGM0tJajNGX0pXaF9DQ1czUlpXUDJEaVJoTEFYR0pvTUlzcTJreHpLOU5zbnptN3VjU1pEVk9FN3FQTzVYUW9uNG41YjhWYmMwMkFEVnd2NHlyNEY1WHcwV1UyWEJzNmNyVmtqLW5yc2pTMGVGMkI3d2lhbXJQYWViQ0RHMjFQeGRZOWx3ZVNkazdXdFlCeE03TllyX0lyY3hhVmlIVmM4R211bkdRV2E3d1FNTmM?oc=5).*

@@ -1,0 +1,11 @@
+---
+title: "Podcast ComDeus discute juventude e esperança para ajudar adolescentes a encontrar sentido na vida"
+date: 2026-12-03T03:03:57.407749-03:00
+description: "O podcast ComDeus aborda tema da juventude e esperança, focando em estratégias para auxiliar jovens a descobrirem propósito na vida."
+fonte: "Santuário de Nossa Senhora da Piedade"
+fonte_url: "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVnA2b1FDU21KMUFmeHJwSWszR1dVSlZwalZaX0E0SWduRE9mbEFjRHRoaWlrQTBtWTVDTW1aenNiajI4ZjB5bzVvTjhSNVRycXZHV1BpYTBPZEFmb0hZLXBIVjV6Y0o1V0M2Zy1MYnNjUndibzUxeDZHdTB2ODNwNk52dno5QzZKR2xEYmR1VnJveU0zZWFjMUN5c1ZyeVFCRXpLd3kwbWxoSktKSzVqMnRLTEcya3pyYlZUby1td3dkZlh5MnFsRTJNQnBtYmRzUEpDazBXSlo3RDlJSjdPNHkxLTVtb3dvdXRlOVpUdUVJLVVQR0RCTzkwSFl2RWVsTXRIZks4TXpaenlkNU1BNmFsU0ZpMkVpeGdTcmg3eDdaMGM?oc=5"
+---
+
+O podcast ComDeus realizou um debate sobre como os adolescentes podem encontrar significado na vida, explorando temas relacionados à juventude e esperança.
+
+*A informação é de Santuário de Nossa Senhora da Piedade. [Leia a matéria original](https://news.google.com/rss/articles/CBMiowJBVV95cUxOVnA2b1FDU21KMUFmeHJwSWszR1dVSlZwalZaX0E0SWduRE9mbEFjRHRoaWlrQTBtWTVDTW1aenNiajI4ZjB5bzVvTjhSNVRycXZHV1BpYTBPZEFmb0hZLXBIVjV6Y0o1V0M2Zy1MYnNjUndibzUxeDZHdTB2ODNwNk52dno5QzZKR2xEYmR1VnJveU0zZWFjMUN5c1ZyeVFCRXpLd3kwbWxoSktKSzVqMnRLTEcya3pyYlZUby1td3dkZlh5MnFsRTJNQnBtYmRzUEpDazBXSlo3RDlJSjdPNHkxLTVtb3dvdXRlOVpUdUVJLVVQR0RCTzkwSFl2RWVsTXRIZks4TXpaenlkNU1BNmFsU0ZpMkVpeGdTcmg3eDdaMGM?oc=5).*
