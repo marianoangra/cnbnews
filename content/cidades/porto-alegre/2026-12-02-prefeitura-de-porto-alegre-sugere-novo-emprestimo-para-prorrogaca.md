@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Porto Alegre sugere novo empréstimo para prorrogação do benefício a empresas de ônibus"
+date: 2026-12-02T23:04:35.863876-03:00
+description: "A prefeitura propõe um novo empréstimo e estende o benefício financeiro para as empresas que operam ônibus na cidade."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMingJBVV95cUxQcWlhb0FMVWlEckltYW92R2E5M1Q2Q1Q3SUVHLVFBWjg5ZTJsRU1ncFRWSTR2VWNoYVhUVF9NUE5KSkZ2UDZBcHloTHpHVENnTG9CWnc2RjdWSGxWd2FWUWRoeE93dGZmd2JKMWFlM0kwSUdLTG1IQzA1OWhaa3gtVzFubGkyaUJ6VzdibEZIMi1acEZINWR2dXFFOE5ibEtYSDdfV2NQSG1odDlKbEZ1cG5NWWtGbERRSjYxcU1lM1VZemZmNi1DaWlTaGNrVG1FbVQtNHRxUDZ0ZnY2M1h2YjljdXlUbXNYWVIwRDVaSm1rdmJrMkM5eFJwSTdoTl9JanYxc0JFN1V6UnV0UnVSZEgxSy1rZjBKcjVydjln?oc=5"
+---
+
+A Prefeitura de Porto Alegre anunciou uma medida que inclui a sugestão de um novo empréstimo e prorrogação do benefício específico para as empresas de ônibus da capital.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMingJBVV95cUxQcWlhb0FMVWlEckltYW92R2E5M1Q2Q1Q3SUVHLVFBWjg5ZTJsRU1ncFRWSTR2VWNoYVhUVF9NUE5KSkZ2UDZBcHloTHpHVENnTG9CWnc2RjdWSGxWd2FWUWRoeE93dGZmd2JKMWFlM0kwSUdLTG1IQzA1OWhaa3gtVzFubGkyaUJ6VzdibEZIMi1acEZINWR2dXFFOE5ibEtYSDdfV2NQSG1odDlKbEZ1cG5NWWtGbERRSjYxcU1lM1VZemZmNi1DaWlTaGNrVG1FbVQtNHRxUDZ0ZnY2M1h2YjljdXlUbXNYWVIwRDVaSm1rdmJrMkM5eFJwSTdoTl9JanYxc0JFN1V6UnV0UnVSZEgxSy1rZjBKcjVydjln?oc=5).*
