@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Porto Ferreira registra superávit fiscal mas enfrenta problemas na manutenção de serviços públicos"
+date: 2026-12-03T12:06:31.981056-03:00
+description: "A prefeitura de Porto Ferreira apresentou um superávit fiscal, contudo o município está passando por dificuldades na manutenção e prestação dos serviços públicos."
+fonte: "Porto Ferreira Hoje"
+fonte_url: "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTnlMR2xqcDBPXzZ5REw4UHQzNEdqZVFOZE52MTRiZkp4LWRGNkluR2p5QVBScFFqVGFfbUN0a1NPSGJLVWZRWjU1emJXSFdUdVBqaTJyZ1E4WDNOWTJ0Sm9VejVqM0pHM2UtUUxpNks4bFZYVEZuUHV6d1pfeG1lVjJHaU9tbDZraF94VEZ1Vk1QaUp1YW1NV1FZUUNIcTNNSU5hQV9wa2s4aFJ1bVNCTEppM3ROdllFUDNSejhuWElscTRXNC1nSWd3ay1fS3ZNQWpqa0U4UUFHWTdXckgzU1lJenpUMVhjM0NoVGN6TzRXbHJETlF1M3Z0VjQxc1BEWFRwTWVpUnI5Z0dNOVVoUXRIVF9Vc3JnZVRB?oc=5"
+---
+
+O município de Porto Ferreira informa que sua gestão financeira tem registrado um superávit fiscal, mas enfrenta desafios significativos para garantir a manutenção adequada e o funcionamento correto dos serviços públicos.
+
+*A informação é de Porto Ferreira Hoje. [Leia a matéria original](https://news.google.com/rss/articles/CBMimwJBVV95cUxQTnlMR2xqcDBPXzZ5REw4UHQzNEdqZVFOZE52MTRiZkp4LWRGNkluR2p5QVBScFFqVGFfbUN0a1NPSGJLVWZRWjU1emJXSFdUdVBqaTJyZ1E4WDNOWTJ0Sm9VejVqM0pHM2UtUUxpNks4bFZYVEZuUHV6d1pfeG1lVjJHaU9tbDZraF94VEZ1Vk1QaUp1YW1NV1FZUUNIcTNNSU5hQV9wa2s4aFJ1bVNCTEppM3ROdllFUDNSejhuWElscTRXNC1nSWd3ay1fS3ZNQWpqa0U4UUFHWTdXckgzU1lJenpUMVhjM0NoVGN6TzRXbHJETlF1M3Z0VjQxc1BEWFRwTWVpUnI5Z0dNOVVoUXRIVF9Vc3JnZVRB?oc=5).*
