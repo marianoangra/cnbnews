@@ -24,7 +24,9 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 DADOS = os.path.join(RAIZ, "scripts", "dados", "municipios_br.json")
 PASTA = os.path.join(RAIZ, "content", "cidades")
 ESTADO = os.path.join(RAIZ, ".robo_cidades_novas.json")  # fora do git (.gitignore)
-POR_DIA = int(os.environ.get("ROBO_CIDADES_POR_DIA", "50"))
+# 03/12/2026: PAUSADO pelo Rafael ("fiquem as cidades que já estão, não vou somar mais por enquanto").
+# Para religar: ROBO_CIDADES_POR_DIA=50 no ambiente do cnbnews.service (ou voltar o padrão aqui) e reiniciar o serviço.
+POR_DIA = int(os.environ.get("ROBO_CIDADES_POR_DIA", "0"))
 HORA_BRT = 3
 BRT = timezone(timedelta(hours=-3))
 

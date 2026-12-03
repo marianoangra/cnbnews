@@ -7,6 +7,7 @@ import { promisify } from 'node:util';
 import { dataBrt } from '../publicador.ts';
 import { lerVigiaTv, type StatusAoVivo, type VigiaTv } from './aovivo.ts';
 import { listarFila, type Raizes } from './fila.ts';
+import { operacao } from './operacao.ts';
 
 const run = promisify(execFile);
 
@@ -270,6 +271,7 @@ export async function painel(r: Raizes, env: NodeJS.ProcessEnv, agoraIso = new D
   const prod = producao(r, agoraIso);
   const fila = listarFila(r);
   const vigia = lerVigiaTv(env);
+  const op = await operacao(r.repo, agoraIso).catch(() => null); // falha na coleta não pode derrubar o painel
   const setores = equipe(s, prod.totais.cidadesNoAr, live, vigia);
   const todos = setores.flatMap((x) => x.funcionarios);
   const vagas = todos.filter((f) => PLANEJADO.includes(f.estado)).length;
@@ -295,6 +297,7 @@ export async function painel(r: Raizes, env: NodeJS.ProcessEnv, agoraIso = new D
     saude: s,
     aoVivo: live ?? null,
     vigiaTv: vigia,
+    operacao: op,
     setores,
   };
 }

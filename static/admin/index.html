@@ -131,7 +131,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
 .linhas div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:6px}
 .linhas div:last-child{border-bottom:0}
 .linhas span:last-child{font-weight:700;text-align:right}
-.alerta-tv{margin:14px 0 0;padding:12px 14px;border-radius:8px;background:var(--red);color:#fff;font-size:.9rem;line-height:1.45}.alerta-tv a{color:#fff;font-weight:700;text-decoration:underline}
+.alerta-tv{margin:14px 0 0;padding:12px 14px;border-radius:8px;background:var(--red);color:#fff;font-size:.9rem;line-height:1.45}.alerta-tv a{color:#fff;font-weight:700;text-decoration:underline}.alerta-tv ul{margin:6px 0 0;padding-left:18px}.alerta-atencao{background:var(--warn);color:#1a1a1a}
 .st-ok{color:var(--ok)}.st-mal{color:var(--red-ink)}.st-meio{color:var(--warn)}
 .medidor{height:8px;border-radius:4px;background:var(--bg);overflow:hidden;margin-top:6px}
 .medidor i{display:block;height:100%;background:var(--ink-2)}
@@ -267,7 +267,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
       '<nav class="abas" role="tablist">' +
       aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
-      '<main class="wrap">' + htmlAlertaTv(p) + '<div class="kpis">' +
+      '<main class="wrap">' + htmlAlertaTv(p) + htmlAlertaOperacao(p) + '<div class="kpis">' +
       kpi("no site agora", (estado.audiencia && estado.audiencia.agora != null) ? estado.audiencia.agora : "–") + kpi("agentes ON", contaOn().on + " de " + contaOn().total) + kpi("publicadas hoje", r.publicadasHoje) + kpi("na sua fila", r.naFila, true) + kpi("setores", r.setores) +
       '</div><div id="conteudo"></div></main>';
     document.querySelectorAll("nav.abas button").forEach(function (b) { b.onclick = function () { estado.aba = b.dataset.aba; render(); }; });
@@ -284,6 +284,30 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     return '<div class="alerta-tv" role="alert"><b>TV CNB fora do ar</b> desde ' + esc(hora(v.foraDesde)) + ". " + esc(v.alerta) +
       (v.ultimoReinicio ? " Último reinício automático: " + esc(hora(v.ultimoReinicio)) + "." : "") +
       ' <a href="https://studio.youtube.com/channel/UC8JfkO0NzxMHi-X42lMdEpg/livestreaming" target="_blank" rel="noopener">Abrir YouTube Studio</a></div>';
+  }
+  // Saúde da operação (operacao.ts na rig): faixa em TODAS as abas. Vermelha se houver algo grave, amarela se só atenção.
+  function htmlAlertaOperacao(p) {
+    var a = (p.operacao && p.operacao.alertas) || [];
+    if (!a.length) return "";
+    var grave = a.some(function (x) { return x.nivel === "grave"; });
+    return '<div class="alerta-tv' + (grave ? "" : " alerta-atencao") + '" role="alert"><b>' + (grave ? "Operação com problema" : "Operação: atenção") + "</b><ul>" +
+      a.map(function (x) { return "<li>" + esc(x.texto) + "</li>"; }).join("") + "</ul></div>";
+  }
+  function htmlOperacao(p) {
+    var o = p.operacao;
+    if (!o) return '<div class="caixa"><h3>Operação</h3><p class="vazio">A rig não respondeu a checagem.</p></div>';
+    var ha = function (iso) { if (!iso) return "nunca"; var m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? "há " + m + " min" : "há " + Math.round(m / 60) + " h"; };
+    var ok = function (bom, txt) { return '<span class="' + (bom ? "st-ok" : "st-mal") + '">' + esc(txt) + "</span>"; };
+    var discos = (o.discos || []).map(function (d) { return "<div><span>Disco " + esc(d.ponto) + "</span>" + ok(d.usoPct < 88, d.usoPct + "% · " + d.livreGB + " GB livres") + "</div>"; }).join("");
+    return '<div class="caixa"><h3>Operação</h3><div class="linhas">' +
+      "<div><span>Robôs das cidades rodando</span>" + ok(o.robosCidades === 1, o.robosCidades) + "</div>" +
+      "<div><span>Última nota de cidade</span>" + ok(Date.now() - Date.parse(o.ultimaCidade || 0) < 3 * 3600000, ha(o.ultimaCidade)) + "</div>" +
+      "<div><span>Última matéria nacional</span>" + ok(Date.now() - Date.parse(o.ultimaNacional || 0) < 8 * 3600000, ha(o.ultimaNacional)) + "</div>" +
+      "<div><span>Commits esperando envio</span>" + ok((o.commitsSemPush || 0) < 3, o.commitsSemPush == null ? "?" : o.commitsSemPush) + "</div>" +
+      "<div><span>Trava do git</span>" + ok(o.travaGitMin == null || o.travaGitMin < 10, o.travaGitMin == null ? "livre" : "presa há " + o.travaGitMin + " min") + "</div>" +
+      "<div><span>Falhas de envio no log</span>" + ok(!o.errosSync, o.errosSync) + "</div>" + discos +
+      Object.keys(o.servicos || {}).map(function (s) { return "<div><span>" + esc(s) + "</span>" + ok(o.servicos[s] === "active", o.servicos[s] === "active" ? "no ar" : o.servicos[s]) + "</div>"; }).join("") +
+      "</div></div>";
   }
   function aba(id, rotulo) { return '<button role="tab" data-aba="' + id + '" aria-selected="' + (estado.aba === id) + '">' + rotulo + "</button>"; }
   function kpi(rot, v, dest) { return '<div class="kpi' + (dest && v ? " dest" : "") + '"><span>' + rot + "</span><b>" + esc(v) + "</b></div>"; }
@@ -460,6 +484,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
       "<div><span>Colunas</span><span>" + pr.totais.colunas + "</span></div>" +
       "<div><span>Na fila · Brasil / cidades / colunas</span><span>" + p.fila.nacional + " / " + p.fila.cidades + " / " + p.fila.colunas + "</span></div>" +
       "</div></div>" +
+      htmlOperacao(p) +
       '<div class="caixa"><h3>Saúde da rig</h3><div class="linhas">' +
       "<div><span>Robô nacional</span>" + st(s.servicos.nacional) + "</div>" +
       "<div><span>Robô das cidades</span>" + st(s.servicos.cidades) + "</div>" +
