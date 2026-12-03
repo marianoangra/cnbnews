@@ -264,7 +264,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
   function render() {
     var p = estado.painel, r = p.resumo;
     app.innerHTML =
-      '<header class="top"><div class="wrap"><div class="marca"><span class="badge">CNB</span><b>Redação</b><small>empresa de uma pessoa só</small></div>' +
+      '<header class="top"><div class="wrap"><div class="marca"><span class="badge">CNB</span><b>Redação</b><small>A verdadeira notícia, sem viés.</small></div>' +
       '<nav class="abas" role="tablist">' +
       aba("aprovar", "Aprovar" + (r.naFila ? '<span class="qtd">' + r.naFila + "</span>" : "")) + aba("equipe", "Equipe") + aba("numeros", "Números") + aba("whatsapp", "WhatsApp") + aba("reels", "Reels" + (reelsPendentes() ? '<span class="qtd">' + reelsPendentes() + "</span>" : "")) + aba("melhorias", "Melhorias" + (estado.melhorias && estado.melhorias.abertas && estado.melhorias.abertas.length ? '<span class="qtd">' + estado.melhorias.abertas.length + "</span>" : "")) +
       '</nav><span class="atualizado" title="O painel se atualiza sozinho a cada minuto">' + (estado.atualizadoEm ? "atualizado " + estado.atualizadoEm : "") + '</span><button class="sair" id="sair" type="button">Sair</button></div></header>' +
