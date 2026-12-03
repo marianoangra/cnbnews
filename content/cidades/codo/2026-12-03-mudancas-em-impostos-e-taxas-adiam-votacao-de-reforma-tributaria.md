@@ -1,0 +1,11 @@
+---
+title: "Mudanças em impostos e taxas adiam votação de reforma tributária em Codó"
+date: 2026-12-03T01:03:04.988057-03:00
+description: "A mudança nas políticas fiscais em Codó provocou reações que levaram à adiamento da votação da reforma tributária no município."
+fonte: "Imirante.com"
+fonte_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0xXV01IZFZiOGttbEltTXlyNG5MY1ZjS0xjcWxoUVdEazV1ZmdfMFNselZNX2N0SjRDSmFvQTRpQjZpZmFwcjJNd1FKYTdmaXdMR2I4cjZaNXVXeXJUUFE0c0Y3cE52WENpdGprZm0wckpaRWtzcXpGMmJBTFhqel9vSndnaThydXpWQUE4Unl2ZGc0YmJURmlTTWNrUdIBowFBVV95cUxOQWF1SVVobjdJdHhQV1R3R1BjcXRhbDUxcWl2bk5RVTlyRUpKRDJTYnNjaFdnQ3hFR25pVDc2eWJSbUVFdGVFeGRySEIwcTVnajI3VmlqOUd5WUc0czhOUWVPZ0tMQUFXLS1pbmNXaE10WXlUTThDZDNWQ3R2Y2xTbVZzeUZsbzN4bmotSWtwSEZKVnRmMHFGeFIyTXREZHNGMEdN?oc=5"
+---
+
+Em Codó, alterações nas taxas e impostos geraram reações que resultaram na suspensão temporária do processo de votação para a reforma tributária local.
+
+*A informação é de Imirante.com. [Leia a matéria original](https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0xXV01IZFZiOGttbEltTXlyNG5MY1ZjS0xjcWxoUVdEazV1ZmdfMFNselZNX2N0SjRDSmFvQTRpQjZpZmFwcjJNd1FKYTdmaXdMR2I4cjZaNXVXeXJUUFE0c0Y3cE52WENpdGprZm0wckpaRWtzcXpGMmJBTFhqel9vSndnaThydXpWQUE4Unl2ZGc0YmJURmlTTWNrUdIBowFBVV95cUxOQWF1SVVobjdJdHhQV1R3R1BjcXRhbDUxcWl2bk5RVTlyRUpKRDJTYnNjaFdnQ3hFR25pVDc2eWJSbUVFdGVFeGRySEIwcTVnajI3VmlqOUd5WUc0czhOUWVPZ0tMQUFXLS1pbmNXaE10WXlUTThDZDNWQ3R2Y2xTbVZzeUZsbzN4bmotSWtwSEZKVnRmMHFGeFIyTXREZHNGMEdN?oc=5).*

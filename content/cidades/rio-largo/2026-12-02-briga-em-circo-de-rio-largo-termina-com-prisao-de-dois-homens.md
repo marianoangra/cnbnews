@@ -1,0 +1,13 @@
+---
+title: "Briga em circo de Rio Largo termina com prisão de dois homens"
+date: 2026-12-02T21:00:50.194694-03:00
+description: "Dois homens foram presos após uma briga ocorrer no circo local de Rio Largo."
+fonte: "BNews Alagoas"
+fonte_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXc5R3prR3dzYm9LcnFOdnZJeGx2ZWhVc2hPZ2RQTUZvM3gwZDQ3azJBZmVqaW1La1d5NFpHRGdjSlJTU21xQW5RNS0yUkxyenR0RlRsSVlYN2QtSl9ldElfVTZOazRSSmlpYnEyU3Z2Z01EVG5NXzUwSi1HNnc2dHBFdTNEWXR0VHZ5emtPcU93NUVjTmQxNF83N2FiVzl5bW5VNnhDc1hqb2J5cEM3TG1XcUROQdIBuwFBVV95cUxPdXNWNHNfaXJ2NkI4VU1iaDV6X09XUDRuSE5tLXJMM1lfNTdacl9MWFZIVkJaNld2eWhiSlpkTDl6Vnd4bHBJQTJxeDhVU3JHWkd5VXVSRVdXR2xlamNLbzlvYnJ5UTZZamdfS20wbENaQTFaMVNDWnJ1WW02OVhyZXd0N2hYb0pETTNaVU5EN1dzQngyLTBYcXNvQjU4MGNRa2dKNS04ZEtIOW9jb0Z4NFgzMEZTYk84VWxN?oc=5"
+---
+
+Em um evento no circo de Rio Largo, dois indivíduos foram detidos por participar de uma briga que terminou com a prisão.
+
+*A informação é de BNews Alagoas. [Leia a matéria original](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXc5R3prR3dzYm9LcnFOdnZJeGx2ZWhVc2hPZ2RQTUZvM3gwZDQ3azJBZmVqaW1La1d5NFpHRGdjSlJTU21xQW5RNS0yUkxyenR0RlRsSVlYN2QtSl9ldElfVTZOazRSSmlpYnEyU3Z2Z01EVG5NXzUwSi1HNnc2dHBFdTNEWXR0VHZ5emtPcU93NUVjTmQxNF83N2FiVzl5bW5VNnhDc1hqb2J5cEM3TG1XcUROQdIBuwFBVV95cUxPdXNWNHNfaXJ2NkI4VU1iaDV6X09XUDRuSE5tLXJMM1lfNTdacl9MWFZIVkJaNld2eWhiSlpkTDl6Vnd4bHBJQTJxeDhVU3JHWkd5VXVSRVdXR2xlamNLbzlvYnJ5UTZZamdfS20wbENaQTFaMVNDWnJ1WW02OVhyZXd0N2hYb0pETTNaVU5EN1dzQngyLTBYcXNvQjU4MGNRa2dKNS04ZEtIOW9jb0Z4NFgzMEZTYk84VWxN?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
