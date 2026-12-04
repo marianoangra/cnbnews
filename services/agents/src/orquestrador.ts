@@ -6,7 +6,7 @@
 //   5 Lauda da live/rádio + GC       → fast
 // Depois do LLM, as travas determinísticas (guardrails.ts) têm a palavra final.
 import { revisarOrtografia } from './ortografia.ts';
-import { aplicarGuardrails, corrigirMeses, limitarLinhaFina, limitarManchete, normalizar, slugificar } from './guardrails.ts';
+import { aplicarGuardrails, corrigirCredito, corrigirMeses, limitarLinhaFina, limitarManchete, normalizar, slugificar } from './guardrails.ts';
 import { booleano, listaTexto, numero, objeto, pareceMolde, texto, textoOpcional, type Llm } from './ollama.ts';
 import {
   PROMPT_EDITOR_SEO,
@@ -321,7 +321,7 @@ export async function gerarLauda(llm: Llm, manchete: string, corpo: string, font
   try {
     const l = await llm.gerarJson(
       PROMPT_LAUDA,
-      promptLauda(manchete, corpo),
+      promptLauda(manchete, corpo, fonte),
       (x) => {
         const o = objeto(x);
         return {
@@ -341,7 +341,7 @@ export async function gerarLauda(llm: Llm, manchete: string, corpo: string, font
       scoreLlm: 1,
       llmPediuHumano: false,
     });
-    return trava.requerHumano ? undefined : l;
+    return trava.requerHumano ? undefined : { ...l, texto_locucao: corrigirCredito(l.texto_locucao, fonte, corpo) };
   } catch {
     return undefined;
   }

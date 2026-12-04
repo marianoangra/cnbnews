@@ -37,10 +37,13 @@ export function extrairItens(xml: string): ItemRss[] {
   const itens: ItemRss[] = [];
   for (const m of xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)) {
     const b = m[1];
+    // Câmara e Agência SP põem só o resumo na description e o texto inteiro em content:encoded.
+    const resumo = campo(b, 'description');
+    const completo = campo(b, 'content:encoded');
     itens.push({
       title: htmlParaTexto(campo(b, 'title')),
       link: campo(b, 'link').trim(),
-      description: campo(b, 'description'),
+      description: completo.length > resumo.length ? completo : resumo,
       pubDate: campo(b, 'pubDate').trim(),
     });
   }

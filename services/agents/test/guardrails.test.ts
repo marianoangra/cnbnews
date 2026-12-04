@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   aplicarGuardrails,
+  corrigirCredito,
   CLAUSULA_CONTRADITORIO,
   limitarManchete,
   similaridade,
@@ -142,4 +143,33 @@ test('corrigirMeses: mês em inglês/espanhol vira português, nome de gente fic
   assert.equal(corrigirMeses('vendas de octubre e de November'), 'vendas de outubro e de Novembro');
   assert.equal(corrigirMeses('Julio Cesar e Junio falam em marcha'), 'Julio Cesar e Junio falam em marcha');
   assert.equal(corrigirMeses('Em dezembro, a Aneel'), 'Em dezembro, a Aneel');
+});
+
+// Fontes novas (Senado, Câmara): o exemplo do prompt é "Segundo a Agência Brasil" e o modelo
+// pequeno copia. Crédito errado é pior que nenhum: troca pela fonte real.
+test('crédito da Agência Brasil em matéria de outra fonte vira a fonte real', () => {
+  const r = aplicarGuardrails(base({
+    fonte: 'Agência Senado',
+    corpo: 'Segundo a Agência Brasil, o Senado aprovou o projeto nesta quarta-feira.',
+    textoOriginal: 'O Plenário do Senado aprovou nesta quarta-feira o projeto.',
+  }));
+  assert.match(r.corpoFinal, /^Segundo a Agência Senado, o Senado aprovou/);
+  assert.doesNotMatch(r.corpoFinal, /Agência Brasil/);
+});
+
+test('Agência Brasil citada no texto original da outra fonte é mantida', () => {
+  const r = aplicarGuardrails(base({
+    fonte: 'Câmara dos Deputados',
+    corpo: 'Segundo a Câmara dos Deputados, dados divulgados pela Agência Brasil mostram alta.',
+    textoOriginal: 'Dados divulgados pela Agência Brasil mostram alta.',
+  }));
+  assert.match(r.corpoFinal, /divulgados pela Agência Brasil/);
+});
+
+test('corrigirCredito: lauda de matéria do Senado não fala em Agência Brasil', () => {
+  assert.equal(
+    corrigirCredito('Segundo a Agência Brasil, a votação fica para terça.', 'Agência Senado', 'Segundo a Agência Senado, a votação fica para terça.'),
+    'Segundo a Agência Senado, a votação fica para terça.',
+  );
+  assert.equal(corrigirCredito('Segundo a Agência Brasil, x.', 'Agência Brasil', ''), 'Segundo a Agência Brasil, x.');
 });

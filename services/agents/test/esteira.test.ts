@@ -202,6 +202,21 @@ test('RSS: remove bloco de notícias relacionadas', () => {
   assert.equal(t, `Primeiro parágrafo.\n\n${longo}`);
 });
 
+// Câmara e Agência SP: description é só o resumo; o texto completo vem em content:encoded.
+const XML_ENCODED = `<?xml version="1.0"?><rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+<item><title>Comissão aprova projeto</title><link>https://camara.leg/n1</link>
+<pubDate>Wed, 25 Nov 2026 18:11:00 -0300</pubDate>
+<description>Resumo curto.</description>
+<content:encoded><![CDATA[<p>Texto completo ${'da matéria '.repeat(60)}</p>]]></content:encoded></item>
+</channel></rss>`;
+
+test('RSS: usa content:encoded quando é mais longo que a description', () => {
+  const [a] = extrairItens(XML_ENCODED);
+  assert.match(htmlParaTexto(a.description), /^Texto completo da matéria/);
+  const [b] = extrairItens(XML);
+  assert.match(htmlParaTexto(b.description), /^Primeiro parágrafo/, 'sem content:encoded, segue a description');
+});
+
 test('RSS: coleta descarta itens velhos', async () => {
   const fetchFalso = (async () => new Response(XML, { status: 200 })) as typeof fetch;
   const itens = await coletarFonte(

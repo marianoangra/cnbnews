@@ -14,6 +14,12 @@ export const FONTES_RSS: Fonte[] = [
   { nome: 'Agência Brasil', url: 'https://agenciabrasil.ebc.com.br/rss/economia/feed.xml', categoria_padrao: 'economia' },
   { nome: 'Agência Brasil', url: 'https://agenciabrasil.ebc.com.br/rss/politica/feed.xml', categoria_padrao: 'politica' },
   { nome: 'Agência Brasil', url: 'https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml', categoria_padrao: 'mundo' },
+  // Leva 2 (04/12/2026): Legislativo. Reprodução livre citando a fonte:
+  // Senado → www12.senado.leg.br/noticias/politica-de-uso (citar Agência Senado e autor, sem distorcer);
+  // Câmara → www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade/termos-gerais (citar "Câmara dos Deputados").
+  // A Câmara põe o texto inteiro em content:encoded (rss.ts lê os dois).
+  { nome: 'Agência Senado', url: 'https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS', categoria_padrao: 'politica' },
+  { nome: 'Câmara dos Deputados', url: 'https://www.camara.leg.br/noticias/rss/ultimas-noticias', categoria_padrao: 'politica' },
   { nome: 'Agência Brasil', url: 'https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml', categoria_padrao: 'brasil' },
   { nome: 'Agência Brasil', url: 'https://agenciabrasil.ebc.com.br/rss/geral/feed.xml', categoria_padrao: 'brasil' },
 ];

@@ -3,7 +3,7 @@
 //   node src/ciclo.ts --simular       → roda o LLM e mostra o que gravaria, sem gravar
 //   node src/ciclo.ts --push          → ao fim, commita SÓ content/noticias e faz push
 //   node src/ciclo.ts --loop 30       → repete a cada 30 min (use com --push na rig)
-//   --limite N                        → máx. matérias por ciclo (padrão 5)
+//   --limite N                        → máx. matérias por ciclo (padrão 8; era 5 até Senado/Câmara entrarem)
 import { execFileSync } from 'node:child_process';
 import { join, resolve } from 'node:path';
 import dotenv from 'dotenv';
@@ -53,7 +53,7 @@ function publicarNoGit(n: number): void {
 
 export async function rodarCiclo(): Promise<void> {
   const simular = flag('--simular');
-  const limite = Number(arg('--limite')) || 5;
+  const limite = Number(arg('--limite')) || 8;
   const estado = new Estado(join(AGENTS, 'estado', 'vistos.json'));
   const cfgHeavy = configDoAmbiente(process.env, 'heavy');
   const cfgFast = configDoAmbiente(process.env, 'fast');
