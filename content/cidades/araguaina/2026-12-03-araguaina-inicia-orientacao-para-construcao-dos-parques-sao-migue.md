@@ -1,0 +1,11 @@
+---
+title: "Araguaína inicia orientação para construção dos parques São Miguel e Nascentes do Neblina"
+date: 2026-12-03T23:16:06.496087-03:00
+description: "A prefeitura de Araguaína começa a orientar os moradores sobre a instalação dos parques São Miguel e Nascentes do Neblina."
+fonte: "Prefeitura de Araguaína"
+fonte_url: "https://news.google.com/rss/articles/CBMikwJBVV95cUxNd0hDOUNXcUlBLXhvbjkwTTVoOEphZ2VDY294T2tUYVE3cnZJb0dBMDhweDd5T2h0WGJlaThNMXZVeFNaS0JmVDNObTFrd1RXZ0RkSENHMktnclNxaVpTUmN6NEN4eW1MOXFRR25ZdjAzSW1aUi02d3BPTWxSakZmVmpLbWYxRzZMaXFWNHd0SHdRMzF0YmhQOGljblloeXRWLTdsODlxZ1hMaWhETjhMWUpkUWtPbWdSdmd0RHVKZDNHMmNabjZKMmRremRzdmlWTGJYV2Nfa3JxdEhFZHdia3QtYzZ1Sk05ZmZnLWFaUnNCbThHci00VDduYVZOM1hMaEZ4ZVRWQ2VuUkkxVllDNmgxRQ?oc=5"
+---
+
+A Prefeitura de Araguaína iniciou atividades para orientar os residentes sobre o início da construção dos dois parques, São Miguel e Nascentes do Neblina.
+
+*A informação é de Prefeitura de Araguaína. [Leia a matéria original](https://news.google.com/rss/articles/CBMikwJBVV95cUxNd0hDOUNXcUlBLXhvbjkwTTVoOEphZ2VDY294T2tUYVE3cnZJb0dBMDhweDd5T2h0WGJlaThNMXZVeFNaS0JmVDNObTFrd1RXZ0RkSENHMktnclNxaVpTUmN6NEN4eW1MOXFRR25ZdjAzSW1aUi02d3BPTWxSakZmVmpLbWYxRzZMaXFWNHd0SHdRMzF0YmhQOGljblloeXRWLTdsODlxZ1hMaWhETjhMWUpkUWtPbWdSdmd0RHVKZDNHMmNabjZKMmRremRzdmlWTGJYV2Nfa3JxdEhFZHdia3QtYzZ1Sk05ZmZnLWFaUnNCbThHci00VDduYVZOM1hMaEZ4ZVRWQ2VuUkkxVllDNmgxRQ?oc=5).*
