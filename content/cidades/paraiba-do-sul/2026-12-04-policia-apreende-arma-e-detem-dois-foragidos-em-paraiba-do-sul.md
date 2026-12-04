@@ -1,0 +1,13 @@
+---
+title: "Polícia apreende arma e detém dois foragidos em Paraíba do Sul"
+date: 2026-12-04T01:50:09.371200-03:00
+description: "A polícia militar de Paraíba do Sul capturou dois indivíduos que estavam foragidos e apreendeu uma arma durante a operação."
+fonte: "O Dia"
+fonte_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTmxScXk1U0dqNlB0aWJHUUhGMi1yVlJUWkdxZGpYOHRKZ3loVER4OENmeDFyYzJiNlRzRXJsU09rbDZUQUZNRDQ3N0VRY2JpcFJ1ZC1PcXkzWHBGRWpDVWUyNmhJQlJva2QzRUpReEZyTXIxaFFyTFdQRDhHTEpUZEpoSXppR2J3c3ZVWktRak1TdzhYQmk5VGcyajRWQjhOdWZlSjFJdkM2eGtSUXZiSkRaaERBb01pMHFKdGx1U3rSAcYBQVVfeXFMTXg4Y1BuM29tU0Uwc1FDQ3Rocl9Dc3lkcC1SVE10TVZMajREWDhOVXc4MFVnQlNIVDVHMWZFNlBmSVRJZ0RfU2FQb1MteW9xRVdsMFpIZEt5bEx1XzBsZXlWY2RPdEtCZ3IzYVQ1OW1PY0NIZVZFOURZMEpGcUtSbE9OTWNOaGhsb3QtN0R6Ty1zT2F5eFVMRGNyejBhT1A4b3pyaXlfVnhTU0lUdGJoejFoQnd1cWFXdmZnS2ZvNnBlV1RFajZ3?oc=5"
+---
+
+Agentes da Polícia Militar local realizaram uma ação para capturar dois suspeitos foragidos, resultando na apreensão de uma arma em Paraíba do Sul.
+
+*A informação é de O Dia. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTmxScXk1U0dqNlB0aWJHUUhGMi1yVlJUWkdxZGpYOHRKZ3loVER4OENmeDFyYzJiNlRzRXJsU09rbDZUQUZNRDQ3N0VRY2JpcFJ1ZC1PcXkzWHBGRWpDVWUyNmhJQlJva2QzRUpReEZyTXIxaFFyTFdQRDhHTEpUZEpoSXppR2J3c3ZVWktRak1TdzhYQmk5VGcyajRWQjhOdWZlSjFJdkM2eGtSUXZiSkRaaERBb01pMHFKdGx1U3rSAcYBQVVfeXFMTXg4Y1BuM29tU0Uwc1FDQ3Rocl9Dc3lkcC1SVE10TVZMajREWDhOVXc4MFVnQlNIVDVHMWZFNlBmSVRJZ0RfU2FQb1MteW9xRVdsMFpIZEt5bEx1XzBsZXlWY2RPdEtCZ3IzYVQ1OW1PY0NIZVZFOURZMEpGcUtSbE9OTWNOaGhsb3QtN0R6Ty1zT2F5eFVMRGNyejBhT1A4b3pyaXlfVnhTU0lUdGJoejFoQnd1cWFXdmZnS2ZvNnBlV1RFajZ3?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
