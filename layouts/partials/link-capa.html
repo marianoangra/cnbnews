@@ -12,7 +12,7 @@
 {{- if not $banco -}}
   {{- $cat := .Params.categoria | default "" -}}
   {{- $ed := partial "editoria.html" . -}}
-  {{- $porCat := dict "agro" "agro" "natureza" "clima" "saude" "saude" "politica" "politica" "economia" "economia" -}}
+  {{- $porCat := dict "agro" "agro" "natureza" "natureza" "saude" "saude" "politica" "politica" "economia" "economia" -}}
   {{- with index $porCat $cat -}}{{- $ed = . -}}{{- end -}}
   {{- $banco = "brasil" -}}
   {{- with site.Data.fotos -}}{{- with index . (printf "brasil-%s" $ed) -}}{{- $banco = printf "brasil-%s" $ed -}}{{- end -}}{{- end -}}
