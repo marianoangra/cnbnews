@@ -89,13 +89,15 @@ export interface ResultadoGuardrails {
   corpoFinal: string;
 }
 
-// Crédito trocado: o exemplo do prompt é "Segundo a Agência Brasil" e o modelo pequeno copia
-// mesmo quando a pauta veio do Senado/Câmara. Se o texto original não fala da Agência Brasil,
-// a menção é invenção do modelo: vira a fonte real. Vale para a matéria e para a lauda.
+// Crédito trocado: o modelo pequeno copia o nome de agência que viu em exemplo/treino
+// ("Segundo a Agência Brasil" numa pauta do Senado; "Agência Senado" numa da Câmara — 04/12).
+// Agência que não é a fonte e não aparece no texto original é invenção: vira a fonte real.
+// Vale para a matéria e para a lauda.
+const AGENCIAS = /Ag[êe]ncia (?:Brasil|Senado|C[âa]mara(?: de Not[íi]cias)?|SP|S[ãa]o Paulo|Gov|IBGE)/g;
 export function corrigirCredito(texto: string, fonte: string, original: string): string {
-  const doModelo = /ag[êe]ncia brasil/i;
-  if (!fonte || doModelo.test(fonte) || doModelo.test(original)) return texto;
-  return texto.replace(/Ag[êe]ncia Brasil/g, fonte);
+  if (!fonte) return texto;
+  const n = (s: string) => normalizar(s);
+  return texto.replace(AGENCIAS, (m) => (n(fonte).includes(n(m)) || n(original).includes(n(m)) ? m : fonte));
 }
 
 export function aplicarGuardrails(e: EntradaGuardrails): ResultadoGuardrails {

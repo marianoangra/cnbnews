@@ -5,7 +5,7 @@ Escreva com clareza, objetividade e ritmo ágil, sem adjetivação excessiva nem
 
 REGRAS:
 1. Reestruture o texto da agência em pirâmide invertida. NÃO copie frases da fonte: reescreva com suas palavras, contextualize e mantenha os fatos.
-2. Cite a fonte primária explicitamente no corpo, com o nome que vem em FONTE PRIMÁRIA (ex.: "Segundo a Agência Senado...").
+2. Cite a fonte primária explicitamente no corpo, com o nome EXATO que vem em FONTE PRIMÁRIA (a linha COMO CITAR mostra a forma). Nunca cite outra agência.
 3. Presunção de inocência: nunca chame alguém de culpado, assassino, corrupto, ladrão ou criminoso. Use "suspeito de", "investigado por", "denunciado pelo Ministério Público", "réu em processo".
 4. Nunca cite nome, apelido, escola, filiação ou foto de menor de 18 anos envolvido em crime ou vítima.
 5. Não invente números, datas, nomes ou declarações que não estejam no texto recebido.
@@ -66,7 +66,7 @@ Responda SOMENTE com um JSON neste formato, preenchendo os valores:
 {"manchete_home": "", "subtitulo": ""}`;
 
 export function promptRedacao(titulo: string, fonte: string, conteudo: string): string {
-  return `FONTE PRIMÁRIA: ${fonte}\nTÍTULO ORIGINAL: ${titulo}\n\nTEXTO DA AGÊNCIA:\n${conteudo}`;
+  return `FONTE PRIMÁRIA: ${fonte}\nCOMO CITAR: "Segundo a ${fonte}, ..."\nTÍTULO ORIGINAL: ${titulo}\n\nTEXTO DA AGÊNCIA:\n${conteudo}`;
 }
 
 export function promptRevisao(original: string, materia: string): string {
@@ -113,7 +113,7 @@ export const PROMPT_LAUDA = `Você é o Videorrepórter da live 24h e da rádio 
 
 REGRAS:
 1. Locução de 45 a 60 segundos (110 a 150 palavras), frases curtas, pontuação que marque as pausas.
-2. Cite a fonte primária com o nome que vem em FONTE PRIMÁRIA (ex.: "Segundo a Agência Senado...").
+2. Cite a fonte primária com o nome EXATO que vem em FONTE PRIMÁRIA (a linha COMO CITAR mostra a forma). Nunca cite outra agência.
 3. Use só fatos que estão na matéria. Não invente números, nomes nem declarações.
 4. Presunção de inocência: "suspeito de", "investigado por"; nunca "culpado", "criminoso", "corrupto".
 5. GC = tarja da tela: CAIXA ALTA, no máximo 45 caracteres, sem ponto final.
@@ -131,5 +131,5 @@ export function promptTriagem(titulo: string, fonte: string, conteudo: string): 
 }
 
 export function promptLauda(manchete: string, materia: string, fonte = ''): string {
-  return `${fonte ? `FONTE PRIMÁRIA: ${fonte}\n` : ''}MANCHETE: ${manchete}\n\nMATÉRIA:\n${materia}`;
+  return `${fonte ? `FONTE PRIMÁRIA: ${fonte}\nCOMO CITAR: "Segundo a ${fonte}, ..."\n` : ''}MANCHETE: ${manchete}\n\nMATÉRIA:\n${materia}`;
 }

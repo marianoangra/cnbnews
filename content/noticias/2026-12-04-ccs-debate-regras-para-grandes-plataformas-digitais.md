@@ -22,4 +22,4 @@ O projeto altera a Lei 12.529/11, que trata da defesa da concorrência, e foi ap
 
 O debate faz parte da discussão sobre como aplicar normas de concorrência às grandes plataformas digitais no contexto nacional. Além disso, o CCS planeja discutir outros temas na mesma data, incluindo posse de Paulo Henrique Pimenta da Silva como conselheiro suplente, relatório sobre implementação da NR-1 no setor audiovisual e levantamento sobre desafios da educação midiática.
 
-Segundo a Agência Senado, o projeto está em fase de análise para regular a concorrência das grandes plataformas digitais no Brasil.
+Segundo a Câmara dos Deputados, o projeto está em fase de análise para regular a concorrência das grandes plataformas digitais no Brasil.

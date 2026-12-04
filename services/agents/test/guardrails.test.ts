@@ -173,3 +173,12 @@ test('corrigirCredito: lauda de matéria do Senado não fala em Agência Brasil'
   );
   assert.equal(corrigirCredito('Segundo a Agência Brasil, x.', 'Agência Brasil', ''), 'Segundo a Agência Brasil, x.');
 });
+
+test('corrigirCredito: Agência Senado inventada em matéria da Câmara vira a Câmara', () => {
+  assert.equal(
+    corrigirCredito('Segundo a Agência Senado, o projeto está em análise. A audiência será no Senado.', 'Câmara dos Deputados', 'A audiência será no plenário 7, no Senado.'),
+    'Segundo a Câmara dos Deputados, o projeto está em análise. A audiência será no Senado.',
+  );
+  // agência citada pelo próprio texto original fica
+  assert.match(corrigirCredito('Dados da Agência Brasil mostram alta.', 'Agência Senado', 'conforme a Agência Brasil'), /Agência Brasil/);
+});
