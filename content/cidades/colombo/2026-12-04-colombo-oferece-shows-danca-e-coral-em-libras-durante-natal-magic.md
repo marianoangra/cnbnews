@@ -1,0 +1,11 @@
+---
+title: "Colombo oferece shows, dança e coral em Libras durante Natal Mágico"
+date: 2026-12-04T14:46:45.714352-03:00
+description: "O evento Natal Mágico de Colombo incluirá apresentações musicais, danças e coral com interpretação em Libras no mês de dezembro."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWFGVlBzX1hZN0xnS2JkcFpXaGEwc2dRdkhCNXhOcWdHUE9nVGFCLWFELXhZeXJaM3hodWRoSzNQR0NuZ091T1B0bGhDUWVURU9PanduV2lpYy0wTE1vQlAzdjhqWk1hSzZ5TjZnTDNWQlU0WHd2LVlENWJ4dlI2c0ZjLWNOZEticUpTeUZ2TDlTYnVmWEdLLTJxZHVHMFZrVHVjRGRoeUI3Wnpl0gGyAUFVX3lxTFBUR1ZyV0dlSndJbjJnRmN4Nm45MzNBa0hsQzVmYlVTRV9wYmVDdjl2Vmk2UnFkSnJNVVE3dVNiaDVxRTZ0ZGdMTzNiT29lakJpU2lfaENTWjlheVZKdlIyT2MwV1h1S040YTlyT3FDaFFuMTZrMGl0Q2ROWmd5aXJNaGoydlZrMjE4WUpsSU5JYURlTlh6SlY5NG5BTkRxeC1STnVNZFVjRXlJcFFCTXpVYnc?oc=5"
+---
+
+A cidade de Colombo realizará um evento chamado Natal Mágico que contará com shows, apresentações de dança e coral interpretados em Libras durante o mês de dezembro.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWFGVlBzX1hZN0xnS2JkcFpXaGEwc2dRdkhCNXhOcWdHUE9nVGFCLWFELXhZeXJaM3hodWRoSzNQR0NuZ091T1B0bGhDUWVURU9PanduV2lpYy0wTE1vQlAzdjhqWk1hSzZ5TjZnTDNWQlU0WHd2LVlENWJ4dlI2c0ZjLWNOZEticUpTeUZ2TDlTYnVmWEdLLTJxZHVHMFZrVHVjRGRoeUI3Wnpl0gGyAUFVX3lxTFBUR1ZyV0dlSndJbjJnRmN4Nm45MzNBa0hsQzVmYlVTRV9wYmVDdjl2Vmk2UnFkSnJNVVE3dVNiaDVxRTZ0ZGdMTzNiT29lakJpU2lfaENTWjlheVZKdlIyT2MwV1h1S040YTlyT3FDaFFuMTZrMGl0Q2ROWmd5aXJNaGoydlZrMjE4WUpsSU5JYURlTlh6SlY5NG5BTkRxeC1STnVNZFVjRXlJcFFCTXpVYnc?oc=5).*

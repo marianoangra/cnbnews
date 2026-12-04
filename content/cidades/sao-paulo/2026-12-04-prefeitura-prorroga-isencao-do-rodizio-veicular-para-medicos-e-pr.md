@@ -1,0 +1,11 @@
+---
+title: "Prefeitura prorroga isenção do rodízio veicular para médicos e profissionais de enfermagem até 2027"
+date: 2026-12-04T17:07:37.007111-03:00
+description: "A Prefeitura de São Paulo estende a isenção do rodízio veicular para médicos e profissionais de enfermagem até o final do ano de 2027."
+fonte: "Prefeitura de São Paulo"
+fonte_url: "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcGd2NU8yT2lEWXE2akE1NllocGZtb05EU29SdUlGWWo0SjFqXzhteFdvSlVHeWl3dzl4UEMtSlBBT29CU1BLblUxWEdIMUprS1VhWUhIWFgxWENxWnk4NXplRm1XZGwzVkJvZlZwd2lpVlNOelhCRTdudHNBbU5oZjlkSWxJRWRsdVNuT1dIazZqNlJIazJZRnJYanFjNGRTSm55TURQVUtXOEdDakJxSUZxLXc4VXpvRnMtS1BsWVRObXhuR2xnV1k2aHFCS1ZQNnRGRDhiU2VnclVYY29qOVNKTUZMdGZ5T3lnLVQ1SnVfVDFsajlvTjhfWk04NG4ybkcyRE1JNGtfaWFYdFZ1aUR6MGVPY0t1eW80bWk3Tm9uSEI0RTd3QmI2SHNwMjFnWG4tdHowUnJiVE8zTllodWpMaw?oc=5"
+---
+
+A prefeitura paulista decidiu prorrogar temporariamente a isenção do sistema de roda veicular para profissionais da saúde, incluindo médicos e enfermeiros, com validade até o término do ano de 2027.
+
+*A informação é de Prefeitura de São Paulo. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcGd2NU8yT2lEWXE2akE1NllocGZtb05EU29SdUlGWWo0SjFqXzhteFdvSlVHeWl3dzl4UEMtSlBBT29CU1BLblUxWEdIMUprS1VhWUhIWFgxWENxWnk4NXplRm1XZGwzVkJvZlZwd2lpVlNOelhCRTdudHNBbU5oZjlkSWxJRWRsdVNuT1dIazZqNlJIazJZRnJYanFjNGRTSm55TURQVUtXOEdDakJxSUZxLXc4VXpvRnMtS1BsWVRObXhuR2xnV1k2aHFCS1ZQNnRGRDhiU2VnclVYY29qOVNKTUZMdGZ5T3lnLVQ1SnVfVDFsajlvTjhfWk04NG4ybkcyRE1JNGtfaWFYdFZ1aUR6MGVPY0t1eW80bWk3Tm9uSEI0RTd3QmI2SHNwMjFnWG4tdHowUnJiVE8zTllodWpMaw?oc=5).*
