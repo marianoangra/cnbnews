@@ -1,0 +1,11 @@
+---
+title: "UBSs de Rio Grande terão alterações no atendimento nesta terça-feira e quarta-feira"
+date: 2026-12-04T19:10:34.717522-03:00
+description: "As unidades básicas de saúde do município passarão por ajustes no horário de atendimento nos dias desta semana, afetando algumas instituições locais."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRS1saGNwLXlVTlFtTVRjakswSm9yWFJJclBoTXNNTDBIdHdqd3pOQkFsaGNyYU91ckpjbjJOLUJqa1NSZXlaNVFJQ3MxZlFOdExCV19FWkplazRLb2hMNC11Ti1hMVZYZm01N3NxUzhwSUFHckxUUWVxVmFPWmV2dDBIYmkyXzBSeklPMDM5M3Vzb2R1ckl0ZmtQcWlEd0hmcjZPLS14djU4ZGtzTTdMZERJbWtoR0EyWDJfUS1WTmp2ZUV0MVJxQmoyUVc2YTVLS1JJU1ZfMnVlaE1nSS1NbWlaTE1oeTl3T3N1b2d3djZwT2dGc0hURUE1RWNtZXNvYjhtY091NGdpc0h1Q1hFZV9KTnFpeXFNbHJsSlBTWV9FUVotZHRLVVlLX3ZCMGM?oc=5"
+---
+
+O município de Rio Grande informará alterações nas unidades básicas de saúde para esta terça-feira e quarta-feira, impactando determinadas estruturas de atendimento.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMirwJBVV95cUxQRS1saGNwLXlVTlFtTVRjakswSm9yWFJJclBoTXNNTDBIdHdqd3pOQkFsaGNyYU91ckpjbjJOLUJqa1NSZXlaNVFJQ3MxZlFOdExCV19FWkplazRLb2hMNC11Ti1hMVZYZm01N3NxUzhwSUFHckxUUWVxVmFPWmV2dDBIYmkyXzBSeklPMDM5M3Vzb2R1ckl0ZmtQcWlEd0hmcjZPLS14djU4ZGtzTTdMZERJbWtoR0EyWDJfUS1WTmp2ZUV0MVJxQmoyUVc2YTVLS1JJU1ZfMnVlaE1nSS1NbWlaTE1oeTl3T3N1b2d3djZwT2dGc0hURUE1RWNtZXNvYjhtY091NGdpc0h1Q1hFZV9KTnFpeXFNbHJsSlBTWV9FUVotZHRLVVlLX3ZCMGM?oc=5).*
