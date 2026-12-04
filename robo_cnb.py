@@ -1030,7 +1030,7 @@ def processar_prefeitura(slug, nome, pasta, tz, novos):
             extra = ""
             if vai_para_fila:
                 extra = (f"score_sensibilidade: {score}\nrequer_aprovacao_humana: true\nmotivos_revisao:\n"
-                         + "".join(f'  - "{m}"\n' for m in motivos))
+                         + "".join(f'  - {json.dumps(m, ensure_ascii=False)}\n' for m in motivos))
             q = lambda v: v.replace(chr(34), chr(92) + chr(34))
             foto = fotos_assunto.escolher(slug, nome, title, desc, _gerar_json)
             if foto:
@@ -1157,7 +1157,7 @@ def rodar_ciclo():
                     extra = (
                         f"score_sensibilidade: {score}\n"
                         "requer_aprovacao_humana: true\n"
-                        "motivos_revisao:\n" + "".join(f'  - "{m}"\n' for m in motivos)
+                        "motivos_revisao:\n" + "".join(f'  - {json.dumps(m, ensure_ascii=False)}\n' for m in motivos)
                     )
                 foto = fotos_assunto.escolher(slug, nome, title, desc, _gerar_json)
                 if foto:

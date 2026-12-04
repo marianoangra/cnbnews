@@ -8,7 +8,7 @@ score_sensibilidade: 5
 requer_aprovacao_humana: false
 motivos_revisao:
   - "crime violento"
-  - "região trocada? "Rua Visconde" + "centro da cidade" não aparecem juntos no comunicado"
+  - "região trocada? \"Rua Visconde\" + \"centro da cidade\" não aparecem juntos no comunicado"
 date: 2026-12-04T18:28:23-03:00
 criado_em: 2026-12-03T10:13:45.259731-03:00
 aprovado_por: "Rafael Mariano"
