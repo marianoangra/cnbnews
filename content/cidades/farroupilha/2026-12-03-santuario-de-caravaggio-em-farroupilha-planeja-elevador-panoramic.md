@@ -1,0 +1,11 @@
+---
+title: "Santuário de Caravaggio em Farroupilha planeja elevador panorâmico, livraria e nova fonte de água benta"
+date: 2026-12-03T22:20:59.861600-03:00
+description: "O santuário de Caravaggio em Farroupilha prevê a construção de um elevador panorâmico, uma livraria e uma nova fonte de água benta."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMy1VUmFFVDVlU2F3QzM2VGF5dWFkMlhVZXp5Wmg3YnNzdWlEbE5XY0RsaU1oOWZYYjZjV3hkSEhKc0VNVjJnVDZDcHhKQlNWVktRUHJ0WFJpY2F2MS01WEdabXVTdHowcU16c1dFangzaFZYVXZYdTNkYl9kVDBIZVR6Q1N0bnkyZGpkdWEwZWFMVTFtZV9VMHpodTNjSEFjWE83UFdSRzFaMGYtM0RPby1FSmpKeVlhZlYtcXBxbmtsaXFnTWIwQkFlYTRTMUZENnVfdGZMY1liVDk1blRaYzB6SmxKZ3hmeHJXVXhGMTBoSkxmSE40YUV2Wk1NUElmcVlDclZaVUFtd1MwMXVKTW81alZlUVZFUW5oQl9ja0F4c2N3WFRuY2dQcGYydkNBV1E?oc=5"
+---
+
+O santuário de Caravaggio localizado em Farroupilha está planejando construir um elevador panorâmico, uma livraria e uma nova fonte de água benta.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMisgJBVV95cUxNMy1VUmFFVDVlU2F3QzM2VGF5dWFkMlhVZXp5Wmg3YnNzdWlEbE5XY0RsaU1oOWZYYjZjV3hkSEhKc0VNVjJnVDZDcHhKQlNWVktRUHJ0WFJpY2F2MS01WEdabXVTdHowcU16c1dFangzaFZYVXZYdTNkYl9kVDBIZVR6Q1N0bnkyZGpkdWEwZWFMVTFtZV9VMHpodTNjSEFjWE83UFdSRzFaMGYtM0RPby1FSmpKeVlhZlYtcXBxbmtsaXFnTWIwQkFlYTRTMUZENnVfdGZMY1liVDk1blRaYzB6SmxKZ3hmeHJXVXhGMTBoSkxmSE40YUV2Wk1NUElmcVlDclZaVUFtd1MwMXVKTW81alZlUVZFUW5oQl9ja0F4c2N3WFRuY2dQcGYydkNBV1E?oc=5).*
