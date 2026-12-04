@@ -1,0 +1,13 @@
+---
+title: "Escola particular de Niterói registra caso de mpox; prefeitura aguarda segundo exame"
+date: 2026-12-04T14:07:47.006451-03:00
+description: "Uma escola privada em Niterói apresentou um caso suspeito de mpox, mas a prefeitura informou que está esperando o resultado do segundo teste para confirmar o diagnóstico."
+fonte: "O GLOBO"
+fonte_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlZ2N0JSOGo1Xy1DMmluTHJGRGhmLUVNajQyUE1lYkFGU2hHSGtTSUd1VU5oYWF4d0pkcnlJcExFa2ZJUWZtQTBab1dMQUZBUTVtNlVYajFCeUU5Qzh0MmVGODRrUTlsZjQzbjVncjN2R3NJOXhzNC1MY2JPbWdSU21yZ25iTV8tZjgzN3QwTUxVVjNxcFJfRHFBX1EzRUZHbE1oVkoyUVNucGNEWG1CZnRuRHR0QdIBxAFBVV95cUxOTzJ0VUJlZzJ1eU9VRXA5UFhhd1A4VDVIU3F4UVp6TGIxdjlNbm5JYWlwYkhia0psYmcxX1d4NEZWeENIbXlKcFlvdDJzU0ZZamg0VjNwazlCTDgyRmpHUm9FZ1JWbHhWcXdlcUNCbkNXTTR0UDNleUFKRVFRcG5GR1FibTdCb1dmTDBKV3RzaG9ub3JaX29Ka0laVndoV3lKMHZMOWlHSlFPTFUzeDNDc0tmbmxKemUyU25tUDVOckJPczBw?oc=5"
+---
+
+Em Niterói, uma escola particular registrou um possível caso de mpox, contudo a prefeitura afirma que aguarda o resultado de um segundo exame para validar o diagnóstico.
+
+*A informação é de O GLOBO. [Leia a matéria original](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlZ2N0JSOGo1Xy1DMmluTHJGRGhmLUVNajQyUE1lYkFGU2hHSGtTSUd1VU5oYWF4d0pkcnlJcExFa2ZJUWZtQTBab1dMQUZBUTVtNlVYajFCeUU5Qzh0MmVGODRrUTlsZjQzbjVncjN2R3NJOXhzNC1MY2JPbWdSU21yZ25iTV8tZjgzN3QwTUxVVjNxcFJfRHFBX1EzRUZHbE1oVkoyUVNucGNEWG1CZnRuRHR0QdIBxAFBVV95cUxOTzJ0VUJlZzJ1eU9VRXA5UFhhd1A4VDVIU3F4UVp6TGIxdjlNbm5JYWlwYkhia0psYmcxX1d4NEZWeENIbXlKcFlvdDJzU0ZZamg0VjNwazlCTDgyRmpHUm9FZ1JWbHhWcXdlcUNCbkNXTTR0UDNleUFKRVFRcG5GR1FibTdCb1dmTDBKV3RzaG9ub3JaX29Ka0laVndoV3lKMHZMOWlHSlFPTFUzeDNDc0tmbmxKemUyU25tUDVOckJPczBw?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
