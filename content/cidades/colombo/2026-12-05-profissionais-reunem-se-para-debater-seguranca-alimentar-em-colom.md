@@ -1,0 +1,11 @@
+---
+title: "Profissionais reúnem-se para debater segurança alimentar em Colombo"
+date: 2026-12-05T08:41:18.620401-03:00
+description: "Profissionais do setor participaram de um evento que discutiu temas relacionados à segurança alimentar na cidade."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbTh6NHJIRHpGMW9odzhBdUZSTzVjdTJfZ3FtdnM5Q01NbTF2dEZoQ0J1R0ZOTFJ3UmYxWS1pcmd4aXBiVHRDRDM3Ym1Fdkh4N050WnJyOTVaSF9TVGVBYkVJQ1Zmdk1PY3daVjZQOFdocV8zZkxPQXVxWXFPOGg3X0l6NnFGREpHbDR3dWo0Y1RVRFh1X2d6ZjZJdEY3WVBi0gGmAUFVX3lxTFBsdUFaVjBKWkh5S3NWRGYtOTJLUzZqVnJHSFdPMEVKZ1dGX01YRGM5ZUVueG9uaUlBWWRTTUJhd3NfeVNVZjVrSHpoRmJyT2FmcmYweVQ2UUF5cUVRWHhDVWp1eVprZGNyaUsxbWhCNlBfSjFzeEtwX3FaN3JralFEd2ZpbzZkc09fZFhueXk4OG1JS1BtMy1sTWtPakFyaHJQOXU1aWc?oc=5"
+---
+
+Um encontro reuniu profissionais para analisar e debater aspectos da segurança alimentar, focando em estratégias relevantes para a região de Colombo.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbTh6NHJIRHpGMW9odzhBdUZSTzVjdTJfZ3FtdnM5Q01NbTF2dEZoQ0J1R0ZOTFJ3UmYxWS1pcmd4aXBiVHRDRDM3Ym1Fdkh4N050WnJyOTVaSF9TVGVBYkVJQ1Zmdk1PY3daVjZQOFdocV8zZkxPQXVxWXFPOGg3X0l6NnFGREpHbDR3dWo0Y1RVRFh1X2d6ZjZJdEY3WVBi0gGmAUFVX3lxTFBsdUFaVjBKWkh5S3NWRGYtOTJLUzZqVnJHSFdPMEVKZ1dGX01YRGM5ZUVueG9uaUlBWWRTTUJhd3NfeVNVZjVrSHpoRmJyT2FmcmYweVQ2UUF5cUVRWHhDVWp1eVprZGNyaUsxbWhCNlBfSjFzeEtwX3FaN3JralFEd2ZpbzZkc09fZFhueXk4OG1JS1BtMy1sTWtPakFyaHJQOXU1aWc?oc=5).*
