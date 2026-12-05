@@ -399,7 +399,11 @@ def postar(id_, quando=None):
             "content": p["legenda"],
             "mediaItems": [{"type": "video", "url": pre["publicUrl"]}],
             **({"scheduledFor": quando + ":00" if len(quando) == 16 else quando, "timezone": "America/Sao_Paulo"} if quando else {"publishNow": True}),
-            "platforms": [{"platform": "instagram", "accountId": conta}],
+            "platforms": [{"platform": "instagram", "accountId": conta}]
+                         # Facebook (05/12/2026): reel com o rótulo de IA da Meta, porque a narração é voz gerada
+                         + ([{"platform": "facebook", "accountId": e["ZERNIO_FB_CONTA"],
+                              "platformSpecificData": {"contentType": "reel", "isAiGenerated": True}}]
+                            if e.get("ZERNIO_FB_CONTA") else []),
         }, {"Idempotency-Key": "cnb-ig-reel-" + id_})
         post = r.get("post", r)
         p["post_id"] = post.get("_id") or post.get("id")

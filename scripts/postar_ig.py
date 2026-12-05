@@ -69,7 +69,9 @@ def main():
         "content": legenda,
         "mediaItems": [{"type": "image", "url": u} for u in urls],
         "publishNow": True,
-        "platforms": [{"platform": "instagram", "accountId": conta}],
+        # Facebook (05/12/2026): o mesmo resumo vira post de várias fotos na página CNB News
+        "platforms": [{"platform": "instagram", "accountId": conta}]
+                     + ([{"platform": "facebook", "accountId": env["ZERNIO_FB_CONTA"]}] if env.get("ZERNIO_FB_CONTA") else []),
     }, {"Idempotency-Key": "cnb-ig-carrossel-" + hoje})
     post = r.get("post", r)
     info = {"id": post.get("_id") or post.get("id"), "status": post.get("status"), "slides": len(urls), "quando": datetime.datetime.now(carrossel_ig.BRT).isoformat()}
