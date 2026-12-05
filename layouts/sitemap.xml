@@ -15,14 +15,14 @@
     <priority>0.9</priority>
   </url>
   {{ end }}
-  {{ range where site.RegularPages "Section" "noticias" }}
+  {{ range where site.RegularPages "Section" "noticias" }}{{ if ne (partial "editoria.html" .) "policia" }}
   <url>
     <loc>{{ .Permalink }}</loc>
     <lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
-  {{ end }}
+  {{ end }}{{ end }}
   {{ range where site.RegularPages "Section" "compras" }}
   <url>
     <loc>{{ .Permalink }}</loc>
@@ -70,7 +70,7 @@
   </url>
   {{ end }}
   {{ with site.GetPage "/cidades" }}
-    {{ range .Sections }}{{ if .Pages }}
+    {{ range .Sections }}{{ if (where .Pages "WordCount" "ge" 120) }}
       {{ $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) }}
   <url>
     <loc>https://{{ site.Params.baseDomain }}/{{ $slug }}/</loc>
@@ -80,7 +80,7 @@
     {{ end }}{{ end }}
   {{ end }}
   {{/* nota curta de cidade (< 120 palavras) tem noindex: fora do sitemap */}}
-  {{ range where site.RegularPages "Section" "cidades" }}{{ if ge .WordCount 120 }}
+  {{ range where site.RegularPages "Section" "cidades" }}{{ if and (ge .WordCount 120) (ne (partial "editoria.html" .) "policia") }}
     {{ $cslug := path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}
   <url>
     <loc>https://{{ site.Params.baseDomain }}/{{ $cslug }}/{{ path.Base .RelPermalink }}/</loc>

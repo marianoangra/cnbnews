@@ -24,9 +24,9 @@ h1{font-size:42px;line-height:1.15;font-weight:900;margin-bottom:16px}p{font-siz
 <div class="grid"><div class="stage" id="st"><div class="sc"><div class="tag" id="ct"></div><h1 id="ti"></h1><p id="de"></p><div class="meta" id="mt"></div></div></div>
 <div class="side"><div class="sh">A SEGUIR NO BOLETIM</div><div id="ql" style="display:flex;flex-direction:column;gap:10px;flex:1"></div></div></div>
 <div class="foot"><div class="fl">ÚLTIMAS</div><div class="ft">
-{{ $n := first 30 (where .Site.RegularPages "Section" "cidades") }}{{ range $n }}<span>● {{ .Parent.Title }}: {{ .Title }}</span>{{ end }}{{ range $n }}<span>● {{ .Parent.Title }}: {{ .Title }}</span>{{ end }}
+{{ $n := first 30 (where (where .Site.RegularPages "Section" "cidades") "WordCount" "ge" 120) }}{{ range $n }}<span>● {{ .Parent.Title }}: {{ .Title }}</span>{{ end }}{{ range $n }}<span>● {{ .Parent.Title }}: {{ .Title }}</span>{{ end }}
 </div></div><script>
-const N=[{{ range first 30 (where .Site.RegularPages "Section" "cidades") }}{c:{{ .Parent.Title | jsonify }},t:{{ .Title | jsonify }},d:{{ (.Description | default .Summary) | plainify | jsonify }},s:{{ (.Params.fonte | default "Portal Oficial") | jsonify }},i:{{ (.Params.imagem | default "/fotos/economia.jpg") | jsonify }}},{{ end }}];
+const N=[{{ range first 30 (where (where .Site.RegularPages "Section" "cidades") "WordCount" "ge" 120) }}{c:{{ .Parent.Title | jsonify }},t:{{ .Title | jsonify }},d:{{ (.Description | default .Summary) | plainify | jsonify }},s:{{ (.Params.fonte | default "Portal Oficial") | jsonify }},i:{{ (.Params.imagem | default "/fotos/economia.jpg") | jsonify }}},{{ end }}];
 let x=0;function show(i){if(!N.length)return;const o=N[i];st.style.backgroundImage=`url('${o.i}')`;ct.textContent=o.c;ti.textContent=o.t;de.textContent=o.d;mt.textContent="Fonte: "+o.s+" · cnbmobile.com · @RafaelMarianoentrevistas";
 ql.innerHTML="";for(let k=0;k<5;k++){const q=N[(i+k)%N.length];ql.innerHTML+=`<div class="qi ${k==0?'act':''}"><div class="qc">${q.c}</div><div class="qt">${q.t}</div></div>`;}}
 if(N.length){show(0);setInterval(()=>{x=(x+1)%N.length;show(x)},15000)}

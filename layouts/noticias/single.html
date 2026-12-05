@@ -1,4 +1,6 @@
 {{ define "titulo" }}{{ .Title }} · CNB News{{ end }}
+{{/* Polícia fora do índice do Google (AdSense: conteúdo sensível, 05/12/2026) */}}
+{{ define "robots" }}{{ if eq (partial "editoria.html" .) "policia" }}noindex, follow{{ else }}{{ .Params.robots | default "max-image-preview:large" }}{{ end }}{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}
 {{ define "meta" }}
 {{/* Foto de arquivo do banco nacional do tema (data/fotos/brasil-*.json, 1280 px); sem foto (polícia, mundo): card da marca 1200x675. */}}

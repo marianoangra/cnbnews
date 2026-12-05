@@ -3,6 +3,7 @@
      c cidade, s slug da cidade, e editoria (nome), ed editoria (slug: o /admin tira "policia" do resumo do WhatsApp), cat categoria do front matter (nacional), dt data ISO. Saída texto puro: tudo passa por jsonify. */}}
 {{- $itens := slice -}}
 {{- range first 3000 (where site.RegularPages.ByDate.Reverse "Section" "in" (slice "cidades" "noticias" "colunas")) -}}
+{{- if or (ne .Section "cidades") (ge .WordCount 120) -}}
 {{- $u := .Permalink -}}{{- $c := "" -}}{{- $s := "" -}}{{- $e := "" -}}{{- $ed := "" -}}{{- if ne .Section "colunas" -}}{{- $ed = partial "editoria.html" . -}}{{- end -}}
 {{- if eq .Section "cidades" -}}
   {{- $s = path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) -}}
@@ -12,5 +13,6 @@
 {{- else if eq .Section "noticias" -}}{{- $c = "Brasil" -}}{{- $e = "Brasil" -}}
 {{- else -}}{{- $c = "Colunas" -}}{{- $e = "Coluna" -}}{{- end -}}
 {{- $itens = $itens | append (dict "t" .Title "d" (.Description | default "") "u" $u "c" $c "s" $s "e" $e "ed" $ed "cat" (.Params.categoria | default "") "dt" (.Date.Format "2006-01-02T15:04:05-07:00")) -}}
+{{- end -}}
 {{- end -}}
 {{- $itens | jsonify -}}

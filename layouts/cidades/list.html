@@ -1,9 +1,9 @@
 {{/* Arquivo da cidade: notícias depois das 10 primeiras, 30 por página (/page/2/...). Usar SEMPRE os mesmos argumentos no .Paginate. */}}
-{{ define "titulo" }}{{ if .Sections }}Cidades · CNB News{{ else }}{{ $n := (.Paginate (after 10 .Pages.ByDate.Reverse) 30).PageNumber }}Notícias de {{ replaceRE " \\([A-Z]{2}\\)$" "" .Title }}{{ if gt $n 1 }} · página {{ $n }}{{ else }} hoje{{ end }} · CNB News{{ end }}{{ end }}
-{{ define "canonical" }}{{ if .Sections }}{{ .Permalink }}{{ else }}{{ $n := (.Paginate (after 10 .Pages.ByDate.Reverse) 30).PageNumber }}https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}/{{ if gt $n 1 }}page/{{ $n }}/{{ end }}{{ end }}{{ end }}
+{{ define "titulo" }}{{ if .Sections }}Cidades · CNB News{{ else }}{{ $n := (.Paginate (after 10 (where .Pages "WordCount" "ge" 120).ByDate.Reverse) 30).PageNumber }}Notícias de {{ replaceRE " \\([A-Z]{2}\\)$" "" .Title }}{{ if gt $n 1 }} · página {{ $n }}{{ else }} hoje{{ end }} · CNB News{{ end }}{{ end }}
+{{ define "canonical" }}{{ if .Sections }}{{ .Permalink }}{{ else }}{{ $n := (.Paginate (after 10 (where .Pages "WordCount" "ge" 120).ByDate.Reverse) 30).PageNumber }}https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}/{{ if gt $n 1 }}page/{{ $n }}/{{ end }}{{ end }}{{ end }}
 {{ define "descricao" }}{{ if .Sections }}Edições locais da CNB News: notícias de cada cidade, com a fonte citada.{{ else }}Notícias de {{ .Title }} hoje: prefeitura, serviços, saúde, trânsito e o que acontece na cidade, com a fonte citada.{{ end }}{{ end }}
 {{/* Cidade sem notícia é página vazia (soft 404 para o Google): fora do índice até ter conteúdo. */}}
-{{ define "robots" }}{{ if and (not .Sections) (not .Pages) }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
+{{ define "robots" }}{{ if and (not .Sections) (not (where .Pages "WordCount" "ge" 120)) }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
 {{/* Dados estruturados das capas: CollectionPage + ItemList (as matérias da página) + BreadcrumbList.
      Cidade sem notícia (noindex) fica sem. O .Paginate repete os argumentos do resto do arquivo. */}}
 {{ define "meta" }}
@@ -13,11 +13,11 @@
 {{- $url := printf "%scidades/" $raiz -}}
 {{- range $i, $c := .Sections.ByTitle -}}{{- $s.Add "itens" (slice (dict "@type" "ListItem" "position" (add $i 1) "name" $c.Title "url" (printf "%s%s/" $raiz (path.Base (strings.TrimSuffix "/" $c.RelPermalink))))) -}}{{- end -}}
 {{- $s.Set "ld" (slice (dict "@context" "https://schema.org" "@type" "CollectionPage" "name" "Cidades · CNB News" "url" $url "inLanguage" "pt-BR" "isPartOf" (dict "@type" "WebSite" "name" "CNB News" "url" $raiz) "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len .Sections) "itemListElement" ($s.Get "itens")))  (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "CNB News" "item" $raiz) (dict "@type" "ListItem" "position" 2 "name" "Cidades" "item" $url)))) -}}
-{{- else if .Pages -}}
+{{- else if (where .Pages "WordCount" "ge" 120) -}}
 {{- $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) -}}
 {{- $base := printf "%s%s/" $raiz $slug -}}
 {{- $nome := replaceRE " \\([A-Z]{2}\\)$" "" .Title -}}
-{{- $todas := .Pages.ByDate.Reverse -}}
+{{- $todas := (where .Pages "WordCount" "ge" 120).ByDate.Reverse -}}
 {{- $pag := .Paginate (after 10 $todas) 30 -}}
 {{- $url := $base -}}{{- $lista := first 10 $todas -}}
 {{- if gt $pag.PageNumber 1 -}}{{- $url = printf "%spage/%d/" $base $pag.PageNumber -}}{{- $lista = $pag.Pages -}}{{- end -}}
@@ -33,16 +33,17 @@
   {{/* /cidades/ : índice de todas as edições locais */}}
   <div class="pg-h"><h1 class="pg-t">Cidades</h1><p>Cada cidade tem a sua edição da CNB News, com as notícias locais e a fonte citada.</p></div>
   <div class="cids" id="cidades">
-  {{ range .Sections.ByTitle }}
-    <div class="cid"><a href="https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}/">{{ .Title }}</a>
-    {{ with .Pages.ByDate.Reverse }}{{ with index . 0 }}<span class="time">última notícia {{ .Date.Format "02/01 · 15h04" }}</span>{{ end }}{{ end }}</div>
-  {{ end }}
+  {{/* só cidade com matéria completa (05/12/2026): as outras têm página vazia e noindex */}}
+  {{ range .Sections.ByTitle }}{{ with (where .Pages "WordCount" "ge" 120).ByDate.Reverse }}{{ $c := (index . 0).Parent }}
+    <div class="cid"><a href="https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" $c.RelPermalink) }}/">{{ $c.Title }}</a>
+    {{ with index . 0 }}<span class="time">última notícia {{ .Date.Format "02/01 · 15h04" }}</span>{{ end }}</div>
+  {{ end }}{{ end }}
   </div>
 {{ else }}
   {{ $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) }}
   {{ $base := printf "https://%s/%s/" site.Params.baseDomain $slug }}
   {{ $nome := replaceRE " \\([A-Z]{2}\\)$" "" .Title }}
-  {{ $todas := .Pages.ByDate.Reverse }}
+  {{ $todas := (where .Pages "WordCount" "ge" 120).ByDate.Reverse }}
   {{ $pag := .Paginate (after 10 $todas) 30 }}
   {{ if gt $pag.PageNumber 1 }}
   <div class="pg-h"><h1 class="pg-t">Notícias de {{ $nome }} · página {{ $pag.PageNumber }}</h1><p>Arquivo das notícias de {{ $nome }}, da mais nova para a mais antiga. <a href="{{ $base }}">Voltar para a capa de {{ $nome }}</a>.</p></div>

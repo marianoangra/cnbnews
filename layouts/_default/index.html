@@ -2,9 +2,10 @@
 {{ define "main" }}
 {{/* Capa (27/11/2026). Manchete e cartões = nacionais (mais substância); cidades ganham faixa própria.
      Com poucas nacionais (robô parado), a capa usa tudo misturado para não esvaziar. Fotos não se repetem na página. */}}
-{{ $todas := (where .Site.RegularPages "Section" "in" (slice "cidades" "noticias")).ByDate.Reverse }}
+{{/* nota curta de cidade (< 120 palavras) não entra em lista nenhuma (AdSense, 05/12/2026) */}}
+{{ $todas := (where (where .Site.RegularPages "Section" "in" (slice "cidades" "noticias")) "WordCount" "ge" 120).ByDate.Reverse }}
 {{ $nac := (where .Site.RegularPages "Section" "noticias").ByDate.Reverse }}
-{{ $cid := (where .Site.RegularPages "Section" "cidades").ByDate.Reverse }}
+{{ $cid := (where (where .Site.RegularPages "Section" "cidades") "WordCount" "ge" 120).ByDate.Reverse }}
 {{ $fonte := $nac }}{{ if lt (len $nac) 12 }}{{ $fonte = $todas }}{{ end }}
 {{ $usadas := newScratch }}
 {{ $hoje := now.Format "2006-01-02" }}
@@ -112,7 +113,7 @@
   <div class="sec-h"><h2 class="sec-t"><span class="ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a5 5 0 0 0-5 5c0 3.8 5 9 5 9s5-5.2 5-9a5 5 0 0 0-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg></span>Escolha sua cidade</h2>
     <input class="busca-cid" type="search" placeholder="Digite o nome da cidade" aria-label="Buscar cidade" data-busca-cid></div>
   {{/* Só cidade com notícia: com as cidades novas no automático (50 por dia) a lista inteira passaria de 5 mil links. */}}
-  {{ with .Site.GetPage "/cidades" }}{{ $cidades := slice }}{{ range .Sections.ByTitle }}{{ if .Pages }}{{ $cidades = $cidades | append . }}{{ end }}{{ end }}
+  {{ with .Site.GetPage "/cidades" }}{{ $cidades := slice }}{{ range .Sections.ByTitle }}{{ if (where .Pages "WordCount" "ge" 120) }}{{ $cidades = $cidades | append . }}{{ end }}{{ end }}
   {{ $presentes := slice }}
   {{/* Estado com 1 cidade só (a capital) não ganha aba: 27 abas não cabiam numa linha. Ele aparece na aba "Capitais". */}}
   {{ $capitais := slice "rio-branco" "maceio" "macapa" "manaus" "salvador" "fortaleza" "brasilia" "vitoria-es" "goiania" "sao-luis" "cuiaba" "campo-grande" "belo-horizonte" "belem" "joao-pessoa" "curitiba" "recife" "teresina" "rio-de-janeiro" "natal" "porto-alegre" "porto-velho" "boa-vista" "florianopolis" "sao-paulo" "aracaju" "palmas" }}
@@ -129,7 +130,7 @@
     <ul class="cid-lista">
     {{ range $cidades }}{{ if strings.HasSuffix .Title (printf "(%s)" $uf) }}
       {{ $nome := replaceRE ` \([A-Z]{2}\)$` "" .Title }}
-      {{ $novo := false }}{{ with .Pages.ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
+      {{ $novo := false }}{{ with (where .Pages "WordCount" "ge" 120).ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
       <li><a href="https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .RelPermalink) }}/" data-nome="{{ $nome }}"{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }}</a></li>
     {{ end }}{{ end }}
     </ul>
@@ -141,7 +142,7 @@
     {{ range $cidades }}{{ $s := path.Base (strings.TrimSuffix "/" .RelPermalink) }}{{ if in $capitais $s }}
       {{ $uf := replaceRE `^.*\(([A-Z]{2})\)$` "$1" .Title }}
       {{ $nome := replaceRE ` \([A-Z]{2}\)$` "" .Title }}
-      {{ $novo := false }}{{ with .Pages.ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
+      {{ $novo := false }}{{ with (where .Pages "WordCount" "ge" 120).ByDate.Reverse }}{{ with index . 0 }}{{ if gt .Date.Unix $ontem }}{{ $novo = true }}{{ end }}{{ end }}{{ end }}
       <li><a href="https://{{ site.Params.baseDomain }}/{{ $s }}/" data-nome="{{ $nome }}"{{ if in $presentes $uf }} data-dup{{ end }}{{ if $novo }} class="novo" title="Notícia nas últimas 24 h"{{ end }}>{{ $nome }} <small>{{ $uf }}</small></a></li>
     {{ end }}{{ end }}
     </ul>

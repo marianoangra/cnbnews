@@ -2,7 +2,7 @@
 {{ define "bodyclass" }}tem-wa{{ end }}
 {{ define "canonical" }}https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}/{{ path.Base .RelPermalink }}/{{ end }}
 {{/* Nota curta (< 120 palavras) fica fora do índice do Google: ver layouts/sitemap.xml. */}}
-{{ define "robots" }}{{ if lt .WordCount 120 }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
+{{ define "robots" }}{{ if or (lt .WordCount 120) (eq (partial "editoria.html" .) "policia") }}noindex, follow{{ else }}max-image-preview:large{{ end }}{{ end }}
 {{ define "meta" }}
 {{ $slug := path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}
 {{ $ed := partial "editoria.html" . }}
@@ -64,7 +64,7 @@
     <span>Texto produzido com apoio de inteligência artificial a partir da fonte citada. Viu um erro? <a href="https://{{ site.Params.baseDomain }}/contato/">Avise a redação</a>.</span>
   </div>
   {{ partial "newsletter.html" (dict "variante" "fim" "slug" $slug "nome" $nome) }}
-  {{ $outras := first 4 (where .Parent.Pages.ByDate.Reverse "Permalink" "ne" .Permalink) }}
+  {{ $outras := first 4 (where (where .Parent.Pages "WordCount" "ge" 120).ByDate.Reverse "Permalink" "ne" .Permalink) }}
   {{ with $outras }}
   <section class="leia" aria-label="Leia também">
     <div class="bloco-t">Mais notícias de {{ $nome }}</div>
