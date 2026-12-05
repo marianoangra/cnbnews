@@ -65,6 +65,43 @@ FEEDS_PREFEITURAS = {
     "sapiranga": "https://sapiranga.rs.gov.br/feed/",
     # SP 50-100 mil (03/12/2026): RSS com texto completo, 10 de 10 itens passam no titulo_bate
     "registro": "https://www.registro.sp.gov.br/feed/",
+    # +35 (05/12/2026): varredura das 200 maiores cidades sem fonte (<cidade>.<uf>.gov.br + /feed/ e afins);
+    # ficaram as que trazem o texto inteiro no feed (mediana >= 600 caracteres) com notícia dos últimos 3 dias.
+    "jundiai": "https://jundiai.sp.gov.br/noticias/feed/",  # SP, 443221 hab.
+    "campina-grande": "https://campinagrande.pb.gov.br/feed/",  # PB, 419379 hab.
+    "paulista-pe": "https://paulista.pe.gov.br/feed/",  # PE, 342167 hab.
+    "sao-jose": "https://saojose.sc.gov.br/feed/",  # SC, 270299 hab.
+    "parauapebas": "https://parauapebas.pa.gov.br/feed/",  # PA, 267836 hab.
+    "maraba": "https://maraba.pa.gov.br/feed/",  # PA, 266533 hab.
+    "indaiatuba": "https://indaiatuba.sp.gov.br/rss",  # SP, 255748 hab.
+    "arapiraca": "https://arapiraca.al.gov.br/feed/",  # AL, 234696 hab.
+    "maracanau": "https://maracanau.ce.gov.br/feed/",  # CE, 234509 hab.
+    "colombo": "https://prefeitura.colombo.pr.gov.br/feed/",  # PR, 232212 hab.
+    "rio-verde": "https://rioverde.go.gov.br/feed/",  # GO, 225696 hab.
+    "aguas-lindas-de-goias": "https://aguaslindasdegoias.go.gov.br/feed/",  # GO, 225693 hab.
+    "valparaiso-de-goias": "https://valparaisodegoias.go.gov.br/feed/",  # GO, 198861 hab.
+    "castanhal": "https://castanhal.pa.gov.br/feed/",  # PA, 192256 hab.
+    "guarapuava": "https://guarapuava.pr.gov.br/noticias/feed/",  # PR, 182093 hab.
+    "timon": "https://timon.ma.gov.br/feed/",  # MA, 174465 hab.
+    "barreiras": "https://barreiras.ba.gov.br/feed/",  # BA, 159734 hab.
+    "senador-canedo": "https://senadorcanedo.go.gov.br/feed/",  # GO, 155635 hab.
+    "camaragibe": "https://camaragibe.pe.gov.br/feed/",  # PE, 147771 hab.
+    "teixeira-de-freitas": "https://teixeiradefreitas.ba.gov.br/feed/",  # BA, 145216 hab.
+    "trindade-go": "https://trindade.go.gov.br/feed/",  # GO, 142431 hab.
+    "salto": "https://salto.sp.gov.br/feed/",  # SP, 134319 hab.
+    "tres-lagoas": "https://treslagoas.ms.gov.br/feed/",  # MS, 132152 hab.
+    "apucarana": "https://apucarana.pr.gov.br/site/feed/",  # PR, 130134 hab.
+    "altamira": "https://altamira.pa.gov.br/feed/",  # PA, 126279 hab.
+    "braganca": "https://braganca.pa.gov.br/feed/",  # PA, 123082 hab.
+    "igarassu": "https://igarassu.pe.gov.br/feed/",  # PE, 115196 hab.
+    "itanhaem": "https://itanhaem.sp.gov.br/feed/",  # SP, 112476 hab.
+    "cubatao": "https://cubatao.sp.gov.br/feed/",  # SP, 112476 hab.
+    "marituba": "https://marituba.pa.gov.br/site/feed/",  # PA, 111785 hab.
+    "luis-eduardo-magalhaes": "https://luiseduardomagalhaes.ba.gov.br/feed/",  # BA, 107909 hab.
+    "santana-ap": "https://santana.ap.gov.br/feed/",  # AP, 107618 hab.
+    "jatai": "https://jatai.go.gov.br/feed/",  # GO, 105729 hab.
+    "novo-gama": "https://novogama.go.gov.br/feed/",  # GO, 103804 hab.
+    "itacoatiara": "https://itacoatiara.am.gov.br/feed/",  # AM, 103598 hab.
 }
 
 # RSS só com RESUMO: segue o link de cada item e lê a matéria na página (paginas_oficiais.py).
