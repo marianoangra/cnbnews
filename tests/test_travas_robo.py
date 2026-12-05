@@ -70,6 +70,19 @@ class TestNotaCurta(unittest.TestCase):
         self.assertFalse(r.outra_cidade_homonima("Lavras", "Prefeitura de Lavras abre concurso"))
         self.assertFalse(r.outra_cidade_homonima("Campos do Jordão", "Campos do Jordão abre seleção"))
         self.assertFalse(r.outra_cidade_homonima("Maringá", "Concurso Terminais Aéreos de Maringá: inscrições abertas"))
+        # 05/12/2026: nome de pessoa depois de preposição; evento com o nome da cidade passa
+        self.assertTrue(r.outra_cidade_homonima("Carmo", "Editora UFG publica obra completa de Carmo Bernardes"))
+        self.assertFalse(r.outra_cidade_homonima("Maringá", "Maringá Encantada inclui encontros para fotos"))
+        self.assertFalse(r.outra_cidade_homonima("Porto Velho", "Casa do Papai Noel encanta famílias no Natal Porto Velho Luz"))
+        self.assertFalse(r.outra_cidade_homonima("Recife", "Prefeitura lança projeto para reduzir lixo nas ruas do Recife Antigo"))
+
+    def test_fonte_de_outra_cidade_ou_futebol(self):
+        v = r.pauta_eh_valida_para_cidade
+        self.assertFalse(v("Barretos (SP)", "Bazar Social de Quirinópolis promove artesanato e apoio ao Hospital de Amor em Barretos",
+                           "Prefeitura Municipal de Quirinópolis - GO", "barretos"))
+        self.assertTrue(v("Barretos (SP)", "Barretos abre inscrições para feira de artesanato", "Prefeitura de Barretos", "barretos"))
+        self.assertFalse(v("Cruzeiro (SP)", "Inter sai na frente, mas perde para Cruzeiro e é rebaixado pela segunda vez",
+                           "UOL", "cruzeiro-sp"))
 
     def test_enchimento_e_especulacao(self):
         for t in ("O projeto busca atender à demanda por moradia.", "A ação visa atualizar os serviços.",

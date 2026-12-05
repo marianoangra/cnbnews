@@ -271,7 +271,7 @@ CIDADES_AMBIGUAS = {
     "tremembe": "",  # "do Tremembé"/"no Tremembé" (com artigo) é o bairro de SP
     # Cruzeiro (SP) x Cruzeiro (time de MG, navio de cruzeiro, Cruzeiro do Sul)
     "cruzeiro-sp": r"cruzeiro (do sul|do oeste|internacional|esporte|ec\b|e\.c\.|vence|derrota|empata|perde|joga|enfrenta|recebe|anuncia|contrata)"
-                   r"|(contra|derrota|vence|enfrenta|empata com|x|diante do|sobre o) (o )?cruzeiro|navio|transatl[aâ]ntico|torcida|mineir[aã]o|libertadores|brasileir[aã]o|superliga|v[oô]lei",
+                   r"|(contra|derrota|vence|enfrenta|empata com|x|diante do|sobre o|perde para|perdeu para|cai para|para o|do|ao) (o )?cruzeiro|rebaixad|navio|transatl[aâ]ntico|torcida|mineir[aã]o|libertadores|brasileir[aã]o|superliga|v[oô]lei",
     "monteiro-lobato": r"(livros?|obras?|contos?|personagens?|autor|escritor|sitio do picapau|legado|centenario) (de|do) monteiro lobato", "cacapava": r"cacapava do sul",
     # Grande SP (27/11/2026). São Paulo: capital x estado x São Paulo FC.
     "sao-paulo": r"(governo|estado|interior|litoral|assembleia|alesp|tribunal de justica|tj|ministerio publico|mp|policia militar|policia civil|pm|secretaria estadual|grande|regiao metropolitana|universidade|usp|metro) de sao paulo"
@@ -559,12 +559,28 @@ _SUFIXOS_HOMONIMOS = (
     r"|Dourado|Seco|Real|Paulista|Fluminense|Ga[úu]cha|Catarinense|Baiano|Goiano"
 )
 
+# Palavra maiúscula que pode vir logo depois do nome da cidade sem virar nome de pessoa
+_DEPOIS_DA_CIDADE_OK = {
+    "sp", "rj", "mg", "pr", "sc", "rs", "es", "ba", "go", "mt", "ms", "pe", "ce", "pa", "am", "ro", "ac", "to", "ma",
+    "pi", "rn", "pb", "al", "se", "df", "ap", "rr", "shopping", "card", "news", "online", "hoje", "agora", "futebol",
+    "esporte", "clube", "fc", "ec", "prev", "previ", "saude", "mais", "tem", "abre", "recebe", "antigo", "antiga", "centro", "sul", "norte", "leste", "oeste",
+}
+
 def outra_cidade_homonima(cidade_pura, manchete):
     """"Lavras da Mangabeira" (CE) não é Lavras (MG); "Cunha Porã" (SC) não é Cunha (SP).
     Nome da cidade seguido de "da/do/de + Nome" ou de sufixo de topônimo = outra cidade."""
     for m in re.finditer(re.escape(cidade_pura), manchete, re.I):
         depois = manchete[m.end():]
         if re.match(rf"\s+(d[aeo]s?\s+[A-ZÁÉÍÓÚÂÊÔÃÕ][\wÀ-ÿ]{{2,}}|(?:{_SUFIXOS_HOMONIMOS})\b)", depois):
+            return True
+        # "obra de Carmo Bernardes" (escritor) não é Carmo (RJ): nome próprio colado DEPOIS = nome de pessoa.
+        # Só em manchete em caixa normal (em "Title Case" toda palavra é maiúscula e a regra não serve).
+        prox = re.match(r"\s+([A-ZÁÉÍÓÚÂÊÔÃÕ][a-zà-ÿ]{2,})\b", depois)
+        palavras = re.findall(r"[A-Za-zÀ-ÿ]{4,}", manchete)
+        title_case = palavras and sum(p[0].isupper() for p in palavras) / len(palavras) > 0.6
+        # e só depois de preposição ("obra DE Carmo Bernardes"): "Maringá Encantada" e "Natal Porto Velho Luz" são eventos
+        prep_antes = re.search(r"\b(de|do|da|por|com)\s+$", manchete[:m.start()])
+        if prox and prep_antes and not title_case and normalizar(prox.group(1)) not in _DEPOIS_DA_CIDADE_OK:
             return True
         # "rua Almirante Tamandaré" em Blumenau não é Almirante Tamandaré (PR): logradouro/prédio com o nome
         if re.search(r"\b(rua|avenida|av\.|pra[çc]a|travessa|alameda|estrada|rodovia|viaduto|ponte|largo|escola|col[ée]gio|edif[ií]cio)\s+$",
@@ -636,6 +652,12 @@ def pauta_eh_valida_para_cidade(cidade_nome, manchete, fonte="", slug=""):
     for bloq in TITULOS_GENERICOS_BLOQUEADOS:
         if m_norm.startswith(bloq):
             return False
+    # "Prefeitura Municipal de Quirinópolis" falando de Barretos: o assunto é a outra cidade
+    f_norm = normalizar(fonte)
+    # ("Prefeitura" sozinho, sem o nome da cidade, não diz de onde é: não decide)
+    if re.search(r"\b(prefeitura|camara municipal|camara de vereadores)\b", f_norm) and len(f_norm.split()) > 1 \
+            and not fonte_eh_da_cidade(cidade_nome, fonte):
+        return False
     if "prefeitura de " in m_norm and f"prefeitura de {c_norm}" not in m_norm and f"prefeitura do {c_norm}" not in m_norm:
         return False
     return True
@@ -1008,6 +1030,9 @@ def processar_prefeitura(slug, nome, pasta, tz, novos):
             desc = limpar_texto_ia(dados.get("description", ""))
             artigo = limpar_texto_ia(dados.get("artigo", ""))
             if not title or not artigo or eh_duplicada(pasta, title, "", nome.split("(")[0]):
+                # sem marcar, a mesma pauta voltava a cada ciclo e gastava ~1 min de GPU à toa (05/12/2026)
+                print(f"[PREFEITURA] {'duplicada' if title and artigo else 'IA sem título/texto'}: {(title or titulo)[:50]}...", flush=True)
+                marcar_descartada(slug, link)
                 continue
             motivo = prefeituras.checar_materia_oficial(robo, nome, titulo, texto_fonte, data_hoje, title, desc, artigo, slug)
             if motivo:
