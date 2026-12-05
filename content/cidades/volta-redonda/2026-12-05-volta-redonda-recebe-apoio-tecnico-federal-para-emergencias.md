@@ -1,0 +1,11 @@
+---
+title: "Volta Redonda recebe apoio técnico federal para emergências"
+date: 2026-12-05T14:08:28.888247-03:00
+description: "A Prefeitura de Volta Redonda foi informada sobre a disponibilidade de apoio técnico do Governo Federal em situações de emergência."
+fonte: "Prefeitura de Volta Redonda"
+fonte_url: "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQnBnYmRlODdNTzhWYzVXd094UXNqb29tZldTN0tEWXIxREtKaVBaUlQ4RElrMG5HYUNHcUpVNzBQV1plSld2UjVXZlUySllfejF0ell5RnJBR2p4VF9LVWx4NFZYazhDbThRQ1Bzb3QxYjhrQy13Q3phbDBRU09nUS1ia01SLTU4REEyRWVzZW9rdUpGTll3YjA4UXJJNG42eWZ2VUpPSGpuSVZlUF9PUHhjN2pNQmo1UW9CTzRWSjRrVTFycXM3Q1BkTDFtbE1YeU04YUxSX2I5a2c0MWdMX3Vob1FMNWVxMnNMSWs3ZEhUTG9vVXlZeG9qdUMtYUVWLXg5dHRkN0lKd2VOM3hlNTdnclZjZw?oc=5"
+---
+
+O município de Volta Redonda terá acesso a recursos técnicos federais durante crises, conforme anunciado pela gestão municipal.
+
+*A informação é de Prefeitura de Volta Redonda. [Leia a matéria original](https://news.google.com/rss/articles/CBMilgJBVV95cUxQQnBnYmRlODdNTzhWYzVXd094UXNqb29tZldTN0tEWXIxREtKaVBaUlQ4RElrMG5HYUNHcUpVNzBQV1plSld2UjVXZlUySllfejF0ell5RnJBR2p4VF9LVWx4NFZYazhDbThRQ1Bzb3QxYjhrQy13Q3phbDBRU09nUS1ia01SLTU4REEyRWVzZW9rdUpGTll3YjA4UXJJNG42eWZ2VUpPSGpuSVZlUF9PUHhjN2pNQmo1UW9CTzRWSjRrVTFycXM3Q1BkTDFtbE1YeU04YUxSX2I5a2c0MWdMX3Vob1FMNWVxMnNMSWs3ZEhUTG9vVXlZeG9qdUMtYUVWLXg5dHRkN0lKd2VOM3hlNTdnclZjZw?oc=5).*
