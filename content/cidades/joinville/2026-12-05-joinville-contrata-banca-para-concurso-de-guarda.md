@@ -1,0 +1,11 @@
+---
+title: "Joinville contrata banca para concurso de guarda"
+date: 2026-12-05T14:44:13.092680-03:00
+description: "A cidade de Joinville contratou uma instituição responsável por organizar o concurso público para a função de guarda."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUdBQlRoX0tKWnhzRXNzbXhxai0tTnJ1dlIzODhxa0libUxkcEVtVkdadXlJaldOUUpYNVZjdDR3NEpLMTFYQTYwOTBRa0JkZnluVDNFX1ZaODNMWm9YbEZnNTZGNkM5YlJNb0ZsdVpyTHc2WmRVVE5VWWxKdjdraEpLS1N6QdIBiwFBVV95cUxQUkZ4d1Zsc2ZRaU40b1VCVkVJVjZiZWljZVhCS3gxTllQdlBhcC1ncTJwdHZTNC0wTmRZcTZ6dmVRajE1YnJiMkxQYnJsR1AzRU1uQWhaUFRkVjd6MGZvdVM3ZzU4UEJHR2FGeW9udnRjWWdodmlYUTh4aFJQOXBvazF1RTByQXJ0Sm1R?oc=5"
+---
+
+Joinville anunciou que selecionará uma empresa ou organização para realizar o concurso público destinado ao cargo de guarda municipal, conforme informado pela banca contratada.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUdBQlRoX0tKWnhzRXNzbXhxai0tTnJ1dlIzODhxa0libUxkcEVtVkdadXlJaldOUUpYNVZjdDR3NEpLMTFYQTYwOTBRa0JkZnluVDNFX1ZaODNMWm9YbEZnNTZGNkM5YlJNb0ZsdVpyTHc2WmRVVE5VWWxKdjdraEpLS1N6QdIBiwFBVV95cUxQUkZ4d1Zsc2ZRaU40b1VCVkVJVjZiZWljZVhCS3gxTllQdlBhcC1ncTJwdHZTNC0wTmRZcTZ6dmVRajE1YnJiMkxQYnJsR1AzRU1uQWhaUFRkVjd6MGZvdVM3ZzU4UEJHR2FGeW9udnRjWWdodmlYUTh4aFJQOXBvazF1RTByQXJ0Sm1R?oc=5).*
