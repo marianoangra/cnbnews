@@ -1,0 +1,11 @@
+---
+title: "Balneário Camboriú contrata banca para concurso com edital próximo"
+date: 2026-12-05T04:43:33.498024-03:00
+description: "A cidade de Balneário Camboriú contratou uma instituição responsável pelo concurso que terá edital iminente."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFZyOEswWUFLTi1OOTdqVEFwRUVrdEN2VkRzWTVaaUNVWjJ6NGpIdHlpSGVoV2VvUFAyaFNhdzU0N01fUjktLTYtSWU5LUJnbnBCWmpESmZmZF94YTN3c0loZ0ZhYV8xaTNZWV9pX0E5al9FTWtVVk16U19WbTI2SWxfSjAyQdIBiwFBVV95cUxNcHBvZHhnalZBU0szdWhuMy1pN3BhQ3hXdUZDOGZGRXoyOVlVYTA5SzRPOFhuWmwwaWxUY3pfVEZqb1A5QzR0d1kxbHFlWXp2R2NuWjVKZFU2U3pWeEx3MGg2dzBvbUs4cEVtS2E5b3BDeFlZRUUtOEplODRrby1qMXJ1WFlrdTlKMFZB?oc=5"
+---
+
+O município de Balneário Camboriú anunciou a contratação da banca organizadora do concurso público, com o edital previsto para ser lançado em breve.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFZyOEswWUFLTi1OOTdqVEFwRUVrdEN2VkRzWTVaaUNVWjJ6NGpIdHlpSGVoV2VvUFAyaFNhdzU0N01fUjktLTYtSWU5LUJnbnBCWmpESmZmZF94YTN3c0loZ0ZhYV8xaTNZWV9pX0E5al9FTWtVVk16U19WbTI2SWxfSjAyQdIBiwFBVV95cUxNcHBvZHhnalZBU0szdWhuMy1pN3BhQ3hXdUZDOGZGRXoyOVlVYTA5SzRPOFhuWmwwaWxUY3pfVEZqb1A5QzR0d1kxbHFlWXp2R2NuWjVKZFU2U3pWeEx3MGg2dzBvbUs4cEVtS2E5b3BDeFlZRUUtOEplODRrby1qMXJ1WFlrdTlKMFZB?oc=5).*
