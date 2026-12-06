@@ -387,14 +387,10 @@
     .rodape .brand-news{color:#fff;font-size:2.3rem}
     .rodape .badge{font-size:1.2rem}
     .rod-top p{max-width:30em;margin:0;line-height:1.55}
-    .rod-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:26px 0}
+    .rod-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:26px 0}
     .rod-cols h4{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:12px}
     .rod-cols a{display:block;padding:4px 0;color:var(--on-black)}
     .rod-cols a:hover{color:#fff;text-decoration:underline}
-    .rod-links{display:flex;flex-wrap:wrap;gap:6px 0;padding:16px 0;border-top:1px solid rgba(255,255,255,.12);font-size:.78rem}
-    .rod-links a{color:var(--on-black);padding:0 12px;border-left:1px solid rgba(255,255,255,.2);line-height:1.2}
-    .rod-links a:first-child{padding-left:0;border-left:0}
-    .rod-links a:hover{color:#fff;text-decoration:underline}
     .rod-fim{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.76rem;color:#8d929c;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
 
     @media (max-width:1100px){.w-data{display:none}.hm{grid-template-columns:minmax(0,1fr) 330px;gap:32px}.mini-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.busca{width:230px}}
@@ -512,8 +508,8 @@
       <nav aria-label="Seções"><h4>Seções</h4><a href="{{ $base }}noticias/">Brasil</a><a href="{{ $base }}colunas/">Opinião e colunas</a><a href="{{ $base }}cidades/">Todas as cidades</a><a href="{{ $base }}busca/">Busca</a><a href="{{ $base }}newsletter/">Newsletter</a></nav>
       <nav aria-label="Institucional"><h4>A CNB</h4><a href="{{ $base }}sobre/">Sobre e expediente</a><a href="{{ $base }}contato/">Contato</a><a href="{{ $base }}politica-editorial/">Política editorial</a><a href="{{ $base }}correcoes/">Correções</a><a href="{{ $base }}fotografos/">Fotógrafos colaboradores</a><a href="{{ $base }}anuncie/">Anuncie · mídia kit</a><a href="{{ $base }}sites/">Sites para empresas</a><a href="{{ $base }}privacidade/">Privacidade</a><a href="{{ $base }}termos/">Termos</a></nav>
       <nav aria-label="Redes"><h4>Siga a CNB</h4>{{ with .Site.Params.instagram }}<a href="{{ . }}" target="_blank" rel="me noopener">Instagram @cnbnewstv</a>{{ end }}{{ with $canal }}<a href="{{ . }}" target="_blank" rel="me noopener">TV CNB News no YouTube</a>{{ end }}</nav>
+      <nav aria-label="Sobre nós"><h4>Sobre nós</h4><a href="{{ $base }}sobre/">Sobre a CNB News</a><a href="{{ $base }}historia/">Conheça nossa história</a><a href="{{ $base }}denuncie/">Denuncie</a><a href="{{ $base }}contato/">Fale conosco</a><a href="{{ $base }}imprensa/">Imprensa</a><a href="{{ $base }}sac/">SAC</a><a href="{{ $base }}seguranca/">Segurança e privacidade</a><a href="{{ $base }}erro-de-seguranca/">Comunique erro de segurança</a><a href="{{ $base }}termos/">Termos de uso</a><a href="{{ $base }}direitos-autorais/">Aviso de direitos autorais</a><a href="{{ $base }}carreiras/">Carreiras</a></nav>
     </div>
-    <nav class="rod-links" aria-label="Institucional CNB News"><a href="{{ $base }}sobre/">Sobre a CNB News</a><a href="{{ $base }}historia/">Conheça nossa história</a><a href="{{ $base }}denuncie/">Denuncie</a><a href="{{ $base }}contato/">Fale conosco</a><a href="{{ $base }}imprensa/">Imprensa</a><a href="{{ $base }}sac/">SAC</a><a href="{{ $base }}seguranca/">Segurança e privacidade</a><a href="{{ $base }}erro-de-seguranca/">Comunique erro de segurança</a><a href="{{ $base }}termos/">Termos de uso</a><a href="{{ $base }}direitos-autorais/">Aviso de direitos autorais</a><a href="{{ $base }}carreiras/">Carreiras</a></nav>
     <div class="rod-fim"><span>© {{ now.Format "2006" }} CNB News{{ with $cidade }} · {{ . }}{{ end }}</span><span>Textos com apoio de inteligência artificial, sempre com a fonte citada.</span></div>
   </div></footer>
   <script>
