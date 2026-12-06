@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Alagoinhas confirma primeiro caso de mpox na cidade"
+date: 2026-12-06T02:19:08.749622-03:00
+description: "A prefeitura de Alagoinhas confirmou o primeiro caso de mpox registrado na região."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW5FRHBoLXduS1c2ZU1BTW5OWlRndno4Y0FxQ3BPd3hoekc0VkVncW5aeFdORDJpd3NRSXVjaW0zaWRCSkdiM1dPQVhhTXh3LVE1NEZDUTFCWGxsRFZuajlzNENFUTJPRFBLd0lHelNvTFpRTWRyaTNoc0plVUpETTlwYzhZQ2FxN2JEOVhlRdIBngFBVV95cUxORjBiN2xLLWoxa3hMNVhQb0tUdDFiV0JtLW5WZ0NiYTQ2Q2JoWV8wajVYYnhRZ29Ud1pXN1ZlcmlTdWJ0MXNTT3NfZTN1bXV1MUxRaGU5d1pvUjItWWp6TlhFWHMzYUpZQmNTdm9RY1BPZVkwTktoei1jcVRlNHhKRmszVm5paXMtQlhaU1hocXpGZnNJXzNoQWRWSDlsUQ?oc=5"
+---
+
+A prefeitura de Alagoinhas anunciou que a cidade registra seu primeiro caso de mpox, informando oficialmente a presença da doença no município.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW5FRHBoLXduS1c2ZU1BTW5OWlRndno4Y0FxQ3BPd3hoekc0VkVncW5aeFdORDJpd3NRSXVjaW0zaWRCSkdiM1dPQVhhTXh3LVE1NEZDUTFCWGxsRFZuajlzNENFUTJPRFBLd0lHelNvTFpRTWRyaTNoc0plVUpETTlwYzhZQ2FxN2JEOVhlRdIBngFBVV95cUxORjBiN2xLLWoxa3hMNVhQb0tUdDFiV0JtLW5WZ0NiYTQ2Q2JoWV8wajVYYnhRZ29Ud1pXN1ZlcmlTdWJ0MXNTT3NfZTN1bXV1MUxRaGU5d1pvUjItWWp6TlhFWHMzYUpZQmNTdm9RY1BPZVkwTktoei1jcVRlNHhKRmszVm5paXMtQlhaU1hocXpGZnNJXzNoQWRWSDlsUQ?oc=5).*
