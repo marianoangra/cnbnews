@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Passo Fundo divulga novos membros para Agricultura e Conselhos Municipais"
+date: 2026-12-05T22:53:58.207517-03:00
+description: "A prefeitura do município de Passo Fundo anunciou a nomeação de novos representantes nas áreas de agricultura e conselhos municipais."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMikwJBVV95cUxONmU1NFIwakZ0YncyejRuY1JRcXF5X3BFSy10NHFuV081UFNrbVQzRzNKSGVfck10aWZrd0FfYUZkWmZTV3E4VHdZTjNSc2VqaTNFWnlHUlByVG5KVWY3NzZMMXU4ZTBkM21ZYXN5SEk3MnFiZnJZVEZzT3JUUzVlajdyVTdkSW1QTUF2cHBrZzZuODhUYm9JczNDcmFDNGxLdmdMbHVXM3cyQXoydmlEV3BFQWZpdnBhRTFDdmtyUjF4MXh1MWlQa0ZSaEJCZ091eFRsM25iaXVBY2dTX01mbUtabFplODI5TWJ4bFo1RTZMdEJsNFh4WEhDQldwcEIyVXl3bm5xRmVSczlNZkZxSlp6aw?oc=5"
+---
+
+A Prefeitura Municipal de Passo Fundo informou que haverá novos nomes designados para as comissões de Agricultura e Conselhos Municipais.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMikwJBVV95cUxONmU1NFIwakZ0YncyejRuY1JRcXF5X3BFSy10NHFuV081UFNrbVQzRzNKSGVfck10aWZrd0FfYUZkWmZTV3E4VHdZTjNSc2VqaTNFWnlHUlByVG5KVWY3NzZMMXU4ZTBkM21ZYXN5SEk3MnFiZnJZVEZzT3JUUzVlajdyVTdkSW1QTUF2cHBrZzZuODhUYm9JczNDcmFDNGxLdmdMbHVXM3cyQXoydmlEV3BFQWZpdnBhRTFDdmtyUjF4MXh1MWlQa0ZSaEJCZ091eFRsM25iaXVBY2dTX01mbUtabFplODI5TWJ4bFo1RTZMdEJsNFh4WEhDQldwcEIyVXl3bm5xRmVSczlNZkZxSlp6aw?oc=5).*
