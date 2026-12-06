@@ -1,0 +1,11 @@
+---
+title: "Apostas do Cohajap e Paço do Lumiar estão um número abaixo do prêmio principal da Mega-Sena"
+date: 2026-12-06T08:48:49.590641-03:00
+description: "As apostas realizadas pelo Cohajap e pela cidade de Paço do Lumiar ficaram a apenas uma posição do prêmio principal na Mega-Sena."
+fonte: "Imirante.com"
+fonte_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUhKSklQaU1HZS1uUGx1eUtZeGdyUkpNQVVpNE1rNTlhcGFaZHFiVjZYZHNJSmdsQmUzbHo2Nkhmcjg0d2ZrT0poeEltZ1BXN3g0T0tMT2VaclpoWlpLOVJDbHR3VlFrWklkc2Q2TXlwUlpZWWwwMEZEZUN4eUNJaHdsWDc3SjlkdXlSaGppQjdIbjZLS1VMV3dDRGVLT21hRU5BWTM0QkRLSHlib3BsamQtUnJTOFlT0gG-AUFVX3lxTE5mdVNWdjNKT2JaM2VoQzJha0JCaTZUYzFVZnBwZlNEaDgwMWh4OGl6OW5Dc1QwS0tPX3BVX3Jta3p3WTRtd2d2a0tuVjdvVkFIUHE3SVlYcjUxV1kycjEtcXhKVTJiTkxjUnZlU0tSNzl6a3UtYldKbzdTOXUtSlYtNUxVTUxQQ2NQa2xVYk1MdC00Q0U0ZXFRMnhjUkV1VnN1TDdxSzc2WmpLSVo5U1FnYy1SWlA1OUNWcGRzSmc?oc=5"
+---
+
+Os resultados da Mega-Sena indicam que as apostas feitas pelo Cohajap e pelos moradores de Paço do Lumiar estão um número abaixo do prêmio principal, mostrando que ambos os grupos se aproximaram muito do resultado mais importante.
+
+*A informação é de Imirante.com. [Leia a matéria original](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUhKSklQaU1HZS1uUGx1eUtZeGdyUkpNQVVpNE1rNTlhcGFaZHFiVjZYZHNJSmdsQmUzbHo2Nkhmcjg0d2ZrT0poeEltZ1BXN3g0T0tMT2VaclpoWlpLOVJDbHR3VlFrWklkc2Q2TXlwUlpZWWwwMEZEZUN4eUNJaHdsWDc3SjlkdXlSaGppQjdIbjZLS1VMV3dDRGVLT21hRU5BWTM0QkRLSHlib3BsamQtUnJTOFlT0gG-AUFVX3lxTE5mdVNWdjNKT2JaM2VoQzJha0JCaTZUYzFVZnBwZlNEaDgwMWh4OGl6OW5Dc1QwS0tPX3BVX3Jta3p3WTRtd2d2a0tuVjdvVkFIUHE3SVlYcjUxV1kycjEtcXhKVTJiTkxjUnZlU0tSNzl6a3UtYldKbzdTOXUtSlYtNUxVTUxQQ2NQa2xVYk1MdC00Q0U0ZXFRMnhjUkV1VnN1TDdxSzc2WmpLSVo5U1FnYy1SWlA1OUNWcGRzSmc?oc=5).*
