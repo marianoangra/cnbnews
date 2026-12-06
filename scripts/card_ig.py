@@ -1,9 +1,15 @@
 """Card de notícia única no Instagram @cnbnewstv (feed 1080x1350 + story 1080x1920), pelo Zernio.
-Pedido do Rafael em 05/12/2026: 4 por dia (8h, 12h, 15h e 18h BRT, timer cnbnews-card-ig.timer na rig),
-além do carrossel "Resumo do dia" das 19h (postar_ig.py).
+Pedido do Rafael em 05/12/2026; frequência aumentada em 06/12/2026:
+  - Instagram: 8 por dia, de 2 em 2 h das 7h às 21h BRT (cnbnews-card-ig.timer), feed + story.
+  - Facebook: 1 por hora das 7h às 22h BRT (cnbnews-card-fb.timer), intercalando:
+      hora par  = post de texto com a URL da matéria (o Facebook monta a prévia do link);
+      hora ímpar = a arte do card, sem link na legenda.
+Além do carrossel "Resumo do dia" das 19h (postar_ig.py).
+Cada rede tem a sua lista do que já saiu: uma falha no Facebook não atrapalha o Instagram e vice-versa.
 
-    python3 scripts/card_ig.py            # escolhe, desenha e posta (feed + story; + Facebook se houver conta)
-    python3 scripts/card_ig.py --seco     # só escolhe e desenha, mostra a legenda, não posta
+    python3 scripts/card_ig.py --rede ig          # Instagram (padrão)
+    python3 scripts/card_ig.py --rede fb          # Facebook
+    python3 scripts/card_ig.py --rede fb --seco   # só escolhe e desenha, mostra a legenda, não posta
 
 Regras (as mesmas do carrossel e do site):
   - Polícia e coluna nunca entram (ECA e presunção de inocência).
@@ -11,7 +17,7 @@ Regras (as mesmas do carrossel e do site):
   - Nacional primeiro; cidade só quando não há nacional nova. Notícia com foto do banco ganha da sem foto.
   - Foto só do banco de fotos livres, com "foto de arquivo" e crédito no card e na legenda.
 Story não leva legenda nem figurinha de link pela API: o card do story manda para o link da bio.
-Facebook: com ZERNIO_FB_CONTA no services/agents/.env, o mesmo post do feed sai também na página.
+Facebook: conta em ZERNIO_FB_CONTA no services/agents/.env.
 """
 import argparse, datetime, json, os, sys
 
@@ -23,13 +29,13 @@ import postar_ig as pi  # noqa: E402
 from cartoes_og import VERMELHO, PRETO, BRANCO, CINZA, fonte, selo, cobrir  # noqa: E402
 
 PASTA = os.path.join(cr.RAIZ, "card-ig")
-ESTADO = os.path.join(PASTA, "postados.json")
+ESTADOS = {"ig": os.path.join(PASTA, "postados.json"), "fb": os.path.join(PASTA, "fb-postados.json")}
 JANELA_H = 12
 
 
-def ja_postados():
+def ja_postados(rede):
     try:
-        return set(json.load(open(ESTADO, encoding="utf-8")))
+        return set(json.load(open(ESTADOS[rede], encoding="utf-8")))
     except (FileNotFoundError, ValueError):
         return set()
 
@@ -114,28 +120,48 @@ def legenda(item, f):
     return "\n".join(linhas)
 
 
+def texto_fb(item, f, com_link):
+    """Legenda do Facebook. Com link: a URL vai no fim e o Facebook monta a prévia. Sem link: só o texto."""
+    linhas = [("📢 " if item["c"] == "Brasil" else f"📍 {item['c']} · ") + item["t"]]
+    if item.get("d"):
+        linhas += ["", item["d"].rstrip("…").rstrip() + ("…" if item["d"].endswith("…") else "")]
+    if com_link:
+        linhas += ["", item["u"]]
+    elif f:
+        linhas += ["", f"Foto de arquivo: {f['autor']}" + (f" ({f['licenca']})" if f.get("licenca") else "") + ", Wikimedia Commons."]
+    tag = "#" + item["s"].replace("-", "") if item["c"] != "Brasil" and item.get("s") else "#brasil"
+    linhas += ["", f"#noticias {tag} #cnbnews"]
+    return "\n".join(linhas)
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--rede", choices=("ig", "fb"), default="ig")
     ap.add_argument("--seco", action="store_true")
     ap.add_argument("--busca")
     a = ap.parse_args()
     agora = datetime.datetime.now(cr.BRT)
-    postados = ja_postados()
+    postados = ja_postados(a.rede)
     item = escolher(cr.carregar_indice(a.busca), agora, postados)
     if not item:
-        print("nenhuma notícia nova nas últimas 12 h: sem card agora")
+        print(agora.isoformat(), a.rede, "nenhuma notícia nova nas últimas 12 h: sem card agora")
         return 0
     marca = agora.strftime("%Y-%m-%d-%H")
-    pasta = os.path.join(PASTA, marca)
+    pasta = os.path.join(PASTA, marca if a.rede == "ig" else "fb-" + marca)
     os.makedirs(pasta, exist_ok=True)
-    feed, f = desenhar(item, 1080, 1350, 700, 62, story=False)
-    story, _ = desenhar(item, 1080, 1920, 900, 70, story=True)
-    cf, cs = os.path.join(pasta, "feed.jpg"), os.path.join(pasta, "story.jpg")
-    feed.save(cf, "JPEG", quality=88, optimize=True, progressive=True)
-    story.save(cs, "JPEG", quality=88, optimize=True, progressive=True)
-    texto = legenda(item, f)
+    com_link = a.rede == "fb" and agora.hour % 2 == 0
+    cf = cs = f = None
+    if not com_link:
+        feed, f = desenhar(item, 1080, 1350, 700, 62, story=False)
+        cf = os.path.join(pasta, "feed.jpg")
+        feed.save(cf, "JPEG", quality=88, optimize=True, progressive=True)
+    if a.rede == "ig":
+        story, _ = desenhar(item, 1080, 1920, 900, 70, story=True)
+        cs = os.path.join(pasta, "story.jpg")
+        story.save(cs, "JPEG", quality=88, optimize=True, progressive=True)
+    texto = legenda(item, f) if a.rede == "ig" else texto_fb(item, f, com_link)
     json.dump(item, open(os.path.join(pasta, "item.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(item["u"])
+    print(agora.isoformat(), a.rede, "com link" if com_link else "", item["u"])
     if a.seco:
         print(texto)
         print(pasta)
@@ -145,6 +171,17 @@ def main():
         return 0
     env = pi.ler_env()
     chave, conta, fb = env.get("ZERNIO_API_KEY"), env.get("ZERNIO_IG_CONTA"), env.get("ZERNIO_FB_CONTA")
+    if a.rede == "fb":
+        if not chave or not fb:
+            raise SystemExit("faltam ZERNIO_API_KEY e/ou ZERNIO_FB_CONTA no services/agents/.env")
+        corpo = {"content": texto, "publishNow": True, "platforms": [{"platform": "facebook", "accountId": fb}]}
+        if cf:
+            corpo["mediaItems"] = [{"type": "image", "url": pi.enviar_imagem(cf, chave)}]
+        rf = pi.chamar("POST", "/posts", chave, corpo, {"Idempotency-Key": "cnb-fb-card-" + marca})
+        pf = rf.get("post", rf)
+        info = {"id": pf.get("_id") or pf.get("id"), "status": pf.get("status"), "url": item["u"],
+                "com_link": com_link, "quando": agora.isoformat()}
+        return gravar(pasta, info, postados, item, a.rede)
     if not chave or not conta:
         raise SystemExit("faltam ZERNIO_API_KEY e/ou ZERNIO_IG_CONTA no services/agents/.env")
     uf, us = pi.enviar_imagem(cf, chave), pi.enviar_imagem(cs, chave)
@@ -161,18 +198,13 @@ def main():
     }, {"Idempotency-Key": "cnb-ig-card-" + marca})
     post = r.get("post", r)
     info = {"id": post.get("_id") or post.get("id"), "status": post.get("status"), "url": item["u"], "quando": agora.isoformat()}
-    if fb:  # post à parte: no Facebook o link é clicável, então vai a URL da matéria no lugar do "link da bio"
-        rf = pi.chamar("POST", "/posts", chave, {
-            "content": texto.replace("no link da bio: news.cnbmobile.com", item["u"]),
-            "mediaItems": [{"type": "image", "url": uf}],
-            "publishNow": True,
-            "platforms": [{"platform": "facebook", "accountId": fb}],
-        }, {"Idempotency-Key": "cnb-fb-card-" + marca})
-        pf = rf.get("post", rf)
-        info["facebook"] = {"id": pf.get("_id") or pf.get("id"), "status": pf.get("status")}
+    return gravar(pasta, info, postados, item, a.rede)
+
+
+def gravar(pasta, info, postados, item, rede):
     json.dump(info, open(os.path.join(pasta, "postado.json"), "w", encoding="utf-8"))
     postados.add(item["u"])
-    json.dump(sorted(postados)[-500:], open(ESTADO, "w", encoding="utf-8"))
+    json.dump(sorted(postados)[-500:], open(ESTADOS[rede], "w", encoding="utf-8"))
     print("postado:", info)
     return 0
 
