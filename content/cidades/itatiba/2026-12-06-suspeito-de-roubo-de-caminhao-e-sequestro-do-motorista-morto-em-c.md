@@ -1,0 +1,22 @@
+---
+title: "Suspeito de roubo de caminhão e sequestro do motorista morto em confronto com GCM em Itatiba"
+description: "Um suspeito acusado de roubar um caminhão e deixar o motorista como refém foi morto durante uma briga com a Polícia Militar local."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMG9uSXpEbVZldGZEcVd0YVFWR0Q4akNuclZNVlJ3OWgxM0w0YXFOZENRWkJUbnEwcWdiLS1oUWJ0VHJBYlJ6dXBwOWdRTGZKcXIybXJPTGdNQXNzem4wMjFUOFl1RV96cW9IMEhTaGNqMHBab2RaOExMUDduZW0tNTV5ZUJDaU5LWTBqM3RUd3FfT19mZ3M3NU9JdXp4UWtLcXZvS1R3cFZmQ2lYZUZ3WHVFMFZGRUx1UDFjUHpDUk9jc0RmMjU3U2NqSm1xS3YzcVpEZ2h2Y3hFTy1lTGEzYW95aDU3ZkZjNTEtemtDRlbSAf8BQVVfeXFMT1ZNZXFwQUVJM2tlRGV2b1F4N21GNGtGNGpZcTh3TVNRNFNMNHdVU2xZQmRKbWNQc2RQbzdIRG5MMUNHZ2NfN0Fnd2VoYnFxRlNFX0pjYzN1OHNpSEdFSThfMmUtVTZlNV9PV0dlak5wd3pRbkZGTW1SZGhmTW9xbXhTM2h0bTVMX0U3T3lSZzdGMVZBU09CTmRFWi1DbV9Oa0JCSEJ3aDNuZHZFblNGUUE5cTZRMVFrOVp6YTNGOGpRUEthc08weU95bXZDM2gzOWtnMkctTTVOakc5T3JoQXlWcTU4QlNYa3JiMWdnOWdxRjFkNjRyWXVjam9oaWln?oc=5"
+foto_banco: "/fotos/itatiba/itatiba-03.jpg"
+score_sensibilidade: 5
+requer_aprovacao_humana: false
+motivos_revisao:
+  - "crime violento"
+date: 2026-12-06T19:01:28-03:00
+criado_em: 2026-12-06T05:21:44.906201-03:00
+aprovado_por: "Rafael Mariano"
+aprovado_em: 2026-12-06T19:01:28-03:00
+draft: false
+---
+
+Em Itatiba, SP, um homem identificado como suspeito de roubo de caminhão e sequestro do motorista foi morto em confronto direto com a GCM.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMG9uSXpEbVZldGZEcVd0YVFWR0Q4akNuclZNVlJ3OWgxM0w0YXFOZENRWkJUbnEwcWdiLS1oUWJ0VHJBYlJ6dXBwOWdRTGZKcXIybXJPTGdNQXNzem4wMjFUOFl1RV96cW9IMEhTaGNqMHBab2RaOExMUDduZW0tNTV5ZUJDaU5LWTBqM3RUd3FfT19mZ3M3NU9JdXp4UWtLcXZvS1R3cFZmQ2lYZUZ3WHVFMFZGRUx1UDFjUHpDUk9jc0RmMjU3U2NqSm1xS3YzcVpEZ2h2Y3hFTy1lTGEzYW95aDU3ZkZjNTEtemtDRlbSAf8BQVVfeXFMT1ZNZXFwQUVJM2tlRGV2b1F4N21GNGtGNGpZcTh3TVNRNFNMNHdVU2xZQmRKbWNQc2RQbzdIRG5MMUNHZ2NfN0Fnd2VoYnFxRlNFX0pjYzN1OHNpSEdFSThfMmUtVTZlNV9PV0dlak5wd3pRbkZGTW1SZGhmTW9xbXhTM2h0bTVMX0U3T3lSZzdGMVZBU09CTmRFWi1DbV9Oa0JCSEJ3aDNuZHZFblNGUUE5cTZRMVFrOVp6YTNGOGpRUEthc08weU95bXZDM2gzOWtnMkctTTVOakc5T3JoQXlWcTU4QlNYa3JiMWdnOWdxRjFkNjRyWXVjam9oaWln?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*

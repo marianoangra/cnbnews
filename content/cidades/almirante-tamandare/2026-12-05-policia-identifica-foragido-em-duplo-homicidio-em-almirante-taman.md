@@ -1,0 +1,19 @@
+---
+title: "Polícia identifica foragido em duplo homicídio em Almirante Tamandaré"
+description: "A polícia local revelou que um dos mortos no caso de duplo homicídio ocorrido na região era um indivíduo com status de foragido."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE1STEg5bzYteG9zMEhCLWNKTEVmbExTcDhFR3BwcXEtZlBfWlBJRi1heE4tdXktUmxSUktzZTdadVVrQ3hEaW8waGlPdUlKOVpfa1doNU93SUpnTmlkWjlyZ3ZxSnNoS3Z1aG1PWG9hVTZoOFhiY2xqTWZHazF3bVA3S0JxQ2FQRHJvVlVkVTFWY3gtcFhrbmpYTk5YVjIwZEVRcVJ5TXEtdUxRd0tQYlB30gG3AUFVX3lxTE42VHpydmJJOXk0aWVKZmV6YkZ1RkpQOS1MWXZtaUQ3V1BXbGZTRk9VY2paZnVfZGNSUVZTSmwxREpNdllwSmV0TDdubEVSS2FmN2JEemZXMmdZQXQ1RHVKN01WMV9sOGJPdE8tVW5RaFM2emhxTmFuT0xUR0FFc1dld0NNUk5jRFdod1lrZzM2aDFDMUI4cUxZandYUlI0WWhLdEtkbGFEbTktTUFxWTJkXzZXQkNFdw?oc=5"
+score_sensibilidade: 5
+requer_aprovacao_humana: false
+motivos_revisao:
+  - "crime violento"
+date: 2026-12-06T19:01:28-03:00
+criado_em: 2026-12-05T16:27:23.894916-03:00
+aprovado_por: "Rafael Mariano"
+aprovado_em: 2026-12-06T19:01:28-03:00
+draft: false
+---
+
+Em investigação recente, a equipe da Polícia Militar descobriu que uma das vítimas falecidas em duplo homicídio em Almirante Tamandaré possuía antecedentes como foragido.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE1STEg5bzYteG9zMEhCLWNKTEVmbExTcDhFR3BwcXEtZlBfWlBJRi1heE4tdXktUmxSUktzZTdadVVrQ3hEaW8waGlPdUlKOVpfa1doNU93SUpnTmlkWjlyZ3ZxSnNoS3Z1aG1PWG9hVTZoOFhiY2xqTWZHazF3bVA3S0JxQ2FQRHJvVlVkVTFWY3gtcFhrbmpYTk5YVjIwZEVRcVJ5TXEtdUxRd0tQYlB30gG3AUFVX3lxTE42VHpydmJJOXk0aWVKZmV6YkZ1RkpQOS1MWXZtaUQ3V1BXbGZTRk9VY2paZnVfZGNSUVZTSmwxREpNdllwSmV0TDdubEVSS2FmN2JEemZXMmdZQXQ1RHVKN01WMV9sOGJPdE8tVW5RaFM2emhxTmFuT0xUR0FFc1dld0NNUk5jRFdod1lrZzM2aDFDMUI4cUxZandYUlI0WWhLdEtkbGFEbTktTUFxWTJkXzZXQkNFdw?oc=5).*
