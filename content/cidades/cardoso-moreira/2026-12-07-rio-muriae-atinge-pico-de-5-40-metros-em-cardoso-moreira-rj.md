@@ -1,0 +1,11 @@
+---
+title: "Rio Muriaé atinge pico de 5,40 metros em Cardoso Moreira (RJ)"
+date: 2026-12-07T03:09:29.251988-03:00
+description: "O nível do rio Muriaé alcançará um ponto máximo de 5,40 metros antes da tarde no município de Cardoso Moreira, estado do Rio de Janeiro."
+fonte: "Sudeste Agora"
+fonte_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelBIa1BxbkFYRmozaWVkN1NzZHpZWGVMNXo2eTl4SkNsMnhUUzVnenFrLXVyU0ZsQUVZekp5Z3hIc1liNjJXcDhVWHloOW5VOHhRNUNoRnk5alA0czZJLTA0d0QtQ0k4eURyb29vd0EtLUgxcUpwc3JmRlF0cHZac3pXeU42TFN2T1hoNmpEaVNoWG1iU21FZGVKaFFUUmV3YjJNOFgzdElPQklyRktQZjdtSHFJNEFK0gG4AUFVX3lxTE56UEhrUHFuQVhGajNpZWQ3U3NkellYZUw1ejZ5OXhKQ2wyeFRTNWd6cWstdXJTRmxBRVl6SnlneEhzWWI2MldwOFVYeWg5blU4eFE1Q2hGeTlqUDRzNkktMDR3RC1DSTh5RHJvb293QS0tSDFxSnBzcmZGUXRwdlpzeld5TjZMU3ZPWGg2akRpU2hYbWJTbUVkZUpoUVRSZXdiMk04WDN0SU9CSXJGS1BmN21IcUk0QUo?oc=5"
+---
+
+O nível do rio Muriaé atingirá o pico de 5,40 metros e iniciará recuo na região de Cardoso Moreira (RJ) durante a tarde.
+
+*A informação é de Sudeste Agora. [Leia a matéria original](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelBIa1BxbkFYRmozaWVkN1NzZHpZWGVMNXo2eTl4SkNsMnhUUzVnenFrLXVyU0ZsQUVZekp5Z3hIc1liNjJXcDhVWHloOW5VOHhRNUNoRnk5alA0czZJLTA0d0QtQ0k4eURyb29vd0EtLUgxcUpwc3JmRlF0cHZac3pXeU42TFN2T1hoNmpEaVNoWG1iU21FZGVKaFFUUmV3YjJNOFgzdElPQklyRktQZjdtSHFJNEFK0gG4AUFVX3lxTE56UEhrUHFuQVhGajNpZWQ3U3NkellYZUw1ejZ5OXhKQ2wyeFRTNWd6cWstdXJTRmxBRVl6SnlneEhzWWI2MldwOFVYeWg5blU4eFE1Q2hGeTlqUDRzNkktMDR3RC1DSTh5RHJvb293QS0tSDFxSnBzcmZGUXRwdlpzeld5TjZMU3ZPWGg2akRpU2hYbWJTbUVkZUpoUVRSZXdiMk04WDN0SU9CSXJGS1BmN21IcUk0QUo?oc=5).*
