@@ -1,0 +1,11 @@
+---
+title: "Mulher de 67 anos falece em Dracena por complicações da Covid-19"
+date: 2026-12-07T12:22:53.337771-03:00
+description: "Uma mulher com 67 anos morreu em Dracena devido a complicações causadas pela pandemia de COVID-19."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5"
+---
+
+Em Dracena, SP, uma mulher de 67 anos faleceu por complicações da Covid-19, segundo informações divulgadas pelo veículo G1.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5).*
