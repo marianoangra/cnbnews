@@ -1,0 +1,11 @@
+---
+title: "Colombo convida visitantes a avaliar Natal Mágico"
+date: 2026-12-07T14:50:56.550518-03:00
+description: "A Prefeitura de Colombo solicita que os visitantes expressem suas opiniões sobre o evento Natal Mágico durante sua realização."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEUxcGczQUtxcFhPQ2dtWDBxYlhpR2tGbzR3cnFVcDFYNXFaVmtzZWlqSTI2Vk9wVlN4UlhkbzRYU3JQQ1otMUFQTUg4OGxjR1hCdGx4OVRtRk1VWnlCTHFIckt2bVhpWFJpVk04T1RTd0hyZXZzaV95UkR0Rndlb1RIb19LWEFfcVd0bVRYZ3JsQXMtdUROQ3hsNWRvdHdwdEFmNHZR0gGrAUFVX3lxTE5fTkpQUUowdUVrZlNQZS1UYm9yWFBxMDctcnJBT0RLY084X2VYYmpfbXRNaVlzeTRYNVNMUkRQak5oODQ2ZFE2VDB3VUxVdmFZR2hUaDhuUnltYXY5anpRbWpzVzd3dGl5UFdnU0hnT284aV9BSTM4TkIwZzZ2cVExcDFqRFRsSjg3Y1FWUkIzaVRLQ3A3azUxY1luZ0FzQ050aXBTTmpwVFJMYw?oc=5"
+---
+
+A cidade de Colombo está convidando os visitantes a participarem do processo de avaliação do Natal Mágico, evento que será realizado na região.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEUxcGczQUtxcFhPQ2dtWDBxYlhpR2tGbzR3cnFVcDFYNXFaVmtzZWlqSTI2Vk9wVlN4UlhkbzRYU3JQQ1otMUFQTUg4OGxjR1hCdGx4OVRtRk1VWnlCTHFIckt2bVhpWFJpVk04T1RTd0hyZXZzaV95UkR0Rndlb1RIb19LWEFfcVd0bVRYZ3JsQXMtdUROQ3hsNWRvdHdwdEFmNHZR0gGrAUFVX3lxTE5fTkpQUUowdUVrZlNQZS1UYm9yWFBxMDctcnJBT0RLY084X2VYYmpfbXRNaVlzeTRYNVNMUkRQak5oODQ2ZFE2VDB3VUxVdmFZR2hUaDhuUnltYXY5anpRbWpzVzd3dGl5UFdnU0hnT284aV9BSTM4TkIwZzZ2cVExcDFqRFRsSjg3Y1FWUkIzaVRLQ3A3azUxY1luZ0FzQ050aXBTTmpwVFJMYw?oc=5).*

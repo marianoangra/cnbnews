@@ -1,0 +1,11 @@
+---
+title: "Petrópolis convoca assembleia geral extraordinária para cooperativa de moradores"
+date: 2026-12-07T15:40:43.197011-03:00
+description: "A Cooperativa do Movimento Unificado de Luta por Moradores de Petrópolis publicou edital de convocação para reunião especial."
+fonte: "Tribuna de Petrópolis"
+fonte_url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxNU2dZcHowMVBIeG9TTmxzRGZjRGs4RU83SkpxU0xTb2t6OGpSQ3NDRGpvZzJ4ek1DaU93OFVKWkROeDFuMkdpTnE5Nms5T2Y5S0VYMGl0MmVORy1MT09hcHdDcVlmVC1jOFY0VWJDd2xGZXd6bTNSVUJHLVZJak9zZjg4a1hQTGJka0tLZC03OTBlaWZvLVRzRTVrUUJiRkxOeURiSDBmdHJLUzNBLUVTcDJhQkZWZmNkSHA0QWVjSUk2RU5halBCV3JzOGZVTTFldjNkSGt2TVFuZzl5ZkRrVDA5bGZDUGphNWJocU1EYmtLUm5BU0pVeXhSeUdYdy0zVEhR?oc=5"
+---
+
+O Edital de Convocação para Assembleia Geral Extraordinária da Cooperativa do Movimento Unificado de Luta por Moradores de Petrópolis foi divulgado, informando a realização de uma assembleia geral extraordinária.
+
+*A informação é de Tribuna de Petrópolis. [Leia a matéria original](https://news.google.com/rss/articles/CBMigwJBVV95cUxNU2dZcHowMVBIeG9TTmxzRGZjRGs4RU83SkpxU0xTb2t6OGpSQ3NDRGpvZzJ4ek1DaU93OFVKWkROeDFuMkdpTnE5Nms5T2Y5S0VYMGl0MmVORy1MT09hcHdDcVlmVC1jOFY0VWJDd2xGZXd6bTNSVUJHLVZJak9zZjg4a1hQTGJka0tLZC03OTBlaWZvLVRzRTVrUUJiRkxOeURiSDBmdHJLUzNBLUVTcDJhQkZWZmNkSHA0QWVjSUk2RU5halBCV3JzOGZVTTFldjNkSGt2TVFuZzl5ZkRrVDA5bGZDUGphNWJocU1EYmtLUm5BU0pVeXhSeUdYdy0zVEhR?oc=5).*
