@@ -1,0 +1,11 @@
+---
+title: "Volta Redonda finaliza Oficina de Robótica Educacional no Virgula Hub de Inovação"
+date: 2026-12-07T23:39:34.035912-03:00
+description: "A cidade concluiu uma oficina educativa de robótica utilizando o espaço Virgula Hub de Inovação."
+fonte: "Prefeitura de Volta Redonda"
+fonte_url: "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY0hCVWpvdUJoVEpUcWIyV2FHcVNETjVvNlc5ODRzRXlKZjJzM01MZXBTeTRoUGlNZHR3RGNrM3phbUU5cFlIdGlUYkdxTWptR2VCUW1OMmJJbGJWUFdKQXFuTzE1QU5jMGVRMllmR1lfeWVTaF9sWFNxWDZzTW9WdEZHaHZiaEhENmNlelN1ZWJWX2RoRHdrenZnSW10UGpKMEx4V3dCQTRGTlhaeDM1Z243RDhVZEhXMWEteU5sdkJMaXN5WmxnMGdkMy1fdjR5MUUxS2s2WTdKaVJ6NlBVVWJlLUVjdnl3RWN3SGlNZXRqeEd2dXpqSWtRay1CNVZsRzE0dHlPNmZjVlk?oc=5"
+---
+
+Volta Redonda concluiu a Oficina de Robótica Educacional no espaço Virgula Hub de Inovação, localizado na região da cidade.
+
+*A informação é de Prefeitura de Volta Redonda. [Leia a matéria original](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY0hCVWpvdUJoVEpUcWIyV2FHcVNETjVvNlc5ODRzRXlKZjJzM01MZXBTeTRoUGlNZHR3RGNrM3phbUU5cFlIdGlUYkdxTWptR2VCUW1OMmJJbGJWUFdKQXFuTzE1QU5jMGVRMllmR1lfeWVTaF9sWFNxWDZzTW9WdEZHaHZiaEhENmNlelN1ZWJWX2RoRHdrenZnSW10UGpKMEx4V3dCQTRGTlhaeDM1Z243RDhVZEhXMWEteU5sdkJMaXN5WmxnMGdkMy1fdjR5MUUxS2s2WTdKaVJ6NlBVVWJlLUVjdnl3RWN3SGlNZXRqeEd2dXpqSWtRay1CNVZsRzE0dHlPNmZjVlk?oc=5).*
