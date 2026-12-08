@@ -1,0 +1,19 @@
+---
+title: "Homem esfaqueado em discussão durante consumo de bebidas no Rio Largo"
+description: "Um homem foi ferido com uma faca após um confronto em ambiente de consumo de bebidas no município de Rio Largo."
+fonte: "GazetaWeb"
+fonte_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTVFSEVJYUFQMG5STHBGeDZOcU1BWEp0dWlURkZnVXNpN2pDUkVrSWJldkhHSTdIcHppdlpwbDNpVDA4NmdXRWVpTWVleG1CZjJ2b09wY2pfenlLU1d3MVVBUUlfRjBJQTZSbi1FSFFIZVNiaGJoZVBXQ215NENfcGJwbGpSVGpmbjRMVTB0WC11dlhnWjR3b1A3RGZ4R0lKYk1FTHBoUEwzUnRqVzVrUDFYZkdSSXhqTnJ4NmtZMjdsbzVNOWpV0gHPAUFVX3lxTFB5TEp1VDhOQjJ3aE12bERFYnREV3VBUzk2cFNXNzJpLTlrRjNnLXVDb0lDa3MtcDNYbzhZdkdGTjFUNWxkUzR5enF3a0lzdVJ5empJZFo1MW1KcmVrU2RnNkZINnRDMTRCdXpZYm5RZXlyV1M0d3lqajVaSDUwajhyZFZUd2VzNGlQLVhpR2VKU0x1Q3c0SkU0VlJMYmZqODhxUnprYm1yakRsZkx2ZVY4djF5b3kyYVFLeGVKbGJfWEJQLUhoaVBtNy1qaERxUQ?oc=5"
+score_sensibilidade: 5
+requer_aprovacao_humana: false
+motivos_revisao:
+  - "crime violento"
+date: 2026-12-08T11:10:13-03:00
+criado_em: 2026-12-06T19:53:50.399809-03:00
+aprovado_por: "Rafael Mariano"
+aprovado_em: 2026-12-08T11:10:13-03:00
+draft: false
+---
+
+Em Rio Largo, AL, um homem sofreu lesões graves ao ser esfaqueado durante uma discussão que ocorreu enquanto consumia bebidas.
+
+*A informação é de GazetaWeb. [Leia a matéria original](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTVFSEVJYUFQMG5STHBGeDZOcU1BWEp0dWlURkZnVXNpN2pDUkVrSWJldkhHSTdIcHppdlpwbDNpVDA4NmdXRWVpTWVleG1CZjJ2b09wY2pfenlLU1d3MVVBUUlfRjBJQTZSbi1FSFFIZVNiaGJoZVBXQ215NENfcGJwbGpSVGpmbjRMVTB0WC11dlhnWjR3b1A3RGZ4R0lKYk1FTHBoUEwzUnRqVzVrUDFYZkdSSXhqTnJ4NmtZMjdsbzVNOWpV0gHPAUFVX3lxTFB5TEp1VDhOQjJ3aE12bERFYnREV3VBUzk2cFNXNzJpLTlrRjNnLXVDb0lDa3MtcDNYbzhZdkdGTjFUNWxkUzR5enF3a0lzdVJ5empJZFo1MW1KcmVrU2RnNkZINnRDMTRCdXpZYm5RZXlyV1M0d3lqajVaSDUwajhyZFZUd2VzNGlQLVhpR2VKU0x1Q3c0SkU0VlJMYmZqODhxUnprYm1yakRsZkx2ZVY4djF5b3kyYVFLeGVKbGJfWEJQLUhoaVBtNy1qaERxUQ?oc=5).*
