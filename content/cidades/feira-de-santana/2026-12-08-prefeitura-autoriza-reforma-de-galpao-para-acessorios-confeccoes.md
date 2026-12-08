@@ -1,0 +1,11 @@
+---
+title: "Prefeitura autoriza reforma de galpão para acessórios, confecções e ferragens no Centro de Abastecimento"
+date: 2026-12-08T09:06:16.006941-03:00
+description: "A Prefeitura Municipal de Feira de Santana permitiu a reforma do galpão que abrange acessórios, confecções e ferragens localizado no Centro de Abastecimento."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMizwJBVV95cUxPa2lVbmowYkJxMlJIUXFpMnMzMXhYUFgtdFphVjZDN3lvb2dGcHpjTUJoRk1RNXlIODl0MTIxMFN1RHhTWmhtZ1hZMVVLVFlxUV9RT0hBLWVJUXJ3RVdTNjB1VzR6QzVoZlZtcXh4WnZERUlwUUZnVkRheEZhUXZTR3EwVGcxUTFOelA3UTJFWUtCMFRBT0puV2xKYjMwOE1ZRTVseGthMkEwU054bkFKUF9kbTlLX25NVjJBdEpFTzJYa2pBa1ZsbVRxd3BkZThkT1BqRlJtdWJwWkdQOGJBT1BUaU1hSDlFTld1NHNFR2w0bndLcmtWMlIxNUlUSXVvVDk2cUI2aldqdzVpSFlQT1RhX1pSZmNYT3FlTWtqbl9MVlJwOTlTT1JFYXJwbmtSNU9tUDhXQnN6ajc0ci0yZEduQVZOR2xFLWwzcHdSOA?oc=5"
+---
+
+A administração municipal autorizou a reforma do galpão destinado a acessórios, confecções e ferragens situado no Centro de Abastecimento em Feira de Santana.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMizwJBVV95cUxPa2lVbmowYkJxMlJIUXFpMnMzMXhYUFgtdFphVjZDN3lvb2dGcHpjTUJoRk1RNXlIODl0MTIxMFN1RHhTWmhtZ1hZMVVLVFlxUV9RT0hBLWVJUXJ3RVdTNjB1VzR6QzVoZlZtcXh4WnZERUlwUUZnVkRheEZhUXZTR3EwVGcxUTFOelA3UTJFWUtCMFRBT0puV2xKYjMwOE1ZRTVseGthMkEwU054bkFKUF9kbTlLX25NVjJBdEpFTzJYa2pBa1ZsbVRxd3BkZThkT1BqRlJtdWJwWkdQOGJBT1BUaU1hSDlFTld1NHNFR2w0bndLcmtWMlIxNUlUSXVvVDk2cUI2aldqdzVpSFlQT1RhX1pSZmNYT3FlTWtqbl9MVlJwOTlTT1JFYXJwbmtSNU9tUDhXQnN6ajc0ci0yZEduQVZOR2xFLWwzcHdSOA?oc=5).*

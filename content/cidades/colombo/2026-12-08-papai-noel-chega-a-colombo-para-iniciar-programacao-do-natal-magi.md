@@ -1,0 +1,11 @@
+---
+title: "Papai Noel chega a Colombo para iniciar programação do Natal Mágico"
+date: 2026-12-08T09:32:56.745972-03:00
+description: "A cidade de Colombo recebe Papai Noel que iniciará as atividades da programação especial do Natal Mágico."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjF2QWhoV0laWU9lR1ZQUklsLUYyb2JGdmwxdnEtSElsMTlKbzFfV05TRVVGa2VSQ242YWJKd2tRV0h0SDFTUkRUbWRzaVRJSzdnYnR2SHN4ZWJkTGtxZThEYWppNW9oOUxKMW9FbGFNUDJXQU1wOWVWN0ZGTmN1VjRHUU5LR1V3Z2xuMHR1eERtUW9jb2l4ZXRqT294NS1x0gGmAUFVX3lxTE1OdGVFemR0NGUwS3JCNFFtSnlzRjlpbjJRbER3T0M3X3dIdGd1RHllYlUzRzRfZFVlUkk3c01DX2FNRDZjLUtJLXIyU2xKeEtiekFPVzVHdlhEQVZsaGxyNWYtbEN4ZlFyMHF2TjdGUW10NFM5cEoxbzJldnVWRjBqOXV5U05iY1lvaFdYa1kteW5yVnlIWllyYS1yWmNSY01LUm1KNmc?oc=5"
+---
+
+Colombo acolheu o personagem tradicional Papai Noel, responsável por abrir a programação do evento Natal Mágico previsto para ocorrer na região.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjF2QWhoV0laWU9lR1ZQUklsLUYyb2JGdmwxdnEtSElsMTlKbzFfV05TRVVGa2VSQ242YWJKd2tRV0h0SDFTUkRUbWRzaVRJSzdnYnR2SHN4ZWJkTGtxZThEYWppNW9oOUxKMW9FbGFNUDJXQU1wOWVWN0ZGTmN1VjRHUU5LR1V3Z2xuMHR1eERtUW9jb2l4ZXRqT294NS1x0gGmAUFVX3lxTE1OdGVFemR0NGUwS3JCNFFtSnlzRjlpbjJRbER3T0M3X3dIdGd1RHllYlUzRzRfZFVlUkk3c01DX2FNRDZjLUtJLXIyU2xKeEtiekFPVzVHdlhEQVZsaGxyNWYtbEN4ZlFyMHF2TjdGUW10NFM5cEoxbzJldnVWRjBqOXV5U05iY1lvaFdYa1kteW5yVnlIWllyYS1yWmNSY01LUm1KNmc?oc=5).*
