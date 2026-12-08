@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Rio Claro ainda deve R$ 1,2 milhão da Lei do IPTU Solidário"
+date: 2026-12-07T21:26:57.744440-03:00
+description: "A prefeitura de Rio Claro está com pendência de R$ 1,2 milhões relacionado à Lei do IPTU Solidário."
+fonte: "Jornal Cidade"
+fonte_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHY2d01xMHRpWktmWFNIRnNsdEgzNHhhRXpZRlZCUkZDR2ltV0FuQnBtdE05OVdWYXpMalBRLV96V0xMMUswU0V5Nk1CLTM0QXFjR0FqWjE3SVFzNDZoWVNURC1id0JRUUpndlNwck85N05FYmNNU2dDNExHWFNfWm54eEROX2t1NU9TSVVlS3NRcGRvSmJIdlhwOWJYQmZJeGRuWlhybV9TZkFOSXFYV9IBtgFBVV95cUxPdV85ekZ5S3ZDLTU1V3c2LWtVSDhPdVJkTkllWExaazRzNG9KRGdjLWFOMTJMLUowT2c0N2hYc3lULW5TSUJWWHBYVUg1bVNnQTBSVWhYaGtVc2RZU29hSk01VWZQMUhhX0NRNlZBOWREYXNUSm1TOC05eDcwYUNnX2k4bEtBM1lnUGRDNGNMRm0wSThNelIwR3JWZUVLY19HeVN0RURxMEEtTjlDalRpQllJcHM5Zw?oc=5"
+---
+
+A Prefeitura Municipal de Rio Claro ainda não pagou o valor de R$ 1,2 milhão que deveria ser destinado à Lei do IPTU Solidário.
+
+*A informação é de Jornal Cidade. [Leia a matéria original](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHY2d01xMHRpWktmWFNIRnNsdEgzNHhhRXpZRlZCUkZDR2ltV0FuQnBtdE05OVdWYXpMalBRLV96V0xMMUswU0V5Nk1CLTM0QXFjR0FqWjE3SVFzNDZoWVNURC1id0JRUUpndlNwck85N05FYmNNU2dDNExHWFNfWm54eEROX2t1NU9TSVVlS3NRcGRvSmJIdlhwOWJYQmZJeGRuWlhybV9TZkFOSXFYV9IBtgFBVV95cUxPdV85ekZ5S3ZDLTU1V3c2LWtVSDhPdVJkTkllWExaazRzNG9KRGdjLWFOMTJMLUowT2c0N2hYc3lULW5TSUJWWHBYVUg1bVNnQTBSVWhYaGtVc2RZU29hSk01VWZQMUhhX0NRNlZBOWREYXNUSm1TOC05eDcwYUNnX2k4bEtBM1lnUGRDNGNMRm0wSThNelIwR3JWZUVLY19HeVN0RURxMEEtTjlDalRpQllJcHM5Zw?oc=5).*
