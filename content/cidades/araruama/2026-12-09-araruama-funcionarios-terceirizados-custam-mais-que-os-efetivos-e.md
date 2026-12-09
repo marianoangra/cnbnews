@@ -1,0 +1,11 @@
+---
+title: "Araruama: Funcionários terceirizados custam mais que os efetivos em gastos com contratos sem licitação"
+date: 2026-12-09T05:59:40.787740-03:00
+description: "Em Araruama, a comparação entre salários dos funcionários efetivos e os valores pagos à empresa contratada pela prefeitura sem licitação revela que os terceirizados custam mais de R$ 72 milhões."
+fonte: "Elizeu Pires"
+fonte_url: "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPUFc1dm5JRFNSSVNGSkx2QTBFMERVV1F0Q2FRWTZXaWpTSkVoeVlaUEI5bHI3QmFobFMxcEtEMnVJX3VxdzRKSTl3R0l6RjhtNXlHWVZOSklva2xQSFlWdzhaazg1aEp4X183cmZDemFaSk1fSkMzaFlXT1BVSktZdkVSLVo5NFRndlFieHAxeVktcEs2djd0ZV9SbWJmQ2dsSXJ3QVFJYWlfYzJoWmx2TDhaMENWdnIwRjZlUlFqYVdNQzFLU2FZSXlzRnBuUW5fbVByWmZ6VFZDNTdYN1BRcVF6SmNKMHBheFZEeFdXYVlUdVRLVmxQM2JqdnB6Zm5wd1NwZHRPSEhRU01BcDd5NXFPZmRwQXUxOGRwSGlqblh5a0xOTV9EcUJ2SGZhVzRNOWN1N1p6NlNIczIwUFVxUUp6SzQ5R3pENXU1TEctR1Zjdw?oc=5"
+---
+
+Araruama registra uma situação em que os funcionário terceirizados da Prefeitura têm custo superior aos efetivos, quando se comparar os salários com os valores pagos à empresa contratada sem licitação, totalizando mais de R$ 72 milhões.
+
+*A informação é de Elizeu Pires. [Leia a matéria original](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPUFc1dm5JRFNSSVNGSkx2QTBFMERVV1F0Q2FRWTZXaWpTSkVoeVlaUEI5bHI3QmFobFMxcEtEMnVJX3VxdzRKSTl3R0l6RjhtNXlHWVZOSklva2xQSFlWdzhaazg1aEp4X183cmZDemFaSk1fSkMzaFlXT1BVSktZdkVSLVo5NFRndlFieHAxeVktcEs2djd0ZV9SbWJmQ2dsSXJ3QVFJYWlfYzJoWmx2TDhaMENWdnIwRjZlUlFqYVdNQzFLU2FZSXlzRnBuUW5fbVByWmZ6VFZDNTdYN1BRcVF6SmNKMHBheFZEeFdXYVlUdVRLVmxQM2JqdnB6Zm5wd1NwZHRPSEhRU01BcDd5NXFPZmRwQXUxOGRwSGlqblh5a0xOTV9EcUJ2SGZhVzRNOWN1N1p6NlNIczIwUFVxUUp6SzQ5R3pENXU1TEctR1Zjdw?oc=5).*
