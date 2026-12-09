@@ -1,0 +1,11 @@
+---
+title: "Jundiaí lança programa de voucher para uniformes escolares com investimento de R$10 milhões"
+date: 2026-12-09T11:11:09.421686-03:00
+description: "A prefeitura do município iniciou um programa que oferece vouchers para famílias adquirirem uniformes escolares, com recursos totais de R$10 milhões."
+fonte: "Prefeitura de Jundiaí"
+fonte_url: "https://news.google.com/rss/articles/CBMiigJBVV95cUxPODFYYkJzQ2VCU056TmRLZU4yOExCRHphTGMwUjd5SXBxV0NpN1ZHYVA2OWRyMTBqTjljMzlCNVVadVhCZmNZNGRpbTVxTjZBX0FwR0RoeTNZUzVEeEZNdUc5UjFwU1pNVXZINUpZeEZabWxsb0FFYS0waDg0bU5YdkkxMTIxak9WTTZROTVKRWRmMFZmWktHQy1oNnJBREJFRHBxS2Qxbm9iN2tXbWVlZGpGVkpOdEgwZkluYXRBd0FYazliUEFyUVNzdllDWk5NYzJRenJEYjFFYjhMVkYwOVNEakdBQnFuVUxTU2FIVkZudmcxOXBWUkp0cDcyc2JRSVZLQTJ6RlRVZw?oc=5"
+---
+
+Jundiaí lançará um programa que permite às famílias escolherem uniformes escolares utilizando vouchers financiados por uma investimento total de R$10 milhões.
+
+*A informação é de Prefeitura de Jundiaí. [Leia a matéria original](https://news.google.com/rss/articles/CBMiigJBVV95cUxPODFYYkJzQ2VCU056TmRLZU4yOExCRHphTGMwUjd5SXBxV0NpN1ZHYVA2OWRyMTBqTjljMzlCNVVadVhCZmNZNGRpbTVxTjZBX0FwR0RoeTNZUzVEeEZNdUc5UjFwU1pNVXZINUpZeEZabWxsb0FFYS0waDg0bU5YdkkxMTIxak9WTTZROTVKRWRmMFZmWktHQy1oNnJBREJFRHBxS2Qxbm9iN2tXbWVlZGpGVkpOdEgwZkluYXRBd0FYazliUEFyUVNzdllDWk5NYzJRenJEYjFFYjhMVkYwOVNEakdBQnFuVUxTU2FIVkZudmcxOXBWUkp0cDcyc2JRSVZLQTJ6RlRVZw?oc=5).*
