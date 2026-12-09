@@ -1,0 +1,11 @@
+---
+title: "Filmes de Santa Cruz do Capibaribe serão exibidos no Cinema São Luiz neste domingo"
+date: 2026-12-09T16:22:15.984921-03:00
+description: "O cinema São Luiz em Santa Cruz do Capibaribe receberá filmes locais este domingo, dia 13."
+fonte: "Folha PE"
+fonte_url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGY5NzkwdXU0MC1NcUdPbDZNd3lqMjNtNk1MYVI5UXJVbWRtR2xIbHFFN1oyYUpIYnBVc09FejJucGQ0SE9IaklrcEQ3VUl6X3hjVGx5YVRacmZ5Y183cEFBeDhIY2UyazN4YXVPUFhRaEUxcGlmbk1GWHVzd19ON21qd2dKT0FUaWZPbFdoVTI4UDRl0gGaAUFVX3lxTE1lN3ItTTU3WnRlYVFOcUVIdGwzWlJuWnIzYXBDMjFYVjY0UmdnS044WTBYR2Fnc2lyY0FYNnlpeC01RnlnLUhzQXpmSnJUSXFtbVRvXzVrYUhuWHlMUDlHaGxFbTB3TW5ITlRCeG1MWS02T0M1dEhOd1lIbS1FVWNEQkozRkNZMzVmNnJ4dHB3RXdvZGh1ZjlaV2c?oc=5"
+---
+
+Santa Cruz do Capibaribe terá filmes de sua região exibidos no Cinema São Luiz durante o fim de semana, com a apresentação prevista para ocorrer neste domingo (13).
+
+*A informação é de Folha PE. [Leia a matéria original](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGY5NzkwdXU0MC1NcUdPbDZNd3lqMjNtNk1MYVI5UXJVbWRtR2xIbHFFN1oyYUpIYnBVc09FejJucGQ0SE9IaklrcEQ3VUl6X3hjVGx5YVRacmZ5Y183cEFBeDhIY2UyazN4YXVPUFhRaEUxcGlmbk1GWHVzd19ON21qd2dKT0FUaWZPbFdoVTI4UDRl0gGaAUFVX3lxTE1lN3ItTTU3WnRlYVFOcUVIdGwzWlJuWnIzYXBDMjFYVjY0UmdnS044WTBYR2Fnc2lyY0FYNnlpeC01RnlnLUhzQXpmSnJUSXFtbVRvXzVrYUhuWHlMUDlHaGxFbTB3TW5ITlRCeG1MWS02T0M1dEhOd1lIbS1FVWNEQkozRkNZMzVmNnJ4dHB3RXdvZGh1ZjlaV2c?oc=5).*
