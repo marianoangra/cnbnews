@@ -1,0 +1,11 @@
+---
+title: "Divinópolis fecha UBS após servidores infectados por sarna humana"
+date: 2026-12-09T10:51:24.925655-03:00
+description: "A unidade de saúde da cidade de Divinópolis fechou temporariamente devido a casos de infecção por sarna humana entre seus funcionários."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGFuYXpmYUNlZVRab0Iza2oxNG11VVE4eThtekp3VTMzcG94NmpnMk9yQzIyMDVnWU42UTRNbi1YWWEwYlpSWGxBMkFFV0p1a0ltdFBLWWxLR1dGS0k5SXlwaDc2eUVidXJfR2RhX3RxWHpobUVxZVgxX0NJakpXU0FxMGZ2ZEpoNW01MDZUa2k0OGJUOVpGYmZ1d0hOSk9mU3RMQW8yVkoya1Z4ZXBDa3RLeTAwVDdzRGtjbXhIV2VtWl9KanlXWXRjZ1RJZ29OVEpCa1hQZjlZVnRnMTRNbnRZZzJnU1FnSmhGNWo4RGt4WlhvMW1oczdWR1I?oc=5"
+---
+
+Uma unidade básica de saúde em Divinópolis encerrou suas atividades temporariamente após confirmar que servidores da instituição estavam infectados com sarna humana.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGFuYXpmYUNlZVRab0Iza2oxNG11VVE4eThtekp3VTMzcG94NmpnMk9yQzIyMDVnWU42UTRNbi1YWWEwYlpSWGxBMkFFV0p1a0ltdFBLWWxLR1dGS0k5SXlwaDc2eUVidXJfR2RhX3RxWHpobUVxZVgxX0NJakpXU0FxMGZ2ZEpoNW01MDZUa2k0OGJUOVpGYmZ1d0hOSk9mU3RMQW8yVkoya1Z4ZXBDa3RLeTAwVDdzRGtjbXhIV2VtWl9KanlXWXRjZ1RJZ29OVEpCa1hQZjlZVnRnMTRNbnRZZzJnU1FnSmhGNWo4RGt4WlhvMW1oczdWR1I?oc=5).*
