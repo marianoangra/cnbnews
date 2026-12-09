@@ -1,0 +1,11 @@
+---
+title: "Jequié realiza capacitação para permissionários de praças públicas em boas práticas alimentares"
+date: 2026-12-09T08:40:59.459068-03:00
+description: "A Prefeitura de Jequié conduz atividade educativa destinada a permissionários das praças públicas sobre técnicas adequadas na preparação e manipulação de alimentos."
+fonte: "Prefeitura Municipal de Jequié"
+fonte_url: "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdGgtNDJ2dkZ5bTV1YVNsLU1zZ0lUOUEzOEtMdFpJSWllS0dZQnBXV0dRYXZfdDdaTl9Ld3hsMG43ZTVVUjRVaGUtYnVmVkxCLVVtZnNjbHE1aTBoT1MtX3B2Z2dHRVRMVE0zOEI2czN6X3dLR2FteEttdzdGTzhSdkpnSFZSWmlfdmJKMW40T1V4VE5vMXdMZG1RWkk3Qlo1VE9tZDg0ZDN1eng4aXZqQ0U2V2k2aDFubDlfRnBJNk5UN0NmSElPRk5ha0hpbkJ2ZjYzYlRfczZPYlZtMUJld2tyNUgzWENoaGpXcDFTTnlFMlVIajlrQWlPMS1Mc3JaVklmTUZZUUs5Ujl2N25v?oc=5"
+---
+
+O município de Jequié promoveu uma capacitação específica para os permissionários responsáveis pelas praças públicas, abordando as boas práticas necessárias no processo de manipulação de alimentos.
+
+*A informação é de Prefeitura Municipal de Jequié. [Leia a matéria original](https://news.google.com/rss/articles/CBMijwJBVV95cUxNdGgtNDJ2dkZ5bTV1YVNsLU1zZ0lUOUEzOEtMdFpJSWllS0dZQnBXV0dRYXZfdDdaTl9Ld3hsMG43ZTVVUjRVaGUtYnVmVkxCLVVtZnNjbHE1aTBoT1MtX3B2Z2dHRVRMVE0zOEI2czN6X3dLR2FteEttdzdGTzhSdkpnSFZSWmlfdmJKMW40T1V4VE5vMXdMZG1RWkk3Qlo1VE9tZDg0ZDN1eng4aXZqQ0U2V2k2aDFubDlfRnBJNk5UN0NmSElPRk5ha0hpbkJ2ZjYzYlRfczZPYlZtMUJld2tyNUgzWENoaGpXcDFTTnlFMlVIajlrQWlPMS1Mc3JaVklmTUZZUUs5Ujl2N25v?oc=5).*
