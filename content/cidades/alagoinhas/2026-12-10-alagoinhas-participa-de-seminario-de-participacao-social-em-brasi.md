@@ -1,0 +1,11 @@
+---
+title: "Alagoinhas participa de seminário de participação social em Brasília com experiência do orçamento participativo"
+date: 2026-12-10T13:16:52.898632-03:00
+description: "A prefeitura de Alagoinhas compartilhou sua prática de orçamento participativo durante um evento de participação social realizado na capital federal."
+fonte: "Prefeitura de Alagoinhas"
+fonte_url: "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc0FUdzBVcUVDR2FDNzhRc2x4ZTFxdkd4SkhrbHJMWlFmNzV6aWZrTDIweU42MzhPNVYxUk5vTDItVzVyeGs1R1RNM1diX2VsaXNKcVNxSlczUi1kV1hJUWpXT1RFLWh6MFM4ODFWSEdaRkt5YUd2STl6UkIwSUhYMUZncHktbGNWMHdaUF8yR20tVWplSVJ6TTJHMmYwcmhtTmd2czVPdzhFcUxwNGF4T0VlNmN4WHJzbTlJTGppamtlTUE0c05WdFRSamV3Y2FYdnVtU001a0xxTEpMWEMwd2p4czFpR0NoNXFma3NubF8yRFU0Z2tuZmZUVmhsMFpjZm5aZ00wQnJLNGs?oc=5"
+---
+
+A administração municipal de Alagoinhas esteve presente em seminário sobre participação social em Brasília, onde apresentou a experiência adotada no processo de elaboração do orçamento participativo.
+
+*A informação é de Prefeitura de Alagoinhas. [Leia a matéria original](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc0FUdzBVcUVDR2FDNzhRc2x4ZTFxdkd4SkhrbHJMWlFmNzV6aWZrTDIweU42MzhPNVYxUk5vTDItVzVyeGs1R1RNM1diX2VsaXNKcVNxSlczUi1kV1hJUWpXT1RFLWh6MFM4ODFWSEdaRkt5YUd2STl6UkIwSUhYMUZncHktbGNWMHdaUF8yR20tVWplSVJ6TTJHMmYwcmhtTmd2czVPdzhFcUxwNGF4T0VlNmN4WHJzbTlJTGppamtlTUE0c05WdFRSamV3Y2FYdnVtU001a0xxTEpMWEMwd2p4czFpR0NoNXFma3NubF8yRFU0Z2tuZmZUVmhsMFpjZm5aZ00wQnJLNGs?oc=5).*

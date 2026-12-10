@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Caxias do Sul abre inscrições para Financiarte 2026"
+date: 2026-12-10T15:31:50.354933-03:00
+description: "A prefeitura de Caxias do Sul iniciará as inscrições para o evento Financiarte em sexta-feira."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMinAJBVV95cUxQTWJqcXVSUFp6R1hCejlxQUU1N1RNYWhGWkNYWWxPQllCa1pWd1NNVGFYcFRMc1F4N1pVWHRESUJDa0xaeVlqai0xdHdSQUxUbmE1M2FrcmF3N0lTT3NPZmZzUjJvbmZJdm9kcm91V2pmc1VibUdiNklwM3YwLWtIV1NqZ0FyQWgwWWpwU1BnWWlMWnZtSG1zeF94TXZQSUJrYWJNaFhPay1SV2RTb0tjQmF0WmdhVmtqOE5nOEJSNEFXSllVSGp1YWxXUG03aTNwbEdYVTdFeU9XN0M2Uk43cC0wWHRMeE1KVGZuenItRndWNnl0bFM5Yzc3SVRnYlBiQk1qaGk3M3NHSEZuNHhkQlhQTjVNcDFpVkNxRA?oc=5"
+---
+
+A Prefeitura Municipal de Caxias do Sul está abrindo, nesta sexta-feira, as inscrições para o programa Financiarte 2026.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMinAJBVV95cUxQTWJqcXVSUFp6R1hCejlxQUU1N1RNYWhGWkNYWWxPQllCa1pWd1NNVGFYcFRMc1F4N1pVWHRESUJDa0xaeVlqai0xdHdSQUxUbmE1M2FrcmF3N0lTT3NPZmZzUjJvbmZJdm9kcm91V2pmc1VibUdiNklwM3YwLWtIV1NqZ0FyQWgwWWpwU1BnWWlMWnZtSG1zeF94TXZQSUJrYWJNaFhPay1SV2RTb0tjQmF0WmdhVmtqOE5nOEJSNEFXSllVSGp1YWxXUG03aTNwbEdYVTdFeU9XN0M2Uk43cC0wWHRMeE1KVGZuenItRndWNnl0bFM5Yzc3SVRnYlBiQk1qaGk3M3NHSEZuNHhkQlhQTjVNcDFpVkNxRA?oc=5).*
