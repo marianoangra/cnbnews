@@ -1,0 +1,12 @@
+---
+title: "Motociclista falece e esposa é internada em acidente na cidade de Ananindeua"
+date: 2026-12-10T10:08:48.991154-03:00
+description: "Um motociclista morreu e sua esposa foi hospitalizada após um acidente que ocorreu em Ananindeua."
+fonte: "DOL"
+fonte_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnVRWEJub1lZa3pKZEp4TlpDVXFXdDAxVVVjM1Z1YUZ1NHJYaEkzVnRJY2xjcC1HQ2pHeHBNRk8xTU1JMDlZWktTOV9sb0ZLNEdfN1NfdTIwd3BZcHdUVXRHZHBNbGE2UHpFYkhjQ0o3MXFyeXcyT3lNQWdJZkdNUjY1TGxUSlN1U2RQWEQ0akViNXpTNmlUZVlETnBrUVY2b0tndmw5SnJSQS01R2VR0gG3AUFVX3lxTE95dWtvdHhzSnlqLUlTRzhlTGhtX05BRk9rbWJNRFdiVzJITnNYWm1Mc3ZXbGNQN0RBNFR5cEZOUzZGQVlMbU94N0RxUVQtNzI3am1QT20wdTZGaE1oTmNGT285Ukk1azBsS0JZa2xXZmRvc0FVaUI4djFNN2daV3RUNkY1bWstblExbWl0RW9ySzduRWJDRkctY3MxdXp0QkdiaElHU2NQV2hPUVFQc3k1N3BsQjhoSQ?oc=5"
+foto_banco: "/fotos/ananindeua/ananindeua-11.jpg"
+---
+
+Em uma situação trágica, um motociclista perdeu a vida e sua esposa teve de ser internada no hospital após sofrer um acidente na cidade de Ananindeua.
+
+*A informação é de DOL. [Leia a matéria original](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnVRWEJub1lZa3pKZEp4TlpDVXFXdDAxVVVjM1Z1YUZ1NHJYaEkzVnRJY2xjcC1HQ2pHeHBNRk8xTU1JMDlZWktTOV9sb0ZLNEdfN1NfdTIwd3BZcHdUVXRHZHBNbGE2UHpFYkhjQ0o3MXFyeXcyT3lNQWdJZkdNUjY1TGxUSlN1U2RQWEQ0akViNXpTNmlUZVlETnBrUVY2b0tndmw5SnJSQS01R2VR0gG3AUFVX3lxTE95dWtvdHhzSnlqLUlTRzhlTGhtX05BRk9rbWJNRFdiVzJITnNYWm1Mc3ZXbGNQN0RBNFR5cEZOUzZGQVlMbU94N0RxUVQtNzI3am1QT20wdTZGaE1oTmNGT285Ukk1azBsS0JZa2xXZmRvc0FVaUI4djFNN2daV3RUNkY1bWstblExbWl0RW9ySzduRWJDRkctY3MxdXp0QkdiaElHU2NQV2hPUVFQc3k1N3BsQjhoSQ?oc=5).*
