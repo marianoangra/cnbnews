@@ -1,0 +1,11 @@
+---
+title: "Estudantes municipais de Feira de Santana competem em evento internacional de polo aquático em São Paulo"
+date: 2026-12-10T16:26:26.782678-03:00
+description: "Alunos da rede municipal de Feira de Santana participaram de um evento internacional de polo aquático que ocorreu na capital paulista."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRGNOOV9VX0JNMm92S3Y2TXZJQzFtbV9scTB5b1Npem9CTVF2enFkVlVtNk94cHJxdTRueXpmTThCQUsxZ1BMZmFnZFJXYXFvWXZuRWFXRldLRWdJUE1JemwtcS1oX092LWlKWlVpYThvel9sNVJoUUQyd2RoX0E3ZjR4allPcVN2VUZuWWlBdHhiVHBvN25hdkFyaHl3RjFJZS0zdHBRQ25BYmpDYS1VX2U5R01wNUpnTjhqcjZSS2NCX3FGUFZPbVB2X2FlWFRGVm5NMFFIUE1jN1ZaUVlrM1JNTVJlaFU5RW1IOGZ0S3pCRm1wV0tfMnJhcy03RFB5Z1NkYTZPdXUxV0tEWWowajUxV1VxSXg4SEJRMGxiS1NYZFFkQ3pkQjlUY2hrWjlVTWQtWkxjMGVPMllMRmVQWWIzUHo1N0Z3VVRiMWFEOA?oc=5"
+---
+
+Os estudantes da rede municipal de Feira de Santana estiveram envolvidos com uma competição internacional de polo aquático em São Paulo, conforme informado pela prefeitura.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMizwJBVV95cUxNRGNOOV9VX0JNMm92S3Y2TXZJQzFtbV9scTB5b1Npem9CTVF2enFkVlVtNk94cHJxdTRueXpmTThCQUsxZ1BMZmFnZFJXYXFvWXZuRWFXRldLRWdJUE1JemwtcS1oX092LWlKWlVpYThvel9sNVJoUUQyd2RoX0E3ZjR4allPcVN2VUZuWWlBdHhiVHBvN25hdkFyaHl3RjFJZS0zdHBRQ25BYmpDYS1VX2U5R01wNUpnTjhqcjZSS2NCX3FGUFZPbVB2X2FlWFRGVm5NMFFIUE1jN1ZaUVlrM1JNTVJlaFU5RW1IOGZ0S3pCRm1wV0tfMnJhcy03RFB5Z1NkYTZPdXUxV0tEWWowajUxV1VxSXg4SEJRMGxiS1NYZFFkQ3pkQjlUY2hrWjlVTWQtWkxjMGVPMllMRmVQWWIzUHo1N0Z3VVRiMWFEOA?oc=5).*

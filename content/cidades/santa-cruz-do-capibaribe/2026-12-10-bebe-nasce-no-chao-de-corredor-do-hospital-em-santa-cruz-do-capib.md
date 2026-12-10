@@ -1,0 +1,11 @@
+---
+title: "Bebê nasce no chão de corredor do hospital em Santa Cruz do Capibaribe"
+date: 2026-12-10T14:25:51.461604-03:00
+description: "Um bebê foi nascido no chão de um corredor de hospital na cidade de Santa Cruz do Capibaribe, sendo posteriormente transferido para o Recife."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRjBlQ0dXMHJITTAxOWVUZGxfODRVNUtDYTFKNHZkT3JRY2NPdGtEV1RUU3RPdV80cjRrTHJHeVR1Y1NyQ1BjamY1VnpQWDlESFFKN1FxYU9RQTh6VlNtZXFfNFRLWEZBU244dXVsb1JOai1GaWV4d0VyQlE3RmNSVUlGRDFJVUlfZ0NGYlNlckU0T3FIbHVUWWZjR1Y3VTk5YzNaRFhmV2pRMzNFWGR6NTMxNVR1WVMyeS12RUJ3ZDVxOVprWE12cGYxYWZLRmVFUndxb1dzUUxkM200SUo2T2U2RnQtY3J6Rnl3dlFNcWN6Y2xsZkpLYkEyQV8yRzI0TDB4cTZXT1RNOFhKWGdrcWRPTG1BZXRDSXZtdlRJVVJZUnZ4ZTNzT0JlNA?oc=5"
+---
+
+Em Santa Cruz do Capibaribe, um bebê nasceu diretamente no chão de um corredor de hospital e foi rapidamente transferido para o Recife.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRjBlQ0dXMHJITTAxOWVUZGxfODRVNUtDYTFKNHZkT3JRY2NPdGtEV1RUU3RPdV80cjRrTHJHeVR1Y1NyQ1BjamY1VnpQWDlESFFKN1FxYU9RQTh6VlNtZXFfNFRLWEZBU244dXVsb1JOai1GaWV4d0VyQlE3RmNSVUlGRDFJVUlfZ0NGYlNlckU0T3FIbHVUWWZjR1Y3VTk5YzNaRFhmV2pRMzNFWGR6NTMxNVR1WVMyeS12RUJ3ZDVxOVprWE12cGYxYWZLRmVFUndxb1dzUUxkM200SUo2T2U2RnQtY3J6Rnl3dlFNcWN6Y2xsZkpLYkEyQV8yRzI0TDB4cTZXT1RNOFhKWGdrcWRPTG1BZXRDSXZtdlRJVVJZUnZ4ZTNzT0JlNA?oc=5).*
