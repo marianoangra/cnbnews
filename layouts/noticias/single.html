@@ -57,12 +57,26 @@
   </div>
   {{ $l := partial "link-capa.html" . }}{{ $f := false }}{{ with $l.banco }}{{ $f = partial "foto.html" (dict "p" $ "slug" . "ed" (partial "editoria.html" $)) }}{{ end }}
   {{ with $f }}<figure><img class="ph" src="{{ .arquivo | absURL }}" alt="{{ .legenda }}" width="1280" height="720">{{ partial "foto-cred.html" . }}</figure>{{ end }}
-  <div class="corpo">{{ .Content }}</div>
+  {{ $ed := partial "editoria.html" . }}
+  {{ $todas := where .CurrentSection.RegularPages.ByDate.Reverse "Permalink" "ne" .Permalink }}
+  {{ $rel := $todas }}{{ with .Params.categoria }}{{ $rel = where $todas "Params.categoria" . }}{{ end }}
+  {{ if lt (len $rel) 5 }}{{ $rel = $todas }}{{ end }}
+  {{ $rel = first 5 $rel }}
+  {{ $leia := dict }}{{ range first 1 $rel }}{{ $leia = dict "leia_url" .RelPermalink "leia_titulo" .Title }}{{ end }}
+  <div class="corpo">{{ partial "corpo-materia.html" (merge (dict "p" .) $leia) }}</div>
   <div class="fonte">
     {{ with .Params.fonte }}<span><b>Fonte original:</b> {{ with $.Params.fonte_url }}<a href="{{ . }}" rel="nofollow noopener" target="_blank">{{ $.Params.fonte }}</a>{{ else }}{{ . }}{{ end }}</span>{{ end }}
     <span>Viu um erro? <a href="/contato/">Avise a redação</a>.</span>
   </div>
+  {{ if and (ne $ed "policia") (ge .WordCount 120) }}{{ partial "anuncio.html" (dict "tipo" "fim") }}{{ end }}
   {{ partial "newsletter.html" (dict "variante" "fim") }}
+  {{ $outras := $rel }}{{ if and $leia (ge (len (split (string .Content) "</p>")) 7) }}{{ $outras = after 1 $rel }}{{ else }}{{ $outras = first 4 $rel }}{{ end }}
+  {{ with $outras }}
+  <section class="leia" aria-label="Leia também">
+    <div class="bloco-t">Leia também</div>
+    {{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  </section>
+  {{ end }}
   <div class="wa-bar"><span>Mande para alguém</span><button class="btn wa" type="button" data-wa>{{ partial "icone-wa.html" }}WhatsApp</button></div>
 </article>
 {{ end }}
