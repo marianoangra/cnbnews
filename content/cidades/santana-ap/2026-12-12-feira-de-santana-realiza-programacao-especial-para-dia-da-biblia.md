@@ -1,0 +1,11 @@
+---
+title: "Feira de Santana realiza programação especial para Dia da Bíblia entre sexta e domingo"
+date: 2026-12-12T14:01:15.733047-03:00
+description: "A cidade realizará atividades específicas em homenagem ao Dia da Bíblia durante os dias 11, 12 e 13 do mês atual."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdUJaa0VBcENsZ1RMMkE4QW5LdkR1aGZkNVpMb2FmbGQwTDN0T3ppQmQ2cEt6eWRIcUdtSEFqVTNxQ2VTYlNKOFFra283dmZiY1JCWXRiM1NlOHRsWnJyYlN5WFN3S05rWVl1Y25LM1pNMGZMdXM0YXd6aXdBUUpfRVVaX2M2dEpyUDFfdmF6M2NTRE5CNUtpOGRXcC1jdV9MeVVLU0NXNzJqdXZMLW5BSDRpR01uazRNX19pdzBPTmFtVmlJcjVQd3VIUV8tWDdIckZrRHpXVFhhYnhneU1McDNDdjJtYWRfbm1BN2taNTNnQ1FKYlk2UHVSZkw1UVpyMXY5bGpqZV9SdkxMekh1Ym9HN1JuQTRMZm02cFNQZjN3WFAzT1ZNRXNCLXpWVy00UGdMUm5RZlJMTjJDNzRMUEQtUDRnbDJJMGpLMHdEM2h6NnBCcTZLaVk3aTU4VEFzNnJSMHZqVQ?oc=5"
+---
+
+Feira de Santana terá eventos especiais para celebrar o Dia da Bíblia entre sexta-feira (11) e domingo (13), com programação voltada para a data religiosa.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdUJaa0VBcENsZ1RMMkE4QW5LdkR1aGZkNVpMb2FmbGQwTDN0T3ppQmQ2cEt6eWRIcUdtSEFqVTNxQ2VTYlNKOFFra283dmZiY1JCWXRiM1NlOHRsWnJyYlN5WFN3S05rWVl1Y25LM1pNMGZMdXM0YXd6aXdBUUpfRVVaX2M2dEpyUDFfdmF6M2NTRE5CNUtpOGRXcC1jdV9MeVVLU0NXNzJqdXZMLW5BSDRpR01uazRNX19pdzBPTmFtVmlJcjVQd3VIUV8tWDdIckZrRHpXVFhhYnhneU1McDNDdjJtYWRfbm1BN2taNTNnQ1FKYlk2UHVSZkw1UVpyMXY5bGpqZV9SdkxMekh1Ym9HN1JuQTRMZm02cFNQZjN3WFAzT1ZNRXNCLXpWVy00UGdMUm5RZlJMTjJDNzRMUEQtUDRnbDJJMGpLMHdEM2h6NnBCcTZLaVk3aTU4VEFzNnJSMHZqVQ?oc=5).*
