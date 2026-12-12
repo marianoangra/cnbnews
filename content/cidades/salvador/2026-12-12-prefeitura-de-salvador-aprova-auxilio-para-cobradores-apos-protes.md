@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Salvador aprova auxílio para cobradores após protesto com atrasos na saída de ônibus"
+date: 2026-12-12T14:11:10.444985-03:00
+description: "A prefeitura de Salvador decidiu conceder um auxílio financeiro aos cobradores de ônibus depois que houve manifestação por atrasos nas saídas dos veículos."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdndFb2xmQWlpbWtWbllQbWF5bGVNdGJFVmdXVXBDYTZzUTRjNG5vUWhWWS1FRW1ZdDVZdG84UmVESnpyQlNic1lPMVRPdDdsdTJXT2Y1ajh5ejlIRFhPbTdUU2trWlR0MWVsWTAzNkwzU2ROMnFyaUl6dTV4M2xKOGdXdUR1cUh0VUF0dkdB0gGcAUFVX3lxTE9lZTljZUxMaWZjcXc3WVI3dmozd1ZjeFoxNzJlWEJ4VVZYZ0FFR1dvYzFIYnl3ZTBpWVBJelFRc2pKUE1BUzJub2dUYlFDOFpGZC1hdkdLYVlGZkVJWkJCSDdOQjRwTWYxRUR2WjJycUlpMjhlMUlkSUdVU0NiOFoyem05dkd0T2Eyal9jRUJONWNsMVM2WHRCWlVteg?oc=5"
+---
+
+A administração municipal do Salvador anunciou a aprovação de um benefício para os cobradores de ônibus após ocorrerem protestos relacionados ao atraso na saída dos transportes públicos.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdndFb2xmQWlpbWtWbllQbWF5bGVNdGJFVmdXVXBDYTZzUTRjNG5vUWhWWS1FRW1ZdDVZdG84UmVESnpyQlNic1lPMVRPdDdsdTJXT2Y1ajh5ejlIRFhPbTdUU2trWlR0MWVsWTAzNkwzU2ROMnFyaUl6dTV4M2xKOGdXdUR1cUh0VUF0dkdB0gGcAUFVX3lxTE9lZTljZUxMaWZjcXc3WVI3dmozd1ZjeFoxNzJlWEJ4VVZYZ0FFR1dvYzFIYnl3ZTBpWVBJelFRc2pKUE1BUzJub2dUYlFDOFpGZC1hdkdLYVlGZkVJWkJCSDdOQjRwTWYxRUR2WjJycUlpMjhlMUlkSUdVU0NiOFoyem05dkd0T2Eyal9jRUJONWNsMVM2WHRCWlVteg?oc=5).*

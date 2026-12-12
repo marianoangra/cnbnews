@@ -1,0 +1,11 @@
+---
+title: "Recife injeta R$ 618 milhões na economia com pagamento do 13º salário e décimo terceiro salário de dezembro"
+date: 2026-12-12T03:17:18.725066-03:00
+description: "A cidade do Recife destinou R$ 618 milhões para a economia local por meio do pagamento do 13º salário e do salário de dezembro."
+fonte: "Jamildo"
+fonte_url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0VCTktMb3czWURUX1lCVVBxaGo3OW9oOEJWazBJd096OUFFX2R1NnFzMWoxOW5IZnlySTdyREVBT2VCNmltUEJOMjE3aVZIT3E1RndYc2Yxa1lpUmQzZU0tYTRIby1udWlGbklhU3hOT0JMSDVFTThfc2E3UGVFdWgyMmQwMjJxbWl5bnJqN092djEtSlZXdmhQOWM0OHhnZU1yRNIBqgFBVV95cUxNVEJPVy1ONU05elNiM2kyNnZDZk9VZVZieGJJdWVvbXhXdElueVBPeGctaVg2SzB4V3NrYl9VVzF5UGFhYzB6Q2Z6LXF4Qjd6WnNaWFFtWUpNcFNLQlRFV0ppX3l0MkxvMlBqSzBHQ1k1bGhHVUg4S2tJNGJzcXBZaURrcHZwYkpsZ3hBZHY3amJNWTlyT0NyQVVuMC10OXA2eHdLWXNHRk5zQQ?oc=5"
+---
+
+Recife realizou o pagamento do 13º salário e do salário de dezembro, injetando um total de R$ 618 milhões na economia da cidade.
+
+*A informação é de Jamildo. [Leia a matéria original](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0VCTktMb3czWURUX1lCVVBxaGo3OW9oOEJWazBJd096OUFFX2R1NnFzMWoxOW5IZnlySTdyREVBT2VCNmltUEJOMjE3aVZIT3E1RndYc2Yxa1lpUmQzZU0tYTRIby1udWlGbklhU3hOT0JMSDVFTThfc2E3UGVFdWgyMmQwMjJxbWl5bnJqN092djEtSlZXdmhQOWM0OHhnZU1yRNIBqgFBVV95cUxNVEJPVy1ONU05elNiM2kyNnZDZk9VZVZieGJJdWVvbXhXdElueVBPeGctaVg2SzB4V3NrYl9VVzF5UGFhYzB6Q2Z6LXF4Qjd6WnNaWFFtWUpNcFNLQlRFV0ppX3l0MkxvMlBqSzBHQ1k1bGhHVUg4S2tJNGJzcXBZaURrcHZwYkpsZ3hBZHY3amJNWTlyT0NyQVVuMC10OXA2eHdLWXNHRk5zQQ?oc=5).*

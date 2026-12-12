@@ -1,0 +1,11 @@
+---
+title: "Duque de Caxias participa de articulação metropolitana para fortalecer desenvolvimento urbano e inclusão produtiva"
+date: 2026-12-12T02:04:50.681975-03:00
+description: "A prefeitura do município está envolvida em iniciativas metropolitanas visando reforçar o crescimento urbano e a participação social na região."
+fonte: "Prefeitura Municipal de Duque de Caxias"
+fonte_url: "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeml1VXNwNElkbGlTVzdwRml0blgwbFp2Q1hLYjZjM0czWUpYOFpoUkRqdExTdjc1N1NJUFhjNTJ5V3ZCTVNZMERWc2JJSWl2eERZTHJlNEM1a3FBRW14M01jckNYZllIRWlLMjVPVkgxWG5NaXVMSXB5Vjc2TkoyVm0xUE96UkY4alhVQks4Y2hLTzRwRlJ0YjZUbHRZUU11UXdRYnBsWUVmUmE3TUNiWC1rbFBsdTNpcTRMSW43bjh4Wlc1N2tsQVhNOFlSbnIyWHR5eFJrZVdVZ3d5UUpBenc2TzJidlJseUFua0JKOFJvcVNLeFdFeW1UczVKTEE?oc=5"
+---
+
+Duque de Caxias integra processo de articulação metropolitana com objetivo de fortalecer desenvolvimento urbano e inclusão socioproductiva, conforme informado pela prefeitura.
+
+*A informação é de Prefeitura Municipal de Duque de Caxias. [Leia a matéria original](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeml1VXNwNElkbGlTVzdwRml0blgwbFp2Q1hLYjZjM0czWUpYOFpoUkRqdExTdjc1N1NJUFhjNTJ5V3ZCTVNZMERWc2JJSWl2eERZTHJlNEM1a3FBRW14M01jckNYZllIRWlLMjVPVkgxWG5NaXVMSXB5Vjc2TkoyVm0xUE96UkY4alhVQks4Y2hLTzRwRlJ0YjZUbHRZUU11UXdRYnBsWUVmUmE3TUNiWC1rbFBsdTNpcTRMSW43bjh4Wlc1N2tsQVhNOFlSbnIyWHR5eFJrZVdVZ3d5UUpBenc2TzJidlJseUFua0JKOFJvcVNLeFdFeW1UczVKTEE?oc=5).*
