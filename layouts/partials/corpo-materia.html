@@ -1,0 +1,20 @@
+{{- /* Corpo da matéria com anúncio depois do 2º parágrafo e "Leia também" depois do 4º.
+  dict: p = página; leia_url / leia_titulo = matéria indicada (opcionais).
+  Anúncio só com 4+ parágrafos e nunca em Polícia; "Leia também" só com 6+ parágrafos. */ -}}
+{{- $c := .p.Content -}}
+{{- $ads := and (ne (partial "editoria.html" .p) "policia") (ge .p.WordCount 120) -}}
+{{- $partes := split (string $c) "</p>" -}}
+{{- $n := sub (len $partes) 1 -}}
+{{- if lt $n 4 -}}
+{{ $c }}
+{{- else -}}
+{{- range $i, $t := $partes -}}
+{{ $t | safeHTML }}{{ if lt $i $n }}</p>{{ end }}
+{{- if and (eq $i 1) $ads }}
+{{ partial "anuncio.html" (dict "tipo" "meio") }}
+{{- end -}}
+{{- if and (eq $i 3) (ge $n 6) $.leia_url }}
+<aside class="leia-meio"><b>Leia também</b><a href="{{ $.leia_url }}">{{ $.leia_titulo }}</a></aside>
+{{- end -}}
+{{- end -}}
+{{- end -}}

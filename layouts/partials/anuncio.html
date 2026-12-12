@@ -1,0 +1,8 @@
+{{- /* Bloco fixo do AdSense (pub-3552150640937820). tipo "meio" = In-article 4265508947; "fim" = display responsivo 2952427279. O script adsbygoogle.js já vem no <head> do baseof. Nunca chamar em Polícia (conteúdo sensível). */ -}}
+<div class="anuncio anuncio-{{ .tipo }}"><span class="anuncio-t">Publicidade</span>
+{{- if eq .tipo "meio" }}
+<ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-3552150640937820" data-ad-slot="4265508947"></ins>
+{{- else }}
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3552150640937820" data-ad-slot="2952427279" data-ad-format="auto" data-full-width-responsive="true"></ins>
+{{- end }}
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

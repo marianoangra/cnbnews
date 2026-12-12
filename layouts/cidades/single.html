@@ -58,13 +58,16 @@
     </div>
   </div>
   {{ with $f }}<figure><img class="ph" src="{{ .arquivo | absURL }}" alt="{{ .legenda }}" width="1280" height="720">{{ partial "foto-cred.html" . }}</figure>{{ end }}
-  <div class="corpo">{{ .Content }}</div>
+  {{ $rel := first 5 (where (where .Parent.Pages "WordCount" "ge" 120).ByDate.Reverse "Permalink" "ne" .Permalink) }}
+  {{ $leia := dict }}{{ range first 1 $rel }}{{ $leia = dict "leia_url" (printf "%s%s/" $base (path.Base .RelPermalink)) "leia_titulo" .Title }}{{ end }}
+  <div class="corpo">{{ partial "corpo-materia.html" (merge (dict "p" .) $leia) }}</div>
   <div class="fonte">
     {{ if .Params.fonte }}<span><b>Fonte original:</b> {{ if .Params.fonte_url }}<a href="{{ .Params.fonte_url }}" rel="nofollow noopener" target="_blank">{{ .Params.fonte }}</a>{{ else }}{{ .Params.fonte }}{{ end }}</span>{{ end }}
     <span>Texto produzido com apoio de inteligência artificial a partir da fonte citada. Viu um erro? <a href="https://{{ site.Params.baseDomain }}/contato/">Avise a redação</a>.</span>
   </div>
+  {{ if and (ne $ed "policia") (ge .WordCount 120) }}{{ partial "anuncio.html" (dict "tipo" "fim") }}{{ end }}
   {{ partial "newsletter.html" (dict "variante" "fim" "slug" $slug "nome" $nome) }}
-  {{ $outras := first 4 (where (where .Parent.Pages "WordCount" "ge" 120).ByDate.Reverse "Permalink" "ne" .Permalink) }}
+  {{ $outras := $rel }}{{ if and $leia (ge (len (split (string .Content) "</p>")) 7) }}{{ $outras = after 1 $rel }}{{ else }}{{ $outras = first 4 $rel }}{{ end }}
   {{ with $outras }}
   <section class="leia" aria-label="Leia também">
     <div class="bloco-t">Mais notícias de {{ $nome }}</div>
