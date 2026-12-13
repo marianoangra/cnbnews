@@ -1,0 +1,11 @@
+---
+title: "Ponta Grossa registra mais de 22 mil serviços urbanos em 2026 com aumento de 15,8%"
+date: 2026-12-13T07:23:49.136901-03:00
+description: "A cidade de Ponta Grossa realizou mais de 22 mil serviços urbanos no ano de 2026, representando um crescimento de 15,8% em comparação ao período anterior."
+fonte: "Diário dos Campos"
+fonte_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVZsZEx1OHFiU092Y3ZJRUN5Y1RwTEdGVDlKMEEyVXdzYW9ZeWtlbGYyaTloU1NnWDNaOW55YzM1bWdYdURkU212WXA1anowTlZwTTRnNzJNMlROcGhLeTJ1bWs2VVh4NU51XzF0aGlwbE56YTFJQ2VobE9GZTZtTktJUUlCYWVKY0RMbFRmekFUZW9YUHlCb3M3ak41eTdmVXlrODBXajNtRkdP0gGyAUFVX3lxTFBpa041cHN6NldvTnVETDBEaDE1RXNUQ0lteDJBblJYYnJIMnJRMHJ0SWVnd2hIR0NuTWFHbkZib1NYZWRmVUplTGNQWFpiR3hOUEZiRGl2emNMSkxTZWRJa2s1UXBqUm51RjVtTGhNMnd0T0tkZllCaTJ2YkdnblU1cm5mSV9neGxVdmR2SC16ZFN3MVZRSElkSl9ybkRxMmpDd0Q2NWlaMXJMZjZKaUVrZ3c?oc=5"
+---
+
+Ponta Grossa alcançou uma quantidade superior a 22 mil serviços urbanos durante o ano de 2026, indicando um aumento de 15,8% no total de atividades realizadas na área urbana.
+
+*A informação é de Diário dos Campos. [Leia a matéria original](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVZsZEx1OHFiU092Y3ZJRUN5Y1RwTEdGVDlKMEEyVXdzYW9ZeWtlbGYyaTloU1NnWDNaOW55YzM1bWdYdURkU212WXA1anowTlZwTTRnNzJNMlROcGhLeTJ1bWs2VVh4NU51XzF0aGlwbE56YTFJQ2VobE9GZTZtTktJUUlCYWVKY0RMbFRmekFUZW9YUHlCb3M3ak41eTdmVXlrODBXajNtRkdP0gGyAUFVX3lxTFBpa041cHN6NldvTnVETDBEaDE1RXNUQ0lteDJBblJYYnJIMnJRMHJ0SWVnd2hIR0NuTWFHbkZib1NYZWRmVUplTGNQWFpiR3hOUEZiRGl2emNMSkxTZWRJa2s1UXBqUm51RjVtTGhNMnd0T0tkZllCaTJ2YkdnblU1cm5mSV9neGxVdmR2SC16ZFN3MVZRSElkSl9ybkRxMmpDd0Q2NWlaMXJMZjZKaUVrZ3c?oc=5).*

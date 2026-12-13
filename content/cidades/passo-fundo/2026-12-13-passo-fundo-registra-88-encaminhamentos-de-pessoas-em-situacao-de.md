@@ -1,0 +1,11 @@
+---
+title: "Passo Fundo registra 88 encaminhamentos de pessoas em situação de rua para mercado de trabalho"
+date: 2026-12-13T05:14:36.279558-03:00
+description: "A prefeitura do município de Passo Fundo realizou 88 encaminhamentos de indivíduos em situação de rua para o mercado de trabalho."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMixgJBVV95cUxPU2NkeHpHZkNEbEtiaURGeDdGWXRoa2tkZFBjb3ZrT0IxeXFvelRiLW5VWVVmNjk3STFHUWRvYmpUZmRnVzM2aF82aEZZUGZOM3RyMldfWVRwUkI4MGN3SVJvd1JXdUVaTW95MmNLaVFydkJsUjhja2FiVFJLamlSZk1LOFVPVFZYU2w3UnlJQVpxSVFPWmhSNzM4RzdsUHN4MjROV2c0emhTQVExcUw1MUZ1b1ZWQktPN2FyWGw0bHRqcFp2b1g1SHpQak1QWmtZMHZPdWlwRWRxY0gwbktiUUM3amtDT05xd09WVEpmWUphZGEzLVlzV3pYamxtaEFlOU5XZjNUb3daTmZxSjRjckJBQV9MX2NOakVLclFUdHdGX19UUXZWUmU2czRzUGVHb0VPWmRvcmVpOTRqZEk3c3RVUGplQQ?oc=5"
+---
+
+O programa da gestão municipal em Passo Fundo contabilizou 88 pessoas em situação de rua que foram orientadas e encaminhadas para oportunidades no mercado de trabalho.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMixgJBVV95cUxPU2NkeHpHZkNEbEtiaURGeDdGWXRoa2tkZFBjb3ZrT0IxeXFvelRiLW5VWVVmNjk3STFHUWRvYmpUZmRnVzM2aF82aEZZUGZOM3RyMldfWVRwUkI4MGN3SVJvd1JXdUVaTW95MmNLaVFydkJsUjhja2FiVFJLamlSZk1LOFVPVFZYU2w3UnlJQVpxSVFPWmhSNzM4RzdsUHN4MjROV2c0emhTQVExcUw1MUZ1b1ZWQktPN2FyWGw0bHRqcFp2b1g1SHpQak1QWmtZMHZPdWlwRWRxY0gwbktiUUM3amtDT05xd09WVEpmWUphZGEzLVlzV3pYamxtaEFlOU5XZjNUb3daTmZxSjRjckJBQV9MX2NOakVLclFUdHdGX19UUXZWUmU2czRzUGVHb0VPWmRvcmVpOTRqZEk3c3RVUGplQQ?oc=5).*
