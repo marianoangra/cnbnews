@@ -1,0 +1,11 @@
+---
+title: "Cajamar integra novos profissionais na Atenção Primária para ampliar cobertura da Estratégia Saúde da Família"
+date: 2026-12-13T17:49:38.428173-03:00
+description: "A prefeitura de Cajamar está integrando novos profissionais na atenção primária para expandir a cobertura da estratégia saúde da família."
+fonte: "Prefeitura de Cajamar"
+fonte_url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUUJ0QThLcnE5dkVIQVBTUnBZWTMwSDlkaGlFdEllMUFZeFE3T1VNcElHTjJXM0MxYUp0V0NEZzBMSUpTTDExZ243XzlwSjMzbU13UE5nREw2cUhhSDhVT1d5WEtsQlZrN0xLcWtSZmxqV3pGbUxNLUdTdGxRdnFMeTZWNkJ5YzMxV09CaHo2WWNjdlFpODdmc0Q1TEktUTE4M0d2NFV2R3BqYUlhaS1QUmZETm1nM0wtXzdRT3dWWjA5OGhCak94V3JxYnI3M2JKMFBaUU1pQ0NsTmpWUmJFWVBjZHpRZ2pZeU5xM2ppVXRJNW4xWG9RMU9iMnJpUFFqVFNz?oc=5"
+---
+
+Cajamar reforça a atenção primária ao incluir novos profissionais, aumentando assim o alcance da Estratégia Saúde da Família.
+
+*A informação é de Prefeitura de Cajamar. [Leia a matéria original](https://news.google.com/rss/articles/CBMigwJBVV95cUxPUUJ0QThLcnE5dkVIQVBTUnBZWTMwSDlkaGlFdEllMUFZeFE3T1VNcElHTjJXM0MxYUp0V0NEZzBMSUpTTDExZ243XzlwSjMzbU13UE5nREw2cUhhSDhVT1d5WEtsQlZrN0xLcWtSZmxqV3pGbUxNLUdTdGxRdnFMeTZWNkJ5YzMxV09CaHo2WWNjdlFpODdmc0Q1TEktUTE4M0d2NFV2R3BqYUlhaS1QUmZETm1nM0wtXzdRT3dWWjA5OGhCak94V3JxYnI3M2JKMFBaUU1pQ0NsTmpWUmJFWVBjZHpRZ2pZeU5xM2ppVXRJNW4xWG9RMU9iMnJpUFFqVFNz?oc=5).*
