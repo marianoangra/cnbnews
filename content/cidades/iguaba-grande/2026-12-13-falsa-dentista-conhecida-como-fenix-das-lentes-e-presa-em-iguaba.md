@@ -1,0 +1,13 @@
+---
+title: "Falsa dentista conhecida como Fênix das Lentes é presa em Iguaba Grande"
+date: 2026-12-13T10:25:59.771083-03:00
+description: "Uma falsa dentista que se autodenominava Fênix das Lentes foi detida em Iguaba Grande."
+fonte: "O Dia"
+fonte_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0dicTE3R1RnMkd5VThpN2hGM0s4emRueWMzZzIzcFZZbTk3Y2Yta1dhaTFFcEZmQTRfQVE2QkJrSUJkRjNJcjFLQzJKMXVlZDBUYjZ1N2F4NkZZSkh5aXl0WGc4dkQxQk9MTUxQU1NnZDNFQjg0eW12Vmlicm1HZlNaaG1iOVdsajVXNXl5dWMwZW1pWU5sNE0yZmNTeTY0SGZBQWVka0FDdzZ2Y0JNaDJseHI1QnNQbkxfdGtVSWYyc05TaDZSQdIBzgFBVV95cUxQejhEbU8zclBqazN5TTZGMTF2X1dOeWNNUjRyZmZxVkV5b05VaHFVMXNoMDBMSExYaDRGc3E4bmtOU21jSTVSMEd6UnlTVlAzYWdqRk9PSy1fanRfYnlPeTZQWFI0clJ4RllOX0laVlI3YmFPTlZnMGxlX011R05qd2dtQW9QRXhna0I1SEFhU0tXQWMtNjI5MmN1SFZ5YTNkT0FmWlQ1S05JbTZnMXpVRTQ0ZUprLWtFblVneDJZRFVfUVoxTU1WcEMxN3Jsdw?oc=5"
+---
+
+Em Iguaba Grande, RJ, uma pessoa identificada como falsa dentista e conhecida pelo apelido de Fênix das Lentes foi presa por atividades ilícitas.
+
+*A informação é de O Dia. [Leia a matéria original](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0dicTE3R1RnMkd5VThpN2hGM0s4emRueWMzZzIzcFZZbTk3Y2Yta1dhaTFFcEZmQTRfQVE2QkJrSUJkRjNJcjFLQzJKMXVlZDBUYjZ1N2F4NkZZSkh5aXl0WGc4dkQxQk9MTUxQU1NnZDNFQjg0eW12Vmlicm1HZlNaaG1iOVdsajVXNXl5dWMwZW1pWU5sNE0yZmNTeTY0SGZBQWVka0FDdzZ2Y0JNaDJseHI1QnNQbkxfdGtVSWYyc05TaDZSQdIBzgFBVV95cUxQejhEbU8zclBqazN5TTZGMTF2X1dOeWNNUjRyZmZxVkV5b05VaHFVMXNoMDBMSExYaDRGc3E4bmtOU21jSTVSMEd6UnlTVlAzYWdqRk9PSy1fanRfYnlPeTZQWFI0clJ4RllOX0laVlI3YmFPTlZnMGxlX011R05qd2dtQW9QRXhna0I1SEFhU0tXQWMtNjI5MmN1SFZ5YTNkT0FmWlQ1S05JbTZnMXpVRTQ0ZUprLWtFblVneDJZRFVfUVoxTU1WcEMxN3Jsdw?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
