@@ -1,0 +1,11 @@
+---
+title: "Câmeras de segurança capturam cadela arrastada por motociclista em Alegrete"
+date: 2026-12-13T06:06:03.843257-03:00
+description: "Em Alegrete, câmeras de segurança registraram um momento em que uma cadela foi arrastada por um motociclista, com o tutor identificado."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMipwJBVV95cUxQOWlnQUJNU2p6OFNQSjhGb2dHZkc5REJZZU9JeFJwU3JfWWVVZDVPZGpWbzdHTnBHemFWZ091Y3d3QWFwNUNpQVhYQ1kzLXh0REo1UVNxaWlrV25oUEphbTMzeGJUQU10MWdzOW5QVG82QVhVcHpXVXp4NlBWaUdCbENMMExLRUZYVFctenFJbXB5U0tHN29tQW9ENWpNRWdrMHpjQjd2SkNGR3BOVE1NcDZ5ejltT3dmNzdCcENTN3NpYk5BczU1Qzl6TWpKX0RZRjlUSDRUbEdPNWVsTVhpSjByN2twZUdxM0l5VnRDSEhja1ViZlhaVXJ3a05peTZIYkF3Y0x5aUltYmpBbGxrbERfMllNTFFOM3ZvRVo2T2pEdFFTWUpB?oc=5"
+---
+
+Câmeras de segurança em Alegrete registram vídeo de uma cadela sendo arrastada por um motociclista, e o proprietário da animais foi localizado.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMipwJBVV95cUxQOWlnQUJNU2p6OFNQSjhGb2dHZkc5REJZZU9JeFJwU3JfWWVVZDVPZGpWbzdHTnBHemFWZ091Y3d3QWFwNUNpQVhYQ1kzLXh0REo1UVNxaWlrV25oUEphbTMzeGJUQU10MWdzOW5QVG82QVhVcHpXVXp4NlBWaUdCbENMMExLRUZYVFctenFJbXB5U0tHN29tQW9ENWpNRWdrMHpjQjd2SkNGR3BOVE1NcDZ5ejltT3dmNzdCcENTN3NpYk5BczU1Qzl6TWpKX0RZRjlUSDRUbEdPNWVsTVhpSjByN2twZUdxM0l5VnRDSEhja1ViZlhaVXJ3a05peTZIYkF3Y0x5aUltYmpBbGxrbERfMllNTFFOM3ZvRVo2T2pEdFFTWUpB?oc=5).*

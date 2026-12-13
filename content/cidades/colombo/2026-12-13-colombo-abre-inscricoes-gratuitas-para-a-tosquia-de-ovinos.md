@@ -1,0 +1,11 @@
+---
+title: "Colombo abre inscrições gratuitas para a Tosquia de Ovinos"
+date: 2026-12-13T08:45:12.897959-03:00
+description: "A prefeitura de Colombo iniciou inscrições livres para participar da Tosquia de Ovinos."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkxvVWR5eDlxM3hqR2FLdXJ0VkhFQ1NJODc2N2VQZHNyOGg3VXpDYU13N3JHd3lQLUFSOUJoTDBNcng4NXd6QjdPTEdVTTlUUWlmV1NPMWFrVFdmYWlkc0NqRXM4ck1IQWpQeWR4a3o1c2J2V1o3STVPN1BCV29Id2g5N1dFTU1FRTh0Z0RjZ2VfUjlYRGh5MGJhWHXSAaIBQVVfeXFMT1l1c3E0VmR3dXl6STJ0eEpQVzk1NFBrU0UzMDNPQWNxNDl4OTNUNG9PSXhteDE2Y0JDYWg2QXZqZFhfRk1BMjE0NlRTb01pOGpaVS10RVpNZ3RWc3JHTHQzTWY0RjN5b1VaQ1NUQ3c4YU9SMUVvRHJxM25yam0ydjFsRUdZRmJFbS0tbmJpU2NPaGpCSVNoYTdEUU9sRHVBQjl3?oc=5"
+---
+
+A cidade de Colombo está realizando inscrições gratuitas para o evento de Tosquia de Ovinos, que permite aos interessados se candidatar sem custo.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkxvVWR5eDlxM3hqR2FLdXJ0VkhFQ1NJODc2N2VQZHNyOGg3VXpDYU13N3JHd3lQLUFSOUJoTDBNcng4NXd6QjdPTEdVTTlUUWlmV1NPMWFrVFdmYWlkc0NqRXM4ck1IQWpQeWR4a3o1c2J2V1o3STVPN1BCV29Id2g5N1dFTU1FRTh0Z0RjZ2VfUjlYRGh5MGJhWHXSAaIBQVVfeXFMT1l1c3E0VmR3dXl6STJ0eEpQVzk1NFBrU0UzMDNPQWNxNDl4OTNUNG9PSXhteDE2Y0JDYWg2QXZqZFhfRk1BMjE0NlRTb01pOGpaVS10RVpNZ3RWc3JHTHQzTWY0RjN5b1VaQ1NUQ3c4YU9SMUVvRHJxM25yam0ydjFsRUdZRmJFbS0tbmJpU2NPaGpCSVNoYTdEUU9sRHVBQjl3?oc=5).*

@@ -1,0 +1,13 @@
+---
+title: "Jovem preso por dar 'voadora' pelas costas em idoso em Pederneiras"
+date: 2026-12-13T07:24:03.818967-03:00
+description: "Um jovem solto há um dia foi detido após dar uma 'voadora' pelo corpo de um idoso na cidade de Pederneiras."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUNYMTRidXhVOVVWN19lYUw1WWJGVjZMLTVranZXM1NrMEQ1WTREWHVDYWlKbmFOTFJCU2VKZm1YM0dkUWU0enh5OEdVOXJVYW5XQ1VBLWRiU3A3N2ZtcDl1dWdHY21NcDljR1diRmlvNmJvdElqNk0yQ05hR2p2RzdZN2d0bG9VUG93NHJYcG1aTnlBSGpwYi1rM2tPS1QxUGFsRVplcmIzR01sZnU1Z0lpVm5NcVdsbVFmeUxkOXl0M3FMOGfSAdQBQVVfeXFMUHJuOW52YjAtcnlOUThHamYwUjZyZ0lQaU95eVdUcEJzZjZwcjFOWGRMcW54YkpWX2R0M01pU1YzVEJhU05fY3R4Zmt2T1N4M2Z1RjNKYnoxc29JWW9GdVZtWjQzaVZQQWdWdm5hNWRkU09zOThyZWN2VnhDbGtELU5odWZTQ3hYRDlUaTh6WkFWSVUzdjRPNUdMUUV2M3lCU2QxYjAzLTNkdjJNX0M4bFp4eXg0YmFxZll5b014N21fZmFpWDlKVW9fWlI5YUxZd3VCLW0?oc=5"
+---
+
+Um jovem que estava solto há um dia foi preso por dar uma 'voadora' pelas costas a um idoso em Pederneiras, conforme registrado em vídeo.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUNYMTRidXhVOVVWN19lYUw1WWJGVjZMLTVranZXM1NrMEQ1WTREWHVDYWlKbmFOTFJCU2VKZm1YM0dkUWU0enh5OEdVOXJVYW5XQ1VBLWRiU3A3N2ZtcDl1dWdHY21NcDljR1diRmlvNmJvdElqNk0yQ05hR2p2RzdZN2d0bG9VUG93NHJYcG1aTnlBSGpwYi1rM2tPS1QxUGFsRVplcmIzR01sZnU1Z0lpVm5NcVdsbVFmeUxkOXl0M3FMOGfSAdQBQVVfeXFMUHJuOW52YjAtcnlOUThHamYwUjZyZ0lQaU95eVdUcEJzZjZwcjFOWGRMcW54YkpWX2R0M01pU1YzVEJhU05fY3R4Zmt2T1N4M2Z1RjNKYnoxc29JWW9GdVZtWjQzaVZQQWdWdm5hNWRkU09zOThyZWN2VnhDbGtELU5odWZTQ3hYRDlUaTh6WkFWSVUzdjRPNUdMUUV2M3lCU2QxYjAzLTNkdjJNX0M4bFp4eXg0YmFxZll5b014N21fZmFpWDlKVW9fWlI5YUxZd3VCLW0?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
