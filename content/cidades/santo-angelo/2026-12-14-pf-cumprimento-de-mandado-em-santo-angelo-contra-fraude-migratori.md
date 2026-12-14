@@ -1,0 +1,12 @@
+---
+title: "PF cumprimento de mandado em Santo Ângelo contra fraude migratória"
+date: 2026-12-14T16:03:17.501110-03:00
+description: "A Polícia Federal executou um mandado judicial em Santo Ângelo para investigar fraudes no sistema migratório."
+fonte: "Jornal O Sul"
+fonte_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVUzdk42RS0xNjliOXRtUHFGLWZSeThSM0p5QjJrTmZVV2lrenhkc1BUWU1GUVp3NUhTeXFPM2M5MVpVZ2w2MUJ0a196b1NpU1VqWWw1dHZFOENRYlQ2MFVmWkJJaXhlR09aWVlTaFlISVh5MWhmejZWWTg3bkhzMEEwSGJidVRoSDJxY0Q4b19uYWhObHRiN3hzMG1Xd9IBowFBVV95cUxQaGlFdzRsLUlnVTUwNmQtSl9yeFItSmJvVWwzMmU3U0lpdDZybG9FbWNHTTBIN2ZnZHE5X2laU2FpU25vRDg0WFJhcXBGMDJtakRHem9JdExHcm1DY1JmcTZWR2FXZmpINmJ2RE5PMENPb216VG5tZVVEQUU2UHZWUFJKWS1oUFhfZVo4d2w1cUYxTnRCdkUwTlFPRHF4alF2Wldr?oc=5"
+foto_banco: "/fotos/santo-angelo/santo-angelo-12.jpg"
+---
+
+A Polícia Federal realizou a execução de um mandado judicial em Santo Ângelo com objetivo específico de combater práticas fraudulentas relacionadas à imigração.
+
+*A informação é de Jornal O Sul. [Leia a matéria original](https://news.google.com/rss/articles/CBMingFBVV95cUxPeVUzdk42RS0xNjliOXRtUHFGLWZSeThSM0p5QjJrTmZVV2lrenhkc1BUWU1GUVp3NUhTeXFPM2M5MVpVZ2w2MUJ0a196b1NpU1VqWWw1dHZFOENRYlQ2MFVmWkJJaXhlR09aWVlTaFlISVh5MWhmejZWWTg3bkhzMEEwSGJidVRoSDJxY0Q4b19uYWhObHRiN3hzMG1Xd9IBowFBVV95cUxQaGlFdzRsLUlnVTUwNmQtSl9yeFItSmJvVWwzMmU3U0lpdDZybG9FbWNHTTBIN2ZnZHE5X2laU2FpU25vRDg0WFJhcXBGMDJtakRHem9JdExHcm1DY1JmcTZWR2FXZmpINmJ2RE5PMENPb216VG5tZVVEQUU2UHZWUFJKWS1oUFhfZVo4d2w1cUYxTnRCdkUwTlFPRHF4alF2Wldr?oc=5).*
