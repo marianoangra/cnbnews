@@ -1,0 +1,11 @@
+---
+title: "Concurso Prefeitura de Altamira: comissão formada para seleção"
+date: 2026-12-14T19:25:16.981367-03:00
+description: "A prefeitura de Altamira está formando uma comissão responsável pela organização do concurso público que selecionará novos servidores."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tY2swaUZJeEdNTVNJdFE3WHN6Zm1aYktnRnM5T2lqMW54UnZPSXhmc2g5RHh3OWdtUzc1cThvdmdPalpQT2JOaWhaaFpqb2hzWjkyNnNEZFFocmZOUnlUbG42ZFloRE95Vm1ZZGpzU1NncmpSMU81d9IBfkFVX3lxTFBqN1BWMHotNk5NOXdKX2tlSFlraHh5TURhSTJnS3R5R1dGMzMwbjg3T051R3FlU3JWRHJlQjA5V3lWMDFQZFBoY0c0NkFPcVBuWDA2VWtXWlQzWktMb3NUa2pRQzlwNENua2JWbG5CMnlSTi1DM3lHcThtYWhzZw?oc=5"
+---
+
+A prefeitura de Altamira informou que uma comissão foi constituída para realizar a seleção dos candidatos ao concurso público da Prefeitura.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tY2swaUZJeEdNTVNJdFE3WHN6Zm1aYktnRnM5T2lqMW54UnZPSXhmc2g5RHh3OWdtUzc1cThvdmdPalpQT2JOaWhaaFpqb2hzWjkyNnNEZFFocmZOUnlUbG42ZFloRE95Vm1ZZGpzU1NncmpSMU81d9IBfkFVX3lxTFBqN1BWMHotNk5NOXdKX2tlSFlraHh5TURhSTJnS3R5R1dGMzMwbjg3T051R3FlU3JWRHJlQjA5V3lWMDFQZFBoY0c0NkFPcVBuWDA2VWtXWlQzWktMb3NUa2pRQzlwNENua2JWbG5CMnlSTi1DM3lHcThtYWhzZw?oc=5).*
