@@ -1,0 +1,11 @@
+---
+title: "Condutor falece e três vítimas em acidente na cidade de Erechim"
+date: 2026-12-14T06:42:44.337297-03:00
+description: "Um condutor morreu e três pessoas ficaram feridas após um acidente ocorrer em Erechim."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeXpJMkpuYlR3WXdFcy05LU4xVGk2VUE2Mm1KQzB4NEVPY0cwcWV6TUtVd0QzelJMaEhvekFxZ0VQa2QwVG1aY2Z3MXZQUGhwaWlQZXM3a1EwMlU3RV9fcFRwNURldVZib1dZVmdKM1dKU2R5c21lMHhxVXlMUDhONnhMTmtKSDR3OExTdk1Oc3hCNGtBczd3eWthQ0ZCdXlUb1p3NHNnWW9HV3NFNkJuZ3BDNzQzNkd3X0RHeGxVbVF5clNRWnplY2pjX1NCb3FTVG5RX0h2LWFNemhKSHY5eDJvSGFqenF2V2UtMzhxQklQVDBnM2ZaendDMVczc3MtaUdoTk5R?oc=5"
+---
+
+Em Erechim, um motorista perdeu a vida e três indivíduos sofreram ferimentos graves durante um acidente que aconteceu na região.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMihgJBVV95cUxNeXpJMkpuYlR3WXdFcy05LU4xVGk2VUE2Mm1KQzB4NEVPY0cwcWV6TUtVd0QzelJMaEhvekFxZ0VQa2QwVG1aY2Z3MXZQUGhwaWlQZXM3a1EwMlU3RV9fcFRwNURldVZib1dZVmdKM1dKU2R5c21lMHhxVXlMUDhONnhMTmtKSDR3OExTdk1Oc3hCNGtBczd3eWthQ0ZCdXlUb1p3NHNnWW9HV3NFNkJuZ3BDNzQzNkd3X0RHeGxVbVF5clNRWnplY2pjX1NCb3FTVG5RX0h2LWFNemhKSHY5eDJvSGFqenF2V2UtMzhxQklQVDBnM2ZaendDMVczc3MtaUdoTk5R?oc=5).*
