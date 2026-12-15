@@ -1,0 +1,11 @@
+---
+title: "Joinville convoca responsáveis para regularizar sepulturas abandonadas em dois cemitérios"
+date: 2026-12-15T02:05:02.327990-03:00
+description: "A cidade de Joinville solicita que os familiares ou responsáveis por sepulturas em estado de abandono nos Cemitérios Nossa Senhora de Fátima e Cubatão sejam regularizados."
+fonte: "Prefeitura de Joinville"
+fonte_url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaEtneVFWUnNwaDJ1YXhnNkNhaXBXUFdzN01qY1FHYmVCLVJ2Qno3QUZnNUNoSjlTSU10aGRhUHdPUVZTLXBtX2pYTl9MSmVZY1l0RFpyNlhSenBRcldfVElFbFpOQlRkeDE1d2h5ZDI5RDJfWjJObmVhYkZHWjdZMzBmSnNzMWthZmVCMFZKcUZqUVBsNE50emtNbE5HdG05MDcxSFNxSmRNUXVnYjhWaGhEei1rLXM3amFYUkVMRC1wQlNoZUIwUU91VVR3TVYxQ2ZUX3Fxd0ZsbUhiZzJBUHZ3am14b2ZEakNhTkRLZFVBNVZyYTRuYkhKRF9uUmkzbmFLMTZxYnh2eGRzNVdFbDBfWUJHSEh5dGc?oc=5"
+---
+
+Joinville está convocando as pessoas responsáveis pelas sepulturas abandonadas para que realizem a regularização nos cemitérios Nossa Senhora de Fátima e Cubatão, conforme informado pela prefeitura.
+
+*A informação é de Prefeitura de Joinville. [Leia a matéria original](https://news.google.com/rss/articles/CBMimgJBVV95cUxQaEtneVFWUnNwaDJ1YXhnNkNhaXBXUFdzN01qY1FHYmVCLVJ2Qno3QUZnNUNoSjlTSU10aGRhUHdPUVZTLXBtX2pYTl9MSmVZY1l0RFpyNlhSenBRcldfVElFbFpOQlRkeDE1d2h5ZDI5RDJfWjJObmVhYkZHWjdZMzBmSnNzMWthZmVCMFZKcUZqUVBsNE50emtNbE5HdG05MDcxSFNxSmRNUXVnYjhWaGhEei1rLXM3amFYUkVMRC1wQlNoZUIwUU91VVR3TVYxQ2ZUX3Fxd0ZsbUhiZzJBUHZ3am14b2ZEakNhTkRLZFVBNVZyYTRuYkhKRF9uUmkzbmFLMTZxYnh2eGRzNVdFbDBfWUJHSEh5dGc?oc=5).*
