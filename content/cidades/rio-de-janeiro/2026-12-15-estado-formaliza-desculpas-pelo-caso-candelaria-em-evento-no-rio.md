@@ -1,0 +1,11 @@
+---
+title: "Estado formaliza desculpas pelo caso Candelária em evento no Rio de Janeiro"
+date: 2026-12-15T08:32:26.699625-03:00
+description: "O Estado do Rio de Janeiro realizou um seminário para oficializar as desculpas relacionadas ao caso da Candelária."
+fonte: "Ministério Público Federal"
+fonte_url: "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1RlRllnek5aNWZZSmFHajA2RGZ0UjBPcl9hSGpGenBTT0hJdkQ3ZkxVUzFCZTlEZ2JzQVNkSVQ2TXFyTnhmOVBJLUl6c19wVzFqRjRFRXUxNEt3bVVYYklVVmlGcW1nYnIwZEd6bGtsbHNTV040enozMVAxYkJxWTJzamRWN0h3dnlUZm5QSmdHaWNxVXFFR0cxZEVBRWZtQVUwZkVMcllWNmp4bXM1c0NNODRLT0dqQk1TR3BuSTMyNlktRzE3NW1yVndBSTMycTN0d0Ryazk3OGplU3AxZHdtVk94SkdvcWphR2t6NE9EajZ5UDdNZ1RtbVhnSEJoaGxkZA?oc=5"
+---
+
+O estado brasileiro publicou uma declaração formalizando desculpas pelo caso da Candelária em evento realizado no município do Rio de Janeiro.
+
+*A informação é de Ministério Público Federal. [Leia a matéria original](https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1RlRllnek5aNWZZSmFHajA2RGZ0UjBPcl9hSGpGenBTT0hJdkQ3ZkxVUzFCZTlEZ2JzQVNkSVQ2TXFyTnhmOVBJLUl6c19wVzFqRjRFRXUxNEt3bVVYYklVVmlGcW1nYnIwZEd6bGtsbHNTV040enozMVAxYkJxWTJzamRWN0h3dnlUZm5QSmdHaWNxVXFFR0cxZEVBRWZtQVUwZkVMcllWNmp4bXM1c0NNODRLT0dqQk1TR3BuSTMyNlktRzE3NW1yVndBSTMycTN0d0Ryazk3OGplU3AxZHdtVk94SkdvcWphR2t6NE9EajZ5UDdNZ1RtbVhnSEJoaGxkZA?oc=5).*
