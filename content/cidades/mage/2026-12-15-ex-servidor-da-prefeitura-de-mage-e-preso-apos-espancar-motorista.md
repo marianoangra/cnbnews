@@ -1,0 +1,13 @@
+---
+title: "Ex-servidor da Prefeitura de Magé é preso após espancar motorista de aplicativo"
+date: 2026-12-15T07:37:12.671883-03:00
+description: "Um ex-servidor municipal de Magé foi detido por agredir e mortificar um motorista que trabalha como aplicativo."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmZweHhyN0FsNzNEVzRCOXloLTRkSTVCVUc3N0k3Zm1KUFUzNnBWak4wMjRtZDA5MDRXZ1BSQXpIeUZUNmdXeEFZMXE0aG9Xckc2dElXdlE1a1NJV29sVVI4bWxlOENpVWxlVDZ6WllJZGNwZGZMUEM2ZG5zeGM2bk1ZSEJqVE1SUDJlc1pTcU9RanllTEViNGZzcjRkUDBYTHRMeFh6S2NHQVRVZjBJb1B0OFplWlVYZ1dWd3Zoc9IBzgFBVV95cUxPTFlIaWxFenB2ZDVxcWtQVE5MbFZkSmxHS2w3eVNtd2FnSkJNeEx0aHFLeC05ZHNGdTlCNHoyc1cyMXJheTRFM2oxZ3RsME40d1g1U25JbDc3dXhSMWEtRE81Tm9PbjVySTN0VVByc212aXNIR1FkVUFXS2JvaFJJS3JMSk5ha3JnNWl5cW5NLVZEd3Mzc0cybXBLejBMZGh6dFB2S1lSNkJsbEdyTGhLV2NVeDJ5VXdFaXNuUVpTbW55SHBXVjNiOW9pek1rQQ?oc=5"
+---
+
+O ex-servidor da Prefeitura de Magé foi preso por espancar e matar um motorista de aplicativo, conforme informado pela polícia.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmZweHhyN0FsNzNEVzRCOXloLTRkSTVCVUc3N0k3Zm1KUFUzNnBWak4wMjRtZDA5MDRXZ1BSQXpIeUZUNmdXeEFZMXE0aG9Xckc2dElXdlE1a1NJV29sVVI4bWxlOENpVWxlVDZ6WllJZGNwZGZMUEM2ZG5zeGM2bk1ZSEJqVE1SUDJlc1pTcU9RanllTEViNGZzcjRkUDBYTHRMeFh6S2NHQVRVZjBJb1B0OFplWlVYZ1dWd3Zoc9IBzgFBVV95cUxPTFlIaWxFenB2ZDVxcWtQVE5MbFZkSmxHS2w3eVNtd2FnSkJNeEx0aHFLeC05ZHNGdTlCNHoyc1cyMXJheTRFM2oxZ3RsME40d1g1U25JbDc3dXhSMWEtRE81Tm9PbjVySTN0VVByc212aXNIR1FkVUFXS2JvaFJJS3JMSk5ha3JnNWl5cW5NLVZEd3Mzc0cybXBLejBMZGh6dFB2S1lSNkJsbEdyTGhLV2NVeDJ5VXdFaXNuUVpTbW55SHBXVjNiOW9pek1rQQ?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
