@@ -1,0 +1,12 @@
+---
+title: "Prefeitura de Feira de Santana inaugura nova avenida com extensão de 7,5 km"
+date: 2026-12-15T09:29:26.647316-03:00
+description: "A prefeitura da cidade anunciou a construção de uma nova avenida que terá 7,5 quilômetros de extensão em Feira de Santana."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDFzVFJnLTFBZURXZ29SZUdEb0N1Z3BNU0JZMmI0d3dlYnpyQ1FqX3ZYMHZldjBoTjlwOG5MS3B6dTNKdVpCSmRGZ0d6WHJ4QmpkVXNETFVhQ3Z6MkRvcmc1c2RUMnFQWEdLZFBuS3pSZ1VIYmcySGxLNjVncHg2MHJ6VGJLazMyNGh6UGMzcFNHbFhpcUxTS0FDWXFHalV1WXB5YkdHcFZacE5fR1Y3V1ZyeWNHeE1ucjBEOHZaZFU4Z9IB0AFBVV95cUxQc1JjWkdvNDhtT3AwYjNITlg3TURyX0REenZmN3Q2cGJJSTBfU3dsMEpFUjE0WndlSE5YRmdFaEJJRXd4LTg3cS03ckN6eHhiXzZjSFpxcGl4dkluZEVuMGJKQVhBZGJWSE1COFVoUG1GOFhnMlBFVUR0dkdTUjJQN2djNGJZeGt6bEhnLXY4X0JUVlhYLWQ5N0RRSXVuaGhDVzU0MTY5Q2d3V2VaVzdzTDFTcVlpVi1sU3R5dExrZ0xpQ1dwa3FBQkItUkxUdG9h?oc=5"
+foto_banco: "/fotos/feira-de-santana/feira-de-santana-03.jpg"
+---
+
+O município de Feira de Santana informa que está prevista a criação de uma avenida com dimensão total de 7,5 km para ser construída na região.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDFzVFJnLTFBZURXZ29SZUdEb0N1Z3BNU0JZMmI0d3dlYnpyQ1FqX3ZYMHZldjBoTjlwOG5MS3B6dTNKdVpCSmRGZ0d6WHJ4QmpkVXNETFVhQ3Z6MkRvcmc1c2RUMnFQWEdLZFBuS3pSZ1VIYmcySGxLNjVncHg2MHJ6VGJLazMyNGh6UGMzcFNHbFhpcUxTS0FDWXFHalV1WXB5YkdHcFZacE5fR1Y3V1ZyeWNHeE1ucjBEOHZaZFU4Z9IB0AFBVV95cUxQc1JjWkdvNDhtT3AwYjNITlg3TURyX0REenZmN3Q2cGJJSTBfU3dsMEpFUjE0WndlSE5YRmdFaEJJRXd4LTg3cS03ckN6eHhiXzZjSFpxcGl4dkluZEVuMGJKQVhBZGJWSE1COFVoUG1GOFhnMlBFVUR0dkdTUjJQN2djNGJZeGt6bEhnLXY4X0JUVlhYLWQ5N0RRSXVuaGhDVzU0MTY5Q2d3V2VaVzdzTDFTcVlpVi1sU3R5dExrZ0xpQ1dwa3FBQkItUkxUdG9h?oc=5).*
