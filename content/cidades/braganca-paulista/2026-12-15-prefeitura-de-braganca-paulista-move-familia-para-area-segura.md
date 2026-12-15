@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Bragança Paulista move família para área segura"
+date: 2026-12-15T12:29:59.155464-03:00
+description: "A prefeitura da cidade paulista transfere uma família do local considerado de risco em sua região."
+fonte: "Guarulhos Online"
+fonte_url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVGcwZEItTU9FRWl6TFZNQW8zb1pKaU5BYWUzX2sySFl4RUY0RE1lUTBlOGdMTFVMd0RSdVYwYjlkSkt4aFBCMnR4aGZzUHk0MkZNRjlJSE1kRVdKRTF3TFRLRVVfdXk3Zk5JUC1JSVN0Vkk4U0ZGSUV2azhSNGpZbjRJOWhsVXdlcXEyUFdDRnrSAZYBQVVfeXFMTnM0WXMyVjFLeVVXOWVYUEp2OU54Q1V2RkY4cmRiVWx6ZmdQUmVYN0pKa0VyUkRPUlpkQ3FEMkhzSU1kbE1OdWJLZFVjeHZKSFQyblFWSnBZc3pOYjJIM3FaWWRQbHRqTFBjQ1l6Vm5PNkhhV1loOEVZQjlJbWJ4ZXhRZHptLVlGQjNCZUIxSlJ0c2Q4eVpn?oc=5"
+---
+
+A administração municipal de Bragança Paulista realizou a transferência de uma família para uma zona não classificada como área de risco.
+
+*A informação é de Guarulhos Online. [Leia a matéria original](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVGcwZEItTU9FRWl6TFZNQW8zb1pKaU5BYWUzX2sySFl4RUY0RE1lUTBlOGdMTFVMd0RSdVYwYjlkSkt4aFBCMnR4aGZzUHk0MkZNRjlJSE1kRVdKRTF3TFRLRVVfdXk3Zk5JUC1JSVN0Vkk4U0ZGSUV2azhSNGpZbjRJOWhsVXdlcXEyUFdDRnrSAZYBQVVfeXFMTnM0WXMyVjFLeVVXOWVYUEp2OU54Q1V2RkY4cmRiVWx6ZmdQUmVYN0pKa0VyUkRPUlpkQ3FEMkhzSU1kbE1OdWJLZFVjeHZKSFQyblFWSnBZc3pOYjJIM3FaWWRQbHRqTFBjQ1l6Vm5PNkhhV1loOEVZQjlJbWJ4ZXhRZHptLVlGQjNCZUIxSlJ0c2Q4eVpn?oc=5).*
