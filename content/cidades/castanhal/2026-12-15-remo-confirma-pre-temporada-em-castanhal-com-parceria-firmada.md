@@ -1,0 +1,11 @@
+---
+title: "Remo confirma pré-temporada em Castanhal com parceria firmada"
+date: 2026-12-15T20:20:50.398832-03:00
+description: "O clube Remo anunciou que a etapa da pré-temporada será realizada em Castanhal, após a conclusão de uma parceria formal."
+fonte: "DOL"
+fonte_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb19RQkN6dDVqNGJIaVdvZWE0aFh1dHZpQW1nTk1ueTdyWjZQRWFJOE1hS1E4UU5zM2dnRjVyWnFrQmZNd2RNRzF5RkRYOE15OTZMMVZaY1B5MWcyVFd3VE02dmJqTmxwMDloWURibDRxMVhJWU95WC1GRklFdFFqYnRlT21YUy05LXZSOU1hNTktUnV2MkhlWkx3MXhVSWRrVkxyV0NMTnl6X2p1T3fSAbYBQVVfeXFMUGFySkN0SnNhUUNqWXVQd0VEeFRVR1liYmljdWhNUXBJeHVBcW1IcUVMWjR2QmpVZ0dVWGMtWjd5RmZKcXFfMndGb2h0VlBtbzNPS2hHeWtBYXczRHFrZVZiVURsM2tkVHp6MVU4U21jTWlXUzBLSUhDSDJrS1c5eG5jODVDWVJpNWx4ZWxWOUU1ZEk0RHlqcGwyeUxOUkpseU93eDRRdWRyc3dBLXdXTDFEb1g0UUE?oc=5"
+---
+
+O clube Remo confirmou que a etapa da pré-temporada do time terá como local de realização Castanhal, seguindo de acordo com um contrato já firmado entre as partes.
+
+*A informação é de DOL. [Leia a matéria original](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb19RQkN6dDVqNGJIaVdvZWE0aFh1dHZpQW1nTk1ueTdyWjZQRWFJOE1hS1E4UU5zM2dnRjVyWnFrQmZNd2RNRzF5RkRYOE15OTZMMVZaY1B5MWcyVFd3VE02dmJqTmxwMDloWURibDRxMVhJWU95WC1GRklFdFFqYnRlT21YUy05LXZSOU1hNTktUnV2MkhlWkx3MXhVSWRrVkxyV0NMTnl6X2p1T3fSAbYBQVVfeXFMUGFySkN0SnNhUUNqWXVQd0VEeFRVR1liYmljdWhNUXBJeHVBcW1IcUVMWjR2QmpVZ0dVWGMtWjd5RmZKcXFfMndGb2h0VlBtbzNPS2hHeWtBYXczRHFrZVZiVURsM2tkVHp6MVU4U21jTWlXUzBLSUhDSDJrS1c5eG5jODVDWVJpNWx4ZWxWOUU1ZEk0RHlqcGwyeUxOUkpseU93eDRRdWRyc3dBLXdXTDFEb1g0UUE?oc=5).*
