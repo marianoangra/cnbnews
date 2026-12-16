@@ -1,0 +1,12 @@
+---
+title: "Motorista falece após perder controle em ultrapassagem no Bariri"
+date: 2026-12-16T08:00:44.574411-03:00
+description: "Um motorista morreu ao perder o controle durante uma ultrapassagem e colidir com guard-rail e carreta na região de Bariri."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXpZMkVSMl9HZzh6UlVvcFJVM3pMelVGY1h0aTdvTEdENmdBT1dTQmRFaVlpeC13Tm9qcWs5V01HQTViZlVUZ3VKOHF0MTg0d3h0TE5Nb2FDYUJ1a3ZRQ01MRWtKVWplQmZyWnpINTRESk51aWdxVDdHUm5fdGpPY2RNenczUWMzR0txbnFKNC1kVm1tb040d2c4NV9LUHBWb2fSAbABQVVfeXFMT3JId0JCdnlseE5QeGIyLXliLTZ5UzUzNFRtVXh2SFRKeU91Mkx4MUJ4V2RjTGdTVUFSaVNGLVM1NTNRWXlSa1UtSmxxdXJTN0s3ZFhpM1lXcDNydXZueDlBZE05NUdLNmFQamhUd0lvVmlLc0xTa1FqSGRoSGpxbUVhQzRva2xIeGItRzlUeTFsM0haSG1GQXVqcDBxbV81Ykpnck5UV29PdUc5Z05aWWY?oc=5"
+foto_banco: "/fotos/bariri/bariri-10.jpg"
+---
+
+Um motorista perdeu o controle durante uma ultrapassagem em Bariri, resultando em morte após bater contra um guard-rail e uma carreta.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXpZMkVSMl9HZzh6UlVvcFJVM3pMelVGY1h0aTdvTEdENmdBT1dTQmRFaVlpeC13Tm9qcWs5V01HQTViZlVUZ3VKOHF0MTg0d3h0TE5Nb2FDYUJ1a3ZRQ01MRWtKVWplQmZyWnpINTRESk51aWdxVDdHUm5fdGpPY2RNenczUWMzR0txbnFKNC1kVm1tb040d2c4NV9LUHBWb2fSAbABQVVfeXFMT3JId0JCdnlseE5QeGIyLXliLTZ5UzUzNFRtVXh2SFRKeU91Mkx4MUJ4V2RjTGdTVUFSaVNGLVM1NTNRWXlSa1UtSmxxdXJTN0s3ZFhpM1lXcDNydXZueDlBZE05NUdLNmFQamhUd0lvVmlLc0xTa1FqSGRoSGpxbUVhQzRva2xIeGItRzlUeTFsM0haSG1GQXVqcDBxbV81Ykpnck5UV29PdUc5Z05aWWY?oc=5).*

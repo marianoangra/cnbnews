@@ -1,0 +1,12 @@
+---
+title: "Qualifica Paraná realiza curso gratuito de mecânica para motos em Colombo"
+date: 2026-12-16T09:05:20.854520-03:00
+description: "O programa Qualifica Paraná oferece aulas gratuitas de mecânica de motocicletas para residentes de Colombo."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejhqRWpqdnVDZ1BmMjZLak9IeVdvcmxTcUFxR1FOdkIyQVFENXB4ZVMyRDF4QkxuQjRfUldHTExHN1VvREZsVnJhNndBX3VKZnl2UjJybXhCSlU3T2t3SHA2S1lBMVJGTU1JVGlTOEMwVzZmZXBpYnpaeVNqS0hVS3hDc0FVa0dRakRXYS1iSEFBcElCWTc5Qk04ZlF2Qnk0MEt5LW5xbXpiTjZRLUHSAbMBQVVfeXFMTjgySUczTDNqWGdsWF91Zl9lZFhna1diYTFxWEVvRm1uTnVjN2xOTUFLS3F2VDZsdjYtNGZEamlCdlMySjhSWHlOTVFvV1p1UzNZaEF5Wjh2c2s4S0dFdkFQZ0dfaHMtTkJvNHNyOFpkU0h1ZThWZWNSLUlPSXZxNldWVnN4MEdKVmV3R19TOVpRZE5JTU93WVZIYTYzeXR4VDN0VzN2Q05IRklzR2ZYbllxZjg?oc=5"
+foto_banco: "/fotos/colombo/colombo-04.jpg"
+---
+
+A iniciativa da Qualifica Paraná inclui cursos práticos e teóricos de mecânica de motocicletas, destinados a pessoas que desejam aprender ou aprimorar suas habilidades em manutenção de veículos.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMirgFBVV95cUxOejhqRWpqdnVDZ1BmMjZLak9IeVdvcmxTcUFxR1FOdkIyQVFENXB4ZVMyRDF4QkxuQjRfUldHTExHN1VvREZsVnJhNndBX3VKZnl2UjJybXhCSlU3T2t3SHA2S1lBMVJGTU1JVGlTOEMwVzZmZXBpYnpaeVNqS0hVS3hDc0FVa0dRakRXYS1iSEFBcElCWTc5Qk04ZlF2Qnk0MEt5LW5xbXpiTjZRLUHSAbMBQVVfeXFMTjgySUczTDNqWGdsWF91Zl9lZFhna1diYTFxWEVvRm1uTnVjN2xOTUFLS3F2VDZsdjYtNGZEamlCdlMySjhSWHlOTVFvV1p1UzNZaEF5Wjh2c2s4S0dFdkFQZ0dfaHMtTkJvNHNyOFpkU0h1ZThWZWNSLUlPSXZxNldWVnN4MEdKVmV3R19TOVpRZE5JTU93WVZIYTYzeXR4VDN0VzN2Q05IRklzR2ZYbllxZjg?oc=5).*
