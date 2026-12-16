@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Feira de Santana constrói nova avenida com investimento de R$100 milhões"
+date: 2026-12-16T11:57:26.968785-03:00
+description: "A prefeitura anunciou a construção de uma nova avenida em Feira de Santana utilizando um investimento de R$100 milhões."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMixAJBVV95cUxQTzhyTGlHbmVSMTQ3VHR5Tmk0bE1RTjlMMjdXX01Wa2syWHUwRWYxVGVkVDhuZy0zNnBzaGdoTDg4UUlqSG9ldFFhWEVSTG91SV9IN1EwQW5EelJ6dVhiV2tMcG5NZE5kV1U4ZEYwRUs2OHg2MmFVWEFKUEgyWVlUZWdaM1o4U0Y0WDBqWkdqcE5VLU4zQWJkNHJPaGR1eDFaUHhES3dvVmJselRMd2FCelFNQmlLakZSaXNlYUc3YUxpWHotTVlZbWpOUFczaXFEOHFKWmpOcGZlOUViOGZIYU0xVmtkdVZTTVhHMFFldy1hS2VCV0IxNEcyZ25jRk9vSFNHbWlUajRFM2xKNm5UV1RqVEhOLU1UNGhuZXJtMmc3NUVBRmJvRzlRSWJibFN2Vmg4VWRFcDBIUndsSmlqLXRPMG0?oc=5"
+---
+
+A Prefeitura Municipal de Feira de Santana informou que haverá a construção de uma nova avenida com o financiamento de R$100 milhões.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMixAJBVV95cUxQTzhyTGlHbmVSMTQ3VHR5Tmk0bE1RTjlMMjdXX01Wa2syWHUwRWYxVGVkVDhuZy0zNnBzaGdoTDg4UUlqSG9ldFFhWEVSTG91SV9IN1EwQW5EelJ6dVhiV2tMcG5NZE5kV1U4ZEYwRUs2OHg2MmFVWEFKUEgyWVlUZWdaM1o4U0Y0WDBqWkdqcE5VLU4zQWJkNHJPaGR1eDFaUHhES3dvVmJselRMd2FCelFNQmlLakZSaXNlYUc3YUxpWHotTVlZbWpOUFczaXFEOHFKWmpOcGZlOUViOGZIYU0xVmtkdVZTTVhHMFFldy1hS2VCV0IxNEcyZ25jRk9vSFNHbWlUajRFM2xKNm5UV1RqVEhOLU1UNGhuZXJtMmc3NUVBRmJvRzlRSWJibFN2Vmg4VWRFcDBIUndsSmlqLXRPMG0?oc=5).*
