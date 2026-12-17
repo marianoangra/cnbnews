@@ -1,0 +1,11 @@
+---
+title: "Volta Redonda oferece serviços, informações e lazer para residência Therezinha Gonçalves"
+date: 2026-12-17T15:04:33.913701-03:00
+description: "A prefeitura realiza ações de serviço, informação e lazer no Residencial Therezinha Gonçalves."
+fonte: "Prefeitura de Volta Redonda"
+fonte_url: "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOT2tLUlN0SVpFNEpmVlB4OW5mbXRIbW81X05mX05naFFVT0VnY3dxaWQ2ZWVvV29hWFhJWjJsNkVLRXFaSTZxZzhJby1EdUtSa1VfOFlSTXNhMlQ1OTliMmdBOUxncWZpMmN0NWEyREFETFN5UlA4c05VS0I5WWVjQnliZDNxUHJ1VmdtemJBM2lsZVQ1b09Ecklrd29adkhkR09qTUZpLWo0WjI1Q3NFLVk3dkNtUmk3SGdLRU9NTktDUVN4dlZqMHJxNmptSG1kRUktVDgtZjJnUkowWlViN1FmNkVRTllEM3lBekQ5ZFFNeWltV2pOY2FLQmNDTXA1aUxBQ1hlVUEzX092YXJKeW1IcjA2ZmhDSGlZeVVkcXVlcDVXcS1QMElR?oc=5"
+---
+
+A Prefeitura de Volta Redonda está realizando serviços, informações e atividades de lazer para os moradores do Residencial Therezinha Gonçalves.
+
+*A informação é de Prefeitura de Volta Redonda. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOT2tLUlN0SVpFNEpmVlB4OW5mbXRIbW81X05mX05naFFVT0VnY3dxaWQ2ZWVvV29hWFhJWjJsNkVLRXFaSTZxZzhJby1EdUtSa1VfOFlSTXNhMlQ1OTliMmdBOUxncWZpMmN0NWEyREFETFN5UlA4c05VS0I5WWVjQnliZDNxUHJ1VmdtemJBM2lsZVQ1b09Ecklrd29adkhkR09qTUZpLWo0WjI1Q3NFLVk3dkNtUmk3SGdLRU9NTktDUVN4dlZqMHJxNmptSG1kRUktVDgtZjJnUkowWlViN1FmNkVRTllEM3lBekQ5ZFFNeWltV2pOY2FLQmNDTXA1aUxBQ1hlVUEzX092YXJKeW1IcjA2ZmhDSGlZeVVkcXVlcDVXcS1QMElR?oc=5).*
