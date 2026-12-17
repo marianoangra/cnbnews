@@ -1,0 +1,11 @@
+---
+title: "Obras de urbanização do Tanque da Matinha dos Pretos serão inauguradas em 27"
+date: 2026-12-16T20:03:35.863767-03:00
+description: "A prefeitura de Feira de Santana planeja inaugurar as obras de urbanização no Tanque da Matinha dos Pretos na data indicada."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeWtHMVlWeTQ4TGNZMXdKZXQ5S1luNWtpLTZMQlItdGQ2eHNja1NjenBDNzYwWkNFemhIYTE4elRxOXJTbnhEX2JnUkRDaktORnUxQmpJMWpVUk1oc2t4cmF5V2x0OEJQcjRtZnUycWtRTmJCQnpsdm8yNXRzM043d2p3ckd4OXVNTjdHTjkySm1wVmFhb2d2aUgxTkRheXFRS29wN3JweFV2dFYxQnFPOTVwNmN6a1I2T1ZrdmdwYU5oQTdDT05JWDlqa0RFTjQ1YzItT01xdnQ1QkJXWkZ5T3lzZGItbm5yWkdJUEE2TzlybS15SGlQY2FJc3lmSnJObG5LX0d0OG5CS0tpT3QyeUZfNU9tSjU3TVdDTWR6UHRYYzNJQkJ6UlR0VQ?oc=5"
+---
+
+O município de Feira de Santana vai realizar a inauguração das obras de urbanização do Tanque da Matinha dos Pretos em 27 de dezembro.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeWtHMVlWeTQ4TGNZMXdKZXQ5S1luNWtpLTZMQlItdGQ2eHNja1NjenBDNzYwWkNFemhIYTE4elRxOXJTbnhEX2JnUkRDaktORnUxQmpJMWpVUk1oc2t4cmF5V2x0OEJQcjRtZnUycWtRTmJCQnpsdm8yNXRzM043d2p3ckd4OXVNTjdHTjkySm1wVmFhb2d2aUgxTkRheXFRS29wN3JweFV2dFYxQnFPOTVwNmN6a1I2T1ZrdmdwYU5oQTdDT05JWDlqa0RFTjQ1YzItT01xdnQ1QkJXWkZ5T3lzZGItbm5yWkdJUEE2TzlybS15SGlQY2FJc3lmSnJObG5LX0d0OG5CS0tpT3QyeUZfNU9tSjU3TVdDTWR6UHRYYzNJQkJ6UlR0VQ?oc=5).*
