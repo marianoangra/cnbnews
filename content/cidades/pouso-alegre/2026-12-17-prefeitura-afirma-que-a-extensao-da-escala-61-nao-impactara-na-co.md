@@ -1,0 +1,11 @@
+---
+title: "Prefeitura afirma que a extensão da escala 6×1 não impactará na coleta de lixo em Pouso Alegre"
+date: 2026-12-17T01:16:09.064450-03:00
+description: "A prefeitura de Pouso Alegre declarou que o fim da escala de trabalho 6×1 não terá efeito na coleta de resíduos do município."
+fonte: "Rede Moinho 24"
+fonte_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXZtTUpEcGtwZHMyYVVxNnpHNmN4RmlFSDNrREt1SWhzS18wcGI1bEFwZndsdDA2bzdMcHNHNk9SYXBvZk1Rd3BzUms0T1l4dGxEWlpBRUpDQ0J2NzhYNy1weF9ud2NsWktqTkhrSjZXOTR3eVI2M3BSblRlNXZGUVhCbGFVSFpiS0EzNWlNMFZJNmM1NTB6WTZtR09iSFRYbG1vWDVhOXRFcGl0UFJQeHJ3ODdrWVdJWlhF0gHAAUFVX3lxTFBBX1Y1b0NwM2dSeDNfbmtvNzZLTjNVZ2NHOU9NTkZWN0c5dHNBcktvN0pUdENNYm5OcWRCS0o3bGNEZWw4dzkyNXNzMldpcWRFbzBpTmtyUlpBMElyYjE1TUo5ZEhHUXpRQjQ3UzlYRDR1QWI3R21iSTBEV2pnZFBtZTJyOVVhTWY3enE1SWk3TEZNUUhra2ZFSTJCT3g3VVZ0c0V6dDh5bFE1dlJVd2JKVl9kVXVTNW82akFHVlpuUQ?oc=5"
+---
+
+De acordo com a Prefeitura de Pouso Alegre, a alteração na escala horária de trabalho 6×1 não influenciará no serviço de coleta de lixo da cidade.
+
+*A informação é de Rede Moinho 24. [Leia a matéria original](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXZtTUpEcGtwZHMyYVVxNnpHNmN4RmlFSDNrREt1SWhzS18wcGI1bEFwZndsdDA2bzdMcHNHNk9SYXBvZk1Rd3BzUms0T1l4dGxEWlpBRUpDQ0J2NzhYNy1weF9ud2NsWktqTkhrSjZXOTR3eVI2M3BSblRlNXZGUVhCbGFVSFpiS0EzNWlNMFZJNmM1NTB6WTZtR09iSFRYbG1vWDVhOXRFcGl0UFJQeHJ3ODdrWVdJWlhF0gHAAUFVX3lxTFBBX1Y1b0NwM2dSeDNfbmtvNzZLTjNVZ2NHOU9NTkZWN0c5dHNBcktvN0pUdENNYm5OcWRCS0o3bGNEZWw4dzkyNXNzMldpcWRFbzBpTmtyUlpBMElyYjE1TUo5ZEhHUXpRQjQ3UzlYRDR1QWI3R21iSTBEV2pnZFBtZTJyOVVhTWY3enE1SWk3TEZNUUhra2ZFSTJCT3g3VVZ0c0V6dDh5bFE1dlJVd2JKVl9kVXVTNW82akFHVlpuUQ?oc=5).*
