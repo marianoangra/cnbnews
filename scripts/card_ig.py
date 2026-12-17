@@ -14,7 +14,9 @@ Cada rede tem a sua lista do que já saiu: uma falha no Facebook não atrapalha 
 Regras (as mesmas do carrossel e do site):
   - Polícia e coluna nunca entram (ECA e presunção de inocência).
   - Só notícia das últimas 12 h que ainda não virou card (card-ig/postados.json, fora do git).
-  - Nacional primeiro; cidade só quando não há nacional nova. Notícia com foto do banco ganha da sem foto.
+  - Instagram 4x4 (17/12/2026): 7h/11h/15h/19h = nacional primeiro; 9h/13h/17h/21h = cidade primeiro
+    (Vale do Paraíba/Litoral Norte > outra cidade > nacional). Facebook: nacional primeiro.
+    Notícia com foto do banco ganha da sem foto.
   - Foto só do banco de fotos livres, com "foto de arquivo" e crédito no card e na legenda.
 Story não leva legenda nem figurinha de link pela API: o card do story manda para o link da bio.
 Facebook: conta em ZERNIO_FB_CONTA no services/agents/.env.
@@ -40,8 +42,31 @@ def ja_postados(rede):
         return set()
 
 
-def escolher(itens, agora, postados):
-    """Devolve a notícia do card, ou None. O índice vem do mais recente para o mais antigo."""
+# Vale do Paraíba + Litoral Norte (RMVale): a região onde a @cnbnewstv segue prefeituras, câmaras e vereadores.
+# Slug = 1º pedaço do caminho da URL da matéria (news.cnbmobile.com/<slug>/...).
+REGIAO = {
+    "aparecida", "arapei", "areias", "bananal", "cacapava", "cachoeira-paulista", "campos-do-jordao", "canas",
+    "caraguatatuba", "cruzeiro-sp", "cunha", "guaratingueta", "igarata", "ilhabela", "jacarei", "jambeiro",
+    "lagoinha", "lavrinhas", "lorena", "monteiro-lobato", "natividade-da-serra", "paraibuna", "pindamonhangaba",
+    "piquete", "potim", "queluz", "redencao-da-serra", "roseira", "santa-branca", "santo-antonio-do-pinhal",
+    "sao-bento-do-sapucai", "sao-jose-do-barreiro", "sao-jose-dos-campos", "sao-luiz-do-paraitinga",
+    "sao-sebastiao", "silveiras", "taubate", "tremembe", "ubatuba",
+}
+
+
+def slug_cidade(item):
+    return item["u"].split("://", 1)[-1].split("/")[1]
+
+
+def vez_da_cidade(agora, rede):
+    """Divisão 4x4 do Instagram (pedido do Rafael em 17/12/2026): os 8 horários das 7h às 21h alternam
+    nacional (7h, 11h, 15h, 19h) e cidade (9h, 13h, 17h, 21h). Facebook segue nacional primeiro."""
+    return rede == "ig" and agora.hour % 4 == 1
+
+
+def escolher(itens, agora, postados, cidade_primeiro=False):
+    """Devolve a notícia do card, ou None. O índice vem do mais recente para o mais antigo.
+    cidade_primeiro: cidade do Vale/Litoral Norte > outra cidade > nacional (sem cidade nova, sai nacional)."""
     limite = agora - datetime.timedelta(hours=JANELA_H)
     candidatos = []
     for i in itens:
@@ -57,7 +82,11 @@ def escolher(itens, agora, postados):
     # nacional > cidade; com foto > sem foto; descrição maior (nota mais completa) > menor; depois a mais recente
     def chave(par):
         k, i = par
-        return (i["c"] != "Brasil", cr.foto_de(i) is None, len(i.get("d") or "") < 80, k)
+        if cidade_primeiro:
+            ordem = (i["c"] == "Brasil", slug_cidade(i) not in REGIAO)
+        else:
+            ordem = (i["c"] != "Brasil",)
+        return ordem + (cr.foto_de(i) is None, len(i.get("d") or "") < 80, k)
     return min(enumerate(candidatos), key=chave)[1]
 
 
@@ -142,7 +171,7 @@ def main():
     a = ap.parse_args()
     agora = datetime.datetime.now(cr.BRT)
     postados = ja_postados(a.rede)
-    item = escolher(cr.carregar_indice(a.busca), agora, postados)
+    item = escolher(cr.carregar_indice(a.busca), agora, postados, vez_da_cidade(agora, a.rede))
     if not item:
         print(agora.isoformat(), a.rede, "nenhuma notícia nova nas últimas 12 h: sem card agora")
         return 0
