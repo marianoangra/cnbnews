@@ -1,0 +1,11 @@
+---
+title: "GPS anuncia preparação presencial para concurso público da Prefeitura de Miracema em 2027"
+date: 2026-12-17T20:00:21.189110-03:00
+description: "O GPS informa que haverá atividades presenciais e material gratuito para candidatos ao concurso público previsto pela Prefeitura de Miracema no ano que vem."
+fonte: "Sou de Palmas"
+fonte_url: "https://news.google.com/rss/articles/CBMipgJBVV95cUxPakhnLWd0LXk2XzZVc0c0OEFJcjVaa3BTaXh1bW13R1JBcUY0VzVoMEdna0JsNmN2ajZ1ZU9EOXRvNVFtdFowaFBsWDdjN09DZmdfWE43b01RYW1ZcDB5OVpFeDRDa01mQVR0N1JmYk5hU0FEVnlYWkgxdWRFQXJyR0poQUpkWjZnU2x0dnVJdVhueEFGZ0hxbTRKTVBKSkxodW9aTlByUzZmSl9MdkZlUWltaXljcEZFZmxWaEQxLTVOVXRaaTJPOUFyZkRlTE9GVVpxWUlzS0pQUWtBRldTUXhfb081STBBOUxqVFY2S0xwLVFJSVdaVFRSV01PRWNXZlgtemJIRTdVcUpDTmhQSWc0UG14RHRHWHNEWGFlNVVObkhOOUE?oc=5"
+---
+
+A empresa GPS divulgou que oferecerá preparação presencial e materiais gratuitos para quem se inscrever no concurso público da Prefeitura de Miracema, cuja data está marcada para 2027.
+
+*A informação é de Sou de Palmas. [Leia a matéria original](https://news.google.com/rss/articles/CBMipgJBVV95cUxPakhnLWd0LXk2XzZVc0c0OEFJcjVaa3BTaXh1bW13R1JBcUY0VzVoMEdna0JsNmN2ajZ1ZU9EOXRvNVFtdFowaFBsWDdjN09DZmdfWE43b01RYW1ZcDB5OVpFeDRDa01mQVR0N1JmYk5hU0FEVnlYWkgxdWRFQXJyR0poQUpkWjZnU2x0dnVJdVhueEFGZ0hxbTRKTVBKSkxodW9aTlByUzZmSl9MdkZlUWltaXljcEZFZmxWaEQxLTVOVXRaaTJPOUFyZkRlTE9GVVpxWUlzS0pQUWtBRldTUXhfb081STBBOUxqVFY2S0xwLVFJSVdaVFRSV01PRWNXZlgtemJIRTdVcUpDTmhQSWc0UG14RHRHWHNEWGFlNVVObkhOOUE?oc=5).*
