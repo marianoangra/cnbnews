@@ -1,0 +1,11 @@
+---
+title: "Concurso Prefeitura de Montenegro (RS): veja os gabaritos"
+date: 2026-12-17T23:42:51.146785-03:00
+description: "A prefeitura de Montenegro publicou os gabaritos do concurso para seleção de servidores."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xa1B4cl9zWXlxZ1dPY3YyT1ZCZTBDcHg5clVyamRsdkVPSm5NRGl0UXlQckVVRVlZSk5hMTRDVHdDemhpWVFfdEpodFVkMl8yVXp2T0V3SU9FVmhjdDN6NGZxMUUtNFZDN0ZiM0ZfSi13ZG9UbDdBbFA0NNIBgAFBVV95cUxPSkMtMDVwNTdJWE43ZHcyQ3ZaSkNfcFNOYXF1ZzhUZUNabTlrdXJxUmhHUlVvV0kxSlFoQV9FVTZ2SV90SjVqME8xT0UtUktfcXFULTJ4REl1VmRpVUU3OG12ZUV4aDN3Zm5icnR2dmhVajZabVltUDcwbkFTV3I3WA?oc=5"
+---
+
+Os candidatos ao concurso público da Prefeitura de Montenegro (RS) podem consultar os gabaritos oficiais divulgados pelo órgão.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMie0FVX3lxTE5xa1B4cl9zWXlxZ1dPY3YyT1ZCZTBDcHg5clVyamRsdkVPSm5NRGl0UXlQckVVRVlZSk5hMTRDVHdDemhpWVFfdEpodFVkMl8yVXp2T0V3SU9FVmhjdDN6NGZxMUUtNFZDN0ZiM0ZfSi13ZG9UbDdBbFA0NNIBgAFBVV95cUxPSkMtMDVwNTdJWE43ZHcyQ3ZaSkNfcFNOYXF1ZzhUZUNabTlrdXJxUmhHUlVvV0kxSlFoQV9FVTZ2SV90SjVqME8xT0UtUktfcXFULTJ4REl1VmRpVUU3OG12ZUV4aDN3Zm5icnR2dmhVajZabVltUDcwbkFTV3I3WA?oc=5).*
