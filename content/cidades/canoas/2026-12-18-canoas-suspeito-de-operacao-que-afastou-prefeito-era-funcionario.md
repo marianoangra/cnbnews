@@ -1,0 +1,13 @@
+---
+title: "Canoas: suspeito de operação que afastou prefeito era 'funcionário fantasma' na própria empresa"
+date: 2026-12-18T10:41:36.865237-03:00
+description: "Um homem atuava como funcionário fantasma em uma empresa enquanto trabalhava durante o expediente do cargo público."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNF9KYndnYlB6bGUtaGpaSGVaRWNwSkxtbFEtUW9aamd1alRPWmZXSzltN19LLWlxeDdraUhBMnpVMjlBX0NBSXYwdmkyZ3hQbmJoZUNXdXZQSE1wODBQNVZ1bkNYUTJHR0hZYmpuQlVZRTNOUEZmS1ZXSk5Xa1hCMFZaNG5xdDlsa0hfSzBVSUtBZWN3TzhwVFdncWd3em04RmZIbGVQcnpZbEpNZ3JYVnVBMDBTbURL0gHHAUFVX3lxTE90Ml9FWFdOYmxHRmJwVHBIY2lVZnAwWjNuNzJXb0JxSWhsVHhBU1hHWTJNc0QzZTRNUHdRdi1XeXh0MlBiTHVNMGFMNlhySVUwYVhWZXplZnVROWF6T3d5dVVUMnA5STk3eDRWV3gxZmc0M0tCdjdKZVZ5SHduNDNhQ3lwdl8wTDhrckpyakpSY3U4VG9fU2FHN1hjRUZrdWFHSUZPZXk0dUotQ0VYUjhpbWNIdnQxQjk2OU9BUEFtZU9qc0pwQ3c?oc=5"
+---
+
+Uma investigação apurou que um indivíduo estava operando como funcionário fantasma em uma empresa, exercendo atividades na própria instituição durante as horas de trabalho do cargo público.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNF9KYndnYlB6bGUtaGpaSGVaRWNwSkxtbFEtUW9aamd1alRPWmZXSzltN19LLWlxeDdraUhBMnpVMjlBX0NBSXYwdmkyZ3hQbmJoZUNXdXZQSE1wODBQNVZ1bkNYUTJHR0hZYmpuQlVZRTNOUEZmS1ZXSk5Xa1hCMFZaNG5xdDlsa0hfSzBVSUtBZWN3TzhwVFdncWd3em04RmZIbGVQcnpZbEpNZ3JYVnVBMDBTbURL0gHHAUFVX3lxTE90Ml9FWFdOYmxHRmJwVHBIY2lVZnAwWjNuNzJXb0JxSWhsVHhBU1hHWTJNc0QzZTRNUHdRdi1XeXh0MlBiTHVNMGFMNlhySVUwYVhWZXplZnVROWF6T3d5dVVUMnA5STk3eDRWV3gxZmc0M0tCdjdKZVZ5SHduNDNhQ3lwdl8wTDhrckpyakpSY3U4VG9fU2FHN1hjRUZrdWFHSUZPZXk0dUotQ0VYUjhpbWNIdnQxQjk2OU9BUEFtZU9qc0pwQ3c?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
