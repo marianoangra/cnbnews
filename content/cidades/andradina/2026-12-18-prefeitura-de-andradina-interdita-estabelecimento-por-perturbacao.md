@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Andradina interdita estabelecimento por perturbação do sossego"
+date: 2026-12-18T12:14:06.587538-03:00
+description: "A prefeitura de Andradina realizou a interdição de um estabelecimento comercial por causar perturbação no sossego local."
+fonte: "Hojemais.com.br"
+fonte_url: "https://news.google.com/rss/articles/CBMikwJBVV95cUxNaWluWUtTRVQ2Y25RYjhZczZ1SU0zRThpeTJjLWhMeDQ3ZFNfWnQtZUV5Mk15V1ZPNmxiSHQ2MWpSMC0wMVJXcUlsMFBDNEVYYk5uU3JfOEd0c0dpeVRxdi1ja0RtWWNLZ0lnYVU1SnBQQ1Z3Z3BRcnRzSjZ1UzdVZDRhN3lDREpFVmJEWjd1Rzl2NS1QeExTSFM2M3ZuYnNFSkhpV2FRaDhHdHR1V0NvWE5UV09uWDdSTTNOc1k3eVlUTXlUS3FxbnJ5WVJoczlzclh6Q2NLX1cwZU00NVZPYm5nUzgtZmROWExzUXUzeExPZEZzckZLZU1zYjFISzZNWWt4ZWVpd0t4a1lyQkh0WTVaUQ?oc=5"
+---
+
+Os fiscais da prefeitura de Andradina interditaram um estabelecimento comercial após constatar que ele estava causando perturbação do sossego na área.
+
+*A informação é de Hojemais.com.br. [Leia a matéria original](https://news.google.com/rss/articles/CBMikwJBVV95cUxNaWluWUtTRVQ2Y25RYjhZczZ1SU0zRThpeTJjLWhMeDQ3ZFNfWnQtZUV5Mk15V1ZPNmxiSHQ2MWpSMC0wMVJXcUlsMFBDNEVYYk5uU3JfOEd0c0dpeVRxdi1ja0RtWWNLZ0lnYVU1SnBQQ1Z3Z3BRcnRzSjZ1UzdVZDRhN3lDREpFVmJEWjd1Rzl2NS1QeExTSFM2M3ZuYnNFSkhpV2FRaDhHdHR1V0NvWE5UV09uWDdSTTNOc1k3eVlUTXlUS3FxbnJ5WVJoczlzclh6Q2NLX1cwZU00NVZPYm5nUzgtZmROWExzUXUzeExPZEZzckZLZU1zYjFISzZNWWt4ZWVpd0t4a1lyQkh0WTVaUQ?oc=5).*
