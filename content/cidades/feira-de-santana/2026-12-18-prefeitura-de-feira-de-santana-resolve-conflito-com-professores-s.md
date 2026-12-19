@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Feira de Santana resolve conflito com professores sobre pagamentos pandêmicos"
+date: 2026-12-18T23:03:04.697754-03:00
+description: "A administração municipal e os professores da cidade chegaram a acordo para regularizar débitos não pagos durante o período da pandemia."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVm9Rd1RFOGZITTZxMVpOcDJkWXpJSFpZam5QclFtTHNtWEJHel9Jck9uZUNXTzkybm9XcmVlb0psV001T2ROMFJsUDdxcGxmdWthNVlTR2RSODF1aVJDQTRiaVAtS0ZqMTljTjVwS3Y0a0dhbmswY0JyazBBSTM0UzdnZFdxaFV1RkFFYnZLMzlvZTRCQ3FUTDI2WGt3ajh5RTV4U3R3dGh1YkpJclk2dGhSZURJM3BlMXhRS2dWYzNlZ1RaS1Q3YmlfeDlZT1ViWUNhYXVTT1MySl8xSXd6NEJZY3BVQ2lobDF2aXM3bkdWbkV0ZTZsMldSLWM0cF82YWk1NzhrV2xzbXZ3enVIZzhTaWp5Vml6OFpxNGt0ampzeVZQWGFFLXRmbw?oc=5"
+---
+
+O município de Feira de Santana e representantes dos professores concluíram um entendimento para solucionar pendências financeiras que foram deixadas de lado no período da pandemia.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVm9Rd1RFOGZITTZxMVpOcDJkWXpJSFpZam5QclFtTHNtWEJHel9Jck9uZUNXTzkybm9XcmVlb0psV001T2ROMFJsUDdxcGxmdWthNVlTR2RSODF1aVJDQTRiaVAtS0ZqMTljTjVwS3Y0a0dhbmswY0JyazBBSTM0UzdnZFdxaFV1RkFFYnZLMzlvZTRCQ3FUTDI2WGt3ajh5RTV4U3R3dGh1YkpJclk2dGhSZURJM3BlMXhRS2dWYzNlZ1RaS1Q3YmlfeDlZT1ViWUNhYXVTT1MySl8xSXd6NEJZY3BVQ2lobDF2aXM3bkdWbkV0ZTZsMldSLWM0cF82YWk1NzhrV2xzbXZ3enVIZzhTaWp5Vml6OFpxNGt0ampzeVZQWGFFLXRmbw?oc=5).*
