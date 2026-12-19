@@ -1,0 +1,11 @@
+---
+title: "Feira de Santana perde referência cultural Ângelo Pinto"
+date: 2026-12-19T07:48:09.289950-03:00
+description: "A cidade de Feira de Santana perdeu uma figura fundamental na cultura, fotografia e preservação da memória local com a saída do artista Ângelo Pinto."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPTjhwMGlMVnRxSkc0bndpV0hSdFdFT1NkU095ZGxkLUt3UGh6Z3o4T3gxX3lXd0xFYTJrcC1pMndjRnRTRXdVTXNlTXp0RWFyNVI3V2RrNjAtYldXOXlscXIybmZiZU5sOWw0bmVSNHBVQm1wQ0hoY19CeHFJUi1rZFN0OV9kNU95cGJHRkdJQzZITFB5UjVKWW5OV18zdkNqOG1PZHdtY1BQTHVRS3d6VFozWm5LTWJJZjN5d3pDV2tTSE83aGpQVjJlVF8wRmdMQXhiZXRrVkd3RHNSSUllUEUzd0Z4bW9LRlBzeHlNd1o0Z1FQY0pIM1J1QUZuUzZzZkpCWW9jTy1jdVowOGVjNGJLSmRfd0R4VDd4bWs3bzQ3aFlNT2k2LWN6bmZDZjY1VzMtc0NmNDdkQ2w0NTJQRE5zZ2FaSk1na1pWUVJ3WnI4Smc1NWFLUFh3M3ROZXpydzM4?oc=5"
+---
+
+Feira de Santana registra a ausência de Ângelo Pinto, um profissional reconhecido por sua contribuição na cultura, fotografia e manutenção da história municipal.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPTjhwMGlMVnRxSkc0bndpV0hSdFdFT1NkU095ZGxkLUt3UGh6Z3o4T3gxX3lXd0xFYTJrcC1pMndjRnRTRXdVTXNlTXp0RWFyNVI3V2RrNjAtYldXOXlscXIybmZiZU5sOWw0bmVSNHBVQm1wQ0hoY19CeHFJUi1rZFN0OV9kNU95cGJHRkdJQzZITFB5UjVKWW5OV18zdkNqOG1PZHdtY1BQTHVRS3d6VFozWm5LTWJJZjN5d3pDV2tTSE83aGpQVjJlVF8wRmdMQXhiZXRrVkd3RHNSSUllUEUzd0Z4bW9LRlBzeHlNd1o0Z1FQY0pIM1J1QUZuUzZzZkpCWW9jTy1jdVowOGVjNGJLSmRfd0R4VDd4bWs3bzQ3aFlNT2k2LWN6bmZDZjY1VzMtc0NmNDdkQ2w0NTJQRE5zZ2FaSk1na1pWUVJ3WnI4Smc1NWFLUFh3M3ROZXpydzM4?oc=5).*
