@@ -138,10 +138,53 @@ test('ao vivo: só com isLiveNow + vídeo; erro de rede segura 10 min e depois c
   resposta = new Error('rede');
   assert.equal((await v.checar(t0 + 5 * 60_000)).aoVivo, true); // segura
   assert.equal((await v.checar(t0 + 11 * 60_000)).aoVivo, false); // desiste
+  // página "confirme que não é um bot" (canonical "undefined"): erro de leitura, não derruba o "ao vivo"
+  resposta = live;
+  await v.checar(t0 + 11.5 * 60_000);
+  resposta = '<link rel="canonical" href="undefined"><title> - YouTube</title>';
+  const b = await v.checar(t0 + 11.8 * 60_000);
+  assert.equal(b.aoVivo, true);
+  assert.match(b.erro ?? '', /verificação/);
   resposta = fora;
   const s = await v.checar(t0 + 12 * 60_000);
   assert.equal(s.aoVivo, false);
   assert.equal(s.url, 'https://www.youtube.com/@x/live');
+});
+
+test('ao vivo pela API oficial: "live" acende, "none"/"upcoming" não; erro da API não vira "fora"', async () => {
+  const { analisarRespostaApi, idsDoFeed, criarVigiaAoVivo } = await import('../src/admin/aovivo.ts');
+  const feed = '<entry><yt:videoId>56S4lCMqLhw</yt:videoId></entry><entry><yt:videoId>P-I0rWNLq_g</yt:videoId></entry>';
+  assert.deepEqual(idsDoFeed(feed), ['56S4lCMqLhw', 'P-I0rWNLq_g']);
+  const item = (id: string, c: string) => ({ id, snippet: { liveBroadcastContent: c } });
+  assert.deepEqual(analisarRespostaApi({ items: [item('P-I0rWNLq_g', 'none'), item('56S4lCMqLhw', 'live')] }), { aoVivo: true, videoId: '56S4lCMqLhw' });
+  assert.deepEqual(analisarRespostaApi({ items: [item('56S4lCMqLhw', 'upcoming'), item('P-I0rWNLq_g', 'none')] }), { aoVivo: false });
+  assert.deepEqual(analisarRespostaApi({ items: [] }), { aoVivo: false });
+  assert.throws(() => analisarRespostaApi({ error: { code: 403 } }));
+  let api: unknown = { items: [item('56S4lCMqLhw', 'live')] };
+  let statusApi = 200;
+  let feedOk = true;
+  const pedidos: string[] = [];
+  const fakeFetch = (async (u: string) => {
+    pedidos.push(u);
+    if (u.includes('feeds/videos.xml')) return feedOk ? new Response(feed, { status: 200 }) : new Response('', { status: 500 });
+    return new Response(JSON.stringify(api), { status: statusApi });
+  }) as unknown as typeof fetch;
+  const v = criarVigiaAoVivo('https://www.youtube.com/@x/live', fakeFetch, () => {}, { chave: 'CHAVE', canalId: 'UCx' });
+  const t0 = Date.parse('2026-12-19T12:00:00Z');
+  const s1 = await v.checar(t0);
+  assert.equal(s1.url, 'https://www.youtube.com/watch?v=56S4lCMqLhw');
+  assert.ok(pedidos[0].includes('channel_id=UCx'));
+  assert.ok(pedidos[1].includes('id=56S4lCMqLhw,P-I0rWNLq_g') && pedidos[1].includes('key=CHAVE'));
+  statusApi = 403; // cota/chave: é erro, não "fora do ar"
+  assert.equal((await v.checar(t0 + 2 * 60_000)).aoVivo, true);
+  statusApi = 200;
+  feedOk = false; // sem feed, consulta o último vídeo visto no ar
+  assert.equal((await v.checar(t0 + 4 * 60_000)).aoVivo, true);
+  assert.ok(pedidos.at(-1)!.includes('id=56S4lCMqLhw&'));
+  api = { items: [item('56S4lCMqLhw', 'none')] }; // YouTube encerrou a live
+  const s2 = await v.checar(t0 + 6 * 60_000);
+  assert.equal(s2.aoVivo, false);
+  assert.equal(s2.url, 'https://www.youtube.com/@x/live');
 });
 
 test('urgentes: só urgente/plantão das últimas 24 h; decisão some do aviso; alerta chama a Vercel', async () => {

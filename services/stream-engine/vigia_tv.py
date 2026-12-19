@@ -10,6 +10,10 @@ o transmissor foi REINICIADO (o YouTube só liga a live nova numa conexão nova)
 
 Regras:
   - "No ar" = página /live do canal com "isLiveNow":true (a mesma checagem do botão do site, aovivo.ts).
+  - 19/12/2026: o YouTube passou a devolver à rig a página "confirme que você não é um bot" e o vigia lia
+    "fora" com a live NO AR (reiniciou o transmissor a cada 10 min por 13 h). Agora: com YOUTUBE_API_KEY
+    (ambiente ou services/agents/.env) usa a API oficial (videos.list, 1 unidade de cota por consulta);
+    sem chave lê a página, e página sem dados do canal conta como ERRO de leitura, nunca como "fora".
   - Fora do ar por >= FORA_MIN min com o cnbnews-tv rodando -> reinicia o cnbnews-tv (no máximo 1 vez a cada
     ESPERA_MIN min, enquanto continuar fora). Reiniciar com a live fora do ar não custa nada.
   - Erro de rede ao checar NÃO conta como fora do ar (não reinicia às cegas).
@@ -17,7 +21,7 @@ Regras:
   - Se a live foi ENCERRADA pelo YouTube, reiniciar não basta: é preciso abrir o YouTube Studio (Transmitir ao
     vivo) para ele criar a live nova; o próximo reinício do vigia liga a conexão nela.
 """
-import json, os, re, subprocess, sys, time, urllib.request
+import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 TV = os.environ.get("CNB_TV_DIR", "/mnt/hd/tv")
@@ -33,14 +37,76 @@ def iso(t):
     return datetime.fromtimestamp(t, timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 
 
-def checar_youtube():
+CANAL_ID = os.environ.get("YOUTUBE_CANAL_ID", "UC8JfkO0NzxMHi-X42lMdEpg")
+ENV_AGENTS = os.environ.get("CNB_AGENTS_ENV", "/home/rafael/cnbnews/services/agents/.env")
+
+
+def chave_api():
+    k = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if k:
+        return k
+    try:
+        with open(ENV_AGENTS, encoding="utf-8") as f:
+            for linha in f:
+                m = re.match(r"\s*YOUTUBE_API_KEY\s*=\s*(.*?)\s*$", linha)
+                if m:
+                    return m.group(1).strip("\"'")
+    except OSError:
+        pass
+    return ""
+
+
+def ids_do_feed(xml, maximo=5):
+    return re.findall(r"<yt:videoId>([\w-]{11})</yt:videoId>", xml)[:maximo]
+
+
+def analisar_api(dados):
+    """Resposta de videos.list (part=snippet): no ar = liveBroadcastContent "live"."""
+    itens = dados.get("items") if isinstance(dados, dict) else None
+    if not isinstance(itens, list):
+        raise ValueError('API do YouTube: resposta sem "items"')
+    for i in itens:
+        if (i.get("snippet") or {}).get("liveBroadcastContent") == "live" and i.get("id"):
+            return True, i["id"]
+    return False, None
+
+
+def checar_api(chave, id_conhecido=None):
+    """(ao_vivo, video_id) pela API oficial. Erro de rede/HTTP/cota levanta exceção (não decide nada)."""
+    ids = [id_conhecido] if id_conhecido else []
+    try:
+        xml = urllib.request.urlopen(
+            f"https://www.youtube.com/feeds/videos.xml?channel_id={CANAL_ID}", timeout=20).read().decode("utf-8", "replace")
+        ids += [i for i in ids_do_feed(xml) if i not in ids]
+    except Exception:
+        pass  # sem feed: segue só com o último vídeo visto no ar
+    if not ids:
+        raise RuntimeError("feed do canal indisponível e nenhum vídeo conhecido")
+    url = "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(
+        {"part": "snippet", "id": ",".join(ids), "key": chave})
+    try:
+        return analisar_api(json.load(urllib.request.urlopen(url, timeout=20)))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"API do YouTube HTTP {e.code}") from None  # sem a URL (ela leva a chave)
+
+
+def pagina_legivel(html):
+    return re.search(r'<link rel="canonical" href="https://www\.youtube\.com/', html) is not None
+
+
+def checar_youtube(id_conhecido=None):
     """(ao_vivo, video_id). Levanta exceção em erro de rede/HTTP."""
+    chave = chave_api()
+    if chave:
+        return checar_api(chave, id_conhecido)
     req = urllib.request.Request(URL_LIVE, headers={
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
         "Accept-Language": "pt-BR,pt;q=0.9",
         "Cookie": "CONSENT=YES+1",
     })
     html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
+    if not pagina_legivel(html):
+        raise RuntimeError("YouTube devolveu página de verificação (sem dados do canal)")
     ao_vivo = re.search(r'"isLiveNow"\s*:\s*true', html) is not None
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', html)
     return (ao_vivo and m is not None), (m.group(1) if m else None)
@@ -103,7 +169,7 @@ def main():
     except (OSError, ValueError):
         st = {}
     try:
-        ao_vivo, vid = checar_youtube()
+        ao_vivo, vid = checar_youtube(st.get("videoId"))
     except Exception as e:  # rede/HTTP: não decide nada, só registra
         st["erro"], st["verificadoEm"] = str(e)[:200], iso(agora)
         gravar(st)
@@ -145,7 +211,19 @@ def teste():
     st, r, _ = decidir({}, t0, False, None, False)
     st, r, _ = decidir(st, t0 + 7 * 60, False, None, False)
     assert not r and "parado" in st["alerta"]  # transmissor parado: não reinicia (systemd cuida), só alerta
-    print("ok: 8 casos")
+    item = lambda i, c: {"id": i, "snippet": {"liveBroadcastContent": c}}
+    assert analisar_api({"items": [item("P-I0rWNLq_g", "none"), item("56S4lCMqLhw", "live")]}) == (True, "56S4lCMqLhw")
+    assert analisar_api({"items": [item("56S4lCMqLhw", "upcoming")]}) == (False, None)
+    assert analisar_api({"items": []}) == (False, None)
+    try:
+        analisar_api({"error": {"code": 403}})
+        raise AssertionError("erro da API tinha de levantar exceção")
+    except ValueError:
+        pass
+    assert ids_do_feed("<yt:videoId>56S4lCMqLhw</yt:videoId><yt:videoId>P-I0rWNLq_g</yt:videoId>") == ["56S4lCMqLhw", "P-I0rWNLq_g"]
+    assert pagina_legivel('<link rel="canonical" href="https://www.youtube.com/channel/UC8JfkO0NzxMHi-X42lMdEpg">')
+    assert not pagina_legivel('<link rel="canonical" href="undefined"><title> - YouTube</title>')
+    print("ok: 15 casos")
 
 
 if __name__ == "__main__":

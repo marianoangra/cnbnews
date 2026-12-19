@@ -163,7 +163,12 @@ function empurrarFotos() {
   clearTimeout(pushFotos);
   pushFotos = setTimeout(() => empurrarDepois(), 90_000);
 }
-const vigia = criarVigiaAoVivo(process.env.YOUTUBE_LIVE_URL || CANAL_LIVE_PADRAO);
+const vigia = criarVigiaAoVivo(
+  process.env.YOUTUBE_LIVE_URL || CANAL_LIVE_PADRAO,
+  fetch,
+  console.log,
+  process.env.YOUTUBE_API_KEY ? { chave: process.env.YOUTUBE_API_KEY, canalId: process.env.YOUTUBE_CANAL_ID } : undefined,
+);
 
 export function criarServidor(token: string) {
   return createServer(async (req, res) => {
