@@ -1,0 +1,11 @@
+---
+title: "Acidente com trem deixa motorista ferido e carro destruído em Almirante Tamandaré"
+date: 2026-12-20T02:10:53.965316-03:00
+description: "Um vídeo mostra um acidente envolvendo trem que deixou o motorista ferido e um veículo totalmente destruído na cidade de Almirante Tamandaré."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWhUSXRfdzNMRTZybDV1NFRvWVNZUEUtcl9ETjdMd3R3Y1BmTDNDWERRc3JBa3VXbFp4UXFCV0xRZ0d1bkhTN25hSktKWk85R3N5VmNtVGhPZE5UX09na1RJYW5kVVFSQnhNNFRCV2c2UFhRY3ZUTkk1eGxUcUJpZjFud1Mtbk5PREpwSjM0OUJPakNoVnZJ0gGcAUFVX3lxTE5XcktGSnBJUDc3WFVIS2tUWUZSOWVfSFZDYklHLVIwWWVrdHZ2Tlc1cXZUWTA2dGNJcW9XU2I5Wjh0azhnd3I5YUVhRmtHb1JjTXpBYzl1bUNaWFhKZ012bWZEU1MxS2JyYkRRa21NVzF5T012cGdtSzlHWWp1WUE4UV9kdzFERTlzcVhlRjNJLTVFNm1aSFVTOEJoZg?oc=5"
+---
+
+Em Almirante Tamandaré, um vídeo revela que um acidente com trem resultou em ferimentos para o motorista e total destruição do carro envolvido.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWhUSXRfdzNMRTZybDV1NFRvWVNZUEUtcl9ETjdMd3R3Y1BmTDNDWERRc3JBa3VXbFp4UXFCV0xRZ0d1bkhTN25hSktKWk85R3N5VmNtVGhPZE5UX09na1RJYW5kVVFSQnhNNFRCV2c2UFhRY3ZUTkk1eGxUcUJpZjFud1Mtbk5PREpwSjM0OUJPakNoVnZJ0gGcAUFVX3lxTE5XcktGSnBJUDc3WFVIS2tUWUZSOWVfSFZDYklHLVIwWWVrdHZ2Tlc1cXZUWTA2dGNJcW9XU2I5Wjh0azhnd3I5YUVhRmtHb1JjTXpBYzl1bUNaWFhKZ012bWZEU1MxS2JyYkRRa21NVzF5T012cGdtSzlHWWp1WUE4UV9kdzFERTlzcVhlRjNJLTVFNm1aSFVTOEJoZg?oc=5).*
