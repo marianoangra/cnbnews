@@ -1,0 +1,12 @@
+---
+title: "Obras nas rodovias de Uberaba alteram trânsito neste sábado"
+date: 2026-12-20T17:01:39.133877-03:00
+description: "As obras realizadas em rodovias da cidade e região de Uberaba estão impactando o fluxo de veículos no dia 19 deste mês."
+fonte: "JM Online"
+fonte_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0ZCVENiMTVmQkkza3BKdl96R3hkVVdQQXRQdHZHZWVqVFZZa1YzbXRTUGgwUXp2NGlnYTFLWll0VDQ3NHJuN3NNT2VSZ2k5a1VPQmstelhYbEFQNzIxLWlUbHFIUjZYd3dhMVRzcWIwUWtSYVRjNENPRGJlSU10czhhVWFKOUFOdHk2Y1ZhdjRKREVEbjJpTE5HOXhSbl9TQ0JDMkdrMkhZMVpkX09YcdIBuAFBVV95cUxPQVh0ZnpnWHZzdGtjdXRpb193eGRKS3BXSGxaYWY0bU1YdnlQSHFKcVJnM0gxNVR1SnBCMkczQ3l3dExBam4wREFwM1Y3bmVDSWZYVGY2TE1FaTFndDlpZF9iRXI0M0k1cmtuZll2cTNDdDZHYVIxeVliaFg4NUx4MlY2ZjBhR29UMGpwREFnNmNkVjNESEJ5eDQtVktqTC1LSTZCQlVZRUhSMjVsQVMwaFpxTTVZNmIy?oc=5"
+foto_banco: "/fotos/uberaba/uberaba-18.jpg"
+---
+
+A execução de obras nas principais rodovias de Uberaba e sua região está causando alterações no trânsito durante o sábado, data em que as atividades ocorreram.
+
+*A informação é de JM Online. [Leia a matéria original](https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0ZCVENiMTVmQkkza3BKdl96R3hkVVdQQXRQdHZHZWVqVFZZa1YzbXRTUGgwUXp2NGlnYTFLWll0VDQ3NHJuN3NNT2VSZ2k5a1VPQmstelhYbEFQNzIxLWlUbHFIUjZYd3dhMVRzcWIwUWtSYVRjNENPRGJlSU10czhhVWFKOUFOdHk2Y1ZhdjRKREVEbjJpTE5HOXhSbl9TQ0JDMkdrMkhZMVpkX09YcdIBuAFBVV95cUxPQVh0ZnpnWHZzdGtjdXRpb193eGRKS3BXSGxaYWY0bU1YdnlQSHFKcVJnM0gxNVR1SnBCMkczQ3l3dExBam4wREFwM1Y3bmVDSWZYVGY2TE1FaTFndDlpZF9iRXI0M0k1cmtuZll2cTNDdDZHYVIxeVliaFg4NUx4MlY2ZjBhR29UMGpwREFnNmNkVjNESEJ5eDQtVktqTC1LSTZCQlVZRUhSMjVsQVMwaFpxTTVZNmIy?oc=5).*
