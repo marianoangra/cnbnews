@@ -1,0 +1,13 @@
+---
+title: "Airton Souza, prefeito afastado de Canoas, já foi investigado após vídeo com dinheiro nas calças"
+date: 2026-12-20T04:24:47.424126-03:00
+description: "O prefeito de Canoas que está afastado foi investigado por um vídeo em que aparece com dinheiro nas calças."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3ItYjcyU19QMkhsc0VYZDNvcmJxNE94M2JROXliMHVldzRldjV5ZXBDVVpXRHJ2N0tWdjdNUkI0WW43WEE2dnJHN2Jqck16QndxQ0l1QkdaRDNTOVpONGdiM1BRd0hWUFpfODNUbTdCQW9OTnFJblZwZGs5MGFzemxNZGl0U3diQ0U2X3RONWxOQVdOUTQ2ZjFteW5aLTMxT1cxVGlndG1UZjVwX2ZwMzBXclp2UDTSAcYBQVVfeXFMUDUwQlMwWnBiY19KS3RFUk5TR09zSFZSWGZ3cFRWa0ZzbHJyU0l0VDlFYmZYanVPZ2pmUkkzUnAtRXVtSVc3dGNNYXRNMWdyV1lxbDZVb2ZReU9xLVpVS1dPZFBuY1FpR1BYTm1QTmctdW9lemNNMmphZ3A5bklHUVNPM2JBb3FJS3RhNE1LM2JqeWd4UkhfMTBJNW1zWF9NaERBaFdvdXhnRXpJaTNXVHJVQm5QSHJlV1N3SXUzRFY3SEF0VXJB?oc=5"
+---
+
+Airton Souza, atualmente afastado do cargo de prefeito em Canoas, já esteve sob investigação após o surgimento de um vídeo mostrando ele com dinheiro nas calças.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3ItYjcyU19QMkhsc0VYZDNvcmJxNE94M2JROXliMHVldzRldjV5ZXBDVVpXRHJ2N0tWdjdNUkI0WW43WEE2dnJHN2Jqck16QndxQ0l1QkdaRDNTOVpONGdiM1BRd0hWUFpfODNUbTdCQW9OTnFJblZwZGs5MGFzemxNZGl0U3diQ0U2X3RONWxOQVdOUTQ2ZjFteW5aLTMxT1cxVGlndG1UZjVwX2ZwMzBXclp2UDTSAcYBQVVfeXFMUDUwQlMwWnBiY19KS3RFUk5TR09zSFZSWGZ3cFRWa0ZzbHJyU0l0VDlFYmZYanVPZ2pmUkkzUnAtRXVtSVc3dGNNYXRNMWdyV1lxbDZVb2ZReU9xLVpVS1dPZFBuY1FpR1BYTm1QTmctdW9lemNNMmphZ3A5bklHUVNPM2JBb3FJS3RhNE1LM2JqeWd4UkhfMTBJNW1zWF9NaERBaFdvdXhnRXpJaTNXVHJVQm5QSHJlV1N3SXUzRFY3SEF0VXJB?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
