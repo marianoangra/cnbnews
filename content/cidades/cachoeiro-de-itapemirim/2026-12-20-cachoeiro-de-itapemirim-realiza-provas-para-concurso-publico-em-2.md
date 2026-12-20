@@ -1,0 +1,11 @@
+---
+title: "Cachoeiro de Itapemirim realiza provas para concurso público em 28/12"
+date: 2026-12-20T03:16:08.589047-03:00
+description: "A Câmara de Cachoeiro de Itapemirim publicou as provas do concurso que serão aplicadas no dia 28 de dezembro."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmNnSFVrd1d2RmdSaVZXSVNyYTJxZmJuaGt2Q29IWUR0bFhrMGlTSGlTYzFVc0J6ZlFHLW9wUmpJdmw3M3hPbE15eDVrRVRfNUJVSUFkLWFGV2ZUMUp4M0RkQ2pTeVFxdTdEMlpxRThNUy1sc0VQclRJUEw3VHdDamhZalRHTEdUZ0pBcjdNTdIBlAFBVV95cUxQTGx0Q0s5VDZobWluemNQTExpaGY4Vll6djhxOXNqNngxSmFFcmlTVl9yWVpDQjFuU2VGLWptQlg1U3VMcHdKOFBmaTJfd3VOZDI2UUhPb044MHlHMjNaVDVueThCM3JOZ2wtNE9BdWlKUVltc085bmdILU9TUnN6MERvb2V1S29ON0VGOW1oakg5MnQt?oc=5"
+---
+
+O município de Cachoeiro de Itapemirim está previsto realizar o concurso público com provas agendadas para o dia 28 de dezembro.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmNnSFVrd1d2RmdSaVZXSVNyYTJxZmJuaGt2Q29IWUR0bFhrMGlTSGlTYzFVc0J6ZlFHLW9wUmpJdmw3M3hPbE15eDVrRVRfNUJVSUFkLWFGV2ZUMUp4M0RkQ2pTeVFxdTdEMlpxRThNUy1sc0VQclRJUEw3VHdDamhZalRHTEdUZ0pBcjdNTdIBlAFBVV95cUxQTGx0Q0s5VDZobWluemNQTExpaGY4Vll6djhxOXNqNngxSmFFcmlTVl9yWVpDQjFuU2VGLWptQlg1U3VMcHdKOFBmaTJfd3VOZDI2UUhPb044MHlHMjNaVDVueThCM3JOZ2wtNE9BdWlKUVltc085bmdILU9TUnN6MERvb2V1S29ON0VGOW1oakg5MnQt?oc=5).*
