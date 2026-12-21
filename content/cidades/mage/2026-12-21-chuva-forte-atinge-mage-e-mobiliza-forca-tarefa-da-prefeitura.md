@@ -1,0 +1,11 @@
+---
+title: "Chuva forte atinge Magé e mobiliza força-tarefa da Prefeitura"
+date: 2026-12-21T04:42:59.714885-03:00
+description: "Magé foi atingido por chuvas intensas que geraram a mobilização de uma equipe especializada da prefeitura para lidar com as condições climáticas."
+fonte: "O Dia"
+fonte_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzhWZDZZUUxlcURnSTlWbGhBalppNGFtd0tMSzJZRHdoZnRxMHFaVml6VGtQTnZ6LXY2SHFXVm9mWGJUajZrRVdXSU5hNWtwNE5adDdBeVV3N2h5SjRUMmNZS21TcERwUjByUkNzX0xFVHd1TlloWUxkSEV2TmNpOW9MeTVyMFVCTFFDSHhZV3NqcmJlQTdnZG4wenJuanVRSnVBQ0hfTDZZYzJYalJr0gG0AUFVX3lxTFB2dWo0eEdzQlF1TlZ1Y0F3UlRRWkE4WG1wTkFFNUFncDhvd244R2JabXBsa1dBS2hpQkJlbW0wQnEzZmNmTHlsR0gxanFNQUh1ZFJXWkxNSlR4dVRPSGRyYXNoX19TcFMwWWItblRWN1F4dkxwZkd5Wi1qMlJ2S2E5V1JZSkFlU1BvOVNyc3hmbjJEanJDQWwzb0UtaGR4Y0ozZ3ZISlpwTXl0ekhhY2plcjFJTQ?oc=5"
+---
+
+A cidade de Magé enfrentou forte chuva na região, o que exigiu a intervenção imediata de uma força-tarefa da prefeitura para garantir os serviços essenciais.
+
+*A informação é de O Dia. [Leia a matéria original](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzhWZDZZUUxlcURnSTlWbGhBalppNGFtd0tMSzJZRHdoZnRxMHFaVml6VGtQTnZ6LXY2SHFXVm9mWGJUajZrRVdXSU5hNWtwNE5adDdBeVV3N2h5SjRUMmNZS21TcERwUjByUkNzX0xFVHd1TlloWUxkSEV2TmNpOW9MeTVyMFVCTFFDSHhZV3NqcmJlQTdnZG4wenJuanVRSnVBQ0hfTDZZYzJYalJr0gG0AUFVX3lxTFB2dWo0eEdzQlF1TlZ1Y0F3UlRRWkE4WG1wTkFFNUFncDhvd244R2JabXBsa1dBS2hpQkJlbW0wQnEzZmNmTHlsR0gxanFNQUh1ZFJXWkxNSlR4dVRPSGRyYXNoX19TcFMwWWItblRWN1F4dkxwZkd5Wi1qMlJ2S2E5V1JZSkFlU1BvOVNyc3hmbjJEanJDQWwzb0UtaGR4Y0ozZ3ZISlpwTXl0ekhhY2plcjFJTQ?oc=5).*
