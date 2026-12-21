@@ -1,0 +1,11 @@
+---
+title: "Manaus recebe espetáculos musicais especiais de Natal na Ponta Negra"
+date: 2026-12-21T19:12:31.751493-03:00
+description: "A Prefeitura de Manaus promove atividades musicais durante o Natal em áreas específicas da cidade, incluindo a região da Ponta Negra."
+fonte: "Prefeitura de Manaus"
+fonte_url: "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOTVVcUt1dVFSTTZiWkl6NjZ1R2Jvck84bm5GTkx4bUxfNEVqU1NDUGkyVVozS1VveGFhMnhSTEZPb0RZRVEwY0QxNXhnR2UzVlpNZ3ltTEJvQXV3QUNqQ0YtX2lNdHZSSmxkUzliMlpLdnBCTEEzN05ZbC1TNjZxMERaMUlBNno2aGVNV1dqYUVpbWE2RDNmTjZRbWhyM2VVaEE4Q0RLaVUzVlllckpjdl9LQ1YyOWkySVdTTnY5RUtTTFdoMURTY3Zrc080LUVsOWdDT3VaM0c2amZ3NzNia0REUjByanMyWVdlWTV4V0lzTUhPaVBUQ2E0UHNSMlhFZ0NJazBjazYwazdQekw0UnIzRzZOeHhyMF9lWTFSU0FmaGRBck5QWDMwY1M4dw?oc=5"
+---
+
+A prefeitura organizou eventos musicais exclusivos para o mês de dezembro na Ponta Negra, com objetivo de oferecer entretenimento cultural aos moradores e visitantes durante as festas natalinas.
+
+*A informação é de Prefeitura de Manaus. [Leia a matéria original](https://news.google.com/rss/articles/CBMirgJBVV95cUxOOTVVcUt1dVFSTTZiWkl6NjZ1R2Jvck84bm5GTkx4bUxfNEVqU1NDUGkyVVozS1VveGFhMnhSTEZPb0RZRVEwY0QxNXhnR2UzVlpNZ3ltTEJvQXV3QUNqQ0YtX2lNdHZSSmxkUzliMlpLdnBCTEEzN05ZbC1TNjZxMERaMUlBNno2aGVNV1dqYUVpbWE2RDNmTjZRbWhyM2VVaEE4Q0RLaVUzVlllckpjdl9LQ1YyOWkySVdTTnY5RUtTTFdoMURTY3Zrc080LUVsOWdDT3VaM0c2amZ3NzNia0REUjByanMyWVdlWTV4V0lzTUhPaVBUQ2E0UHNSMlhFZ0NJazBjazYwazdQekw0UnIzRzZOeHhyMF9lWTFSU0FmaGRBck5QWDMwY1M4dw?oc=5).*

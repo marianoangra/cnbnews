@@ -1,0 +1,13 @@
+---
+title: "Licitação de R$ 55 milhões em Jequié suspeita de duplicidade de custos"
+date: 2026-12-21T18:05:55.769631-03:00
+description: "A licitação com valor de R$ 55 milhões em Jequié está sendo investigada por possíveis repetições nos gastos."
+fonte: "A TARDE"
+fonte_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFdQXzUxZ19YTnJyR2RoYlZ0ZnF3Y1Zwc0JCeFRxT3Blc1AzM1hoYjFSRmZuUVROT2RJdWctdjJoQ1ZjWmFVRlVEeW5TM2pMVUhHckRNV3NyTmhpT2YxczJuSFh2MGhDXzZ2anpLdFFxTF8tMkVXSTZGcEV3T1huTFR5ZEZKVUIwUEx6UDRDZF9wQ2dQQ0R5NEtkUVVoTGUyaWRCcEdXdW1PMUMybEtZV0pLd0PSAbwBQVVfeXFMT3E3aEhDLWVVTFRMclh4MllIdUg5YWVyWDBEdlJkT3Q5cU9OaFltZGlaSnZNUnhTdGZUbzFLckdGUGR4RmJoRXNMOFdFNE1rQy1wQlI3LUlrc1JBQW54NDY2am82UnNfT2lrRkI3ZTdqOVFiTFNYOUUwaXM2WDgwVVZSOUhzTldydC1fT3F3dG51N2FNaGZJcm1PenhBVlNKWngxeEJCWFk0bEtWYUFya1Uwa1FmY1dnM3ZYeDg?oc=5"
+---
+
+Uma licitação no município de Jequié, que envolve um valor total de R$ 55 milhões, foi objeto de investigação por suspeitas de duplicidade de custos.
+
+*A informação é de A TARDE. [Leia a matéria original](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFdQXzUxZ19YTnJyR2RoYlZ0ZnF3Y1Zwc0JCeFRxT3Blc1AzM1hoYjFSRmZuUVROT2RJdWctdjJoQ1ZjWmFVRlVEeW5TM2pMVUhHckRNV3NyTmhpT2YxczJuSFh2MGhDXzZ2anpLdFFxTF8tMkVXSTZGcEV3T1huTFR5ZEZKVUIwUEx6UDRDZF9wQ2dQQ0R5NEtkUVVoTGUyaWRCcEdXdW1PMUMybEtZV0pLd0PSAbwBQVVfeXFMT3E3aEhDLWVVTFRMclh4MllIdUg5YWVyWDBEdlJkT3Q5cU9OaFltZGlaSnZNUnhTdGZUbzFLckdGUGR4RmJoRXNMOFdFNE1rQy1wQlI3LUlrc1JBQW54NDY2am82UnNfT2lrRkI3ZTdqOVFiTFNYOUUwaXM2WDgwVVZSOUhzTldydC1fT3F3dG51N2FNaGZJcm1PenhBVlNKWngxeEJCWFk0bEtWYUFya1Uwa1FmY1dnM3ZYeDg?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
