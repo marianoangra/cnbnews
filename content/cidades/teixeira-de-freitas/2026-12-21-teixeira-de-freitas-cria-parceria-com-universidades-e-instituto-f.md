@@ -1,0 +1,11 @@
+---
+title: "Teixeira de Freitas cria parceria com universidades e instituto federal para fortalecer formação continuada em tecnologias"
+date: 2026-12-21T10:55:47.059120-03:00
+description: "A prefeitura de Teixeira de Freitas está trabalhando com instituições educacionais para melhorar a capacitação técnica dos cidadãos."
+fonte: "Prefeitura de Teixeira de Freitas"
+fonte_url: "https://news.google.com/rss/articles/CBMikAJBVV95cUxNM29COGk5bHdvNGMtTmtSclUzT1JCQ2R4ZzVxZ2UzajRnRWJpM1lwLUl1Y3U1U2t3TWFNalY1Z1ZBZ1dBOHYzdnUzbTU4WVJPYmJEZ2p4UXEwUHY0REsySUxxRS0yQnpKUnNBMnlhSE90WVJHSEVMZ2VBYjZ4S1lPal9pa2tBT2RveHVKc090T25GdUNkaDJhT04tZXRPcHF6MGhJdFNHMG1IQkJ0eC1hczA3eDlEZ1BfMEk0YXFFUHMwSWlIQXlwREZTbWJKN1RmT1BpTzI0OGJOaW1lNGJyUnJJcF9pUGJKSGVPMHRPZ2hjMXlHX3UzSlhNRDRjbm5UNF8yUGZod1hzZ05IcmQ2Yg?oc=5"
+---
+
+A gestão municipal de Teixeira de Freitas busca fortalecer a formação continuada em tecnologias por meio de parceria com universidades e o Instituto Federal, visando ampliar as oportunidades educacionais no município.
+
+*A informação é de Prefeitura de Teixeira de Freitas. [Leia a matéria original](https://news.google.com/rss/articles/CBMikAJBVV95cUxNM29COGk5bHdvNGMtTmtSclUzT1JCQ2R4ZzVxZ2UzajRnRWJpM1lwLUl1Y3U1U2t3TWFNalY1Z1ZBZ1dBOHYzdnUzbTU4WVJPYmJEZ2p4UXEwUHY0REsySUxxRS0yQnpKUnNBMnlhSE90WVJHSEVMZ2VBYjZ4S1lPal9pa2tBT2RveHVKc090T25GdUNkaDJhT04tZXRPcHF6MGhJdFNHMG1IQkJ0eC1hczA3eDlEZ1BfMEk0YXFFUHMwSWlIQXlwREZTbWJKN1RmT1BpTzI0OGJOaW1lNGJyUnJJcF9pUGJKSGVPMHRPZ2hjMXlHX3UzSlhNRDRjbm5UNF8yUGZod1hzZ05IcmQ2Yg?oc=5).*
