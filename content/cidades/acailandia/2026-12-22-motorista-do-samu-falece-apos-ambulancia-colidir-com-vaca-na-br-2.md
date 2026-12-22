@@ -1,0 +1,11 @@
+---
+title: "Motorista do Samu falece após ambulância colidir com vaca na BR-222 em Açailândia"
+date: 2026-12-22T04:56:32.932976-03:00
+description: "Um motorista que trabalha no SAMU morreu após a ambulância onde ele estava bater em uma vaca na rodovia BR-222, localizada em Açailândia."
+fonte: "Imirante.com"
+fonte_url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JCdmFGWmowZGhJQTVoU3loaWpvbW1tNmR4NXp4VTNmVW90NG5STGw4alF4Tkdmd3FGX2dITUtfdEtpXzRjMEdBYVc3TGt5TEZQMnpHTWtxdEpjTEJNVlBSS0lLUjhOX0NiOF9XRVpnVUpYOTk2TmhmaDhGMmdFaHZZUVhlZnhBcWtZOW85MmtIc0hvOVgxY9IBngFBVV95cUxOay1aOVg4b1RHRWkyOENrbHRYMFdvQlNpck53YTNTRXJ0NTUtLVNJaUNidGVIUDl5a3hMWFJZMDBvazh1UUhzejlLTnFEZWhsaTMzcjFnaldTVEpMTWJkSnE3ckR4bGhiSjFXbjcxd0FWWkUyLWJhRXQ4cG4wLW1Sb182aEhuZmlEZjRRLXRoRzB6R3gzczNzWFp3WTk0QQ?oc=5"
+---
+
+O motorista do serviço de emergência da região faleceu após sua ambulância colidir com uma vaca na estrada BR-222, município de Açailândia.
+
+*A informação é de Imirante.com. [Leia a matéria original](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JCdmFGWmowZGhJQTVoU3loaWpvbW1tNmR4NXp4VTNmVW90NG5STGw4alF4Tkdmd3FGX2dITUtfdEtpXzRjMEdBYVc3TGt5TEZQMnpHTWtxdEpjTEJNVlBSS0lLUjhOX0NiOF9XRVpnVUpYOTk2TmhmaDhGMmdFaHZZUVhlZnhBcWtZOW85MmtIc0hvOVgxY9IBngFBVV95cUxOay1aOVg4b1RHRWkyOENrbHRYMFdvQlNpck53YTNTRXJ0NTUtLVNJaUNidGVIUDl5a3hMWFJZMDBvazh1UUhzejlLTnFEZWhsaTMzcjFnaldTVEpMTWJkSnE3ckR4bGhiSjFXbjcxd0FWWkUyLWJhRXQ4cG4wLW1Sb182aEhuZmlEZjRRLXRoRzB6R3gzczNzWFp3WTk0QQ?oc=5).*
