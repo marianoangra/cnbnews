@@ -1,0 +1,12 @@
+---
+title: "Prefeitura de Poá prorrogou até dezembro o prazo para seleção de docentes"
+date: 2026-12-22T18:06:24.465742-03:00
+description: "A prefeitura de Poá estendeu o prazo final para a seleção de professores até o mês de dezembro deste ano."
+fonte: "Guarulhos Online"
+fonte_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGFkak85c1hMMXM0dExVdEJ5c3VRTGs0X2E4cER2aURsdkttVF9zLUVWSlFwd19TUDJfd0tXRlEyUUJfdFJiNUR2OC11Vm9mZkZiTzJvZmc3VXc2M0tIS1JMMTRrQURhemhOc3VvNTZINlNYREpCWXRiMHpKcHZBQjh3NFB0Ym5ZMGZGeWdnbl9SZ1h0WWQ3WTM3Z0kwd9IBowFBVV95cUxPUHdMMllsRGU0ejZ2NXJJbEtkUlF4QXpubmNpN1RocUJtaVBBMWZaN0N1Rm5nUm9PRGU5bHh3dURqZVZ4MEZLWHA0bC1fSGx2ZzlLZjlBRllqRS1JTm5YdFFxRVhxd1lPY2VkNk1GNHFEMTljLVB4dDBoVUt5blV6RHVnTXlxem9iZ3g4Y29IQWdNZE56TWVoeDUxOW5Lb2dxU2RB?oc=5"
+foto_banco: "/fotos/poa/poa-03.jpg"
+---
+
+A administração municipal do município de Poá decidiu prolongar o período limite para a escolha dos docentes até que se conclua no mês de dezembro.
+
+*A informação é de Guarulhos Online. [Leia a matéria original](https://news.google.com/rss/articles/CBMingFBVV95cUxQSGFkak85c1hMMXM0dExVdEJ5c3VRTGs0X2E4cER2aURsdkttVF9zLUVWSlFwd19TUDJfd0tXRlEyUUJfdFJiNUR2OC11Vm9mZkZiTzJvZmc3VXc2M0tIS1JMMTRrQURhemhOc3VvNTZINlNYREpCWXRiMHpKcHZBQjh3NFB0Ym5ZMGZGeWdnbl9SZ1h0WWQ3WTM3Z0kwd9IBowFBVV95cUxPUHdMMllsRGU0ejZ2NXJJbEtkUlF4QXpubmNpN1RocUJtaVBBMWZaN0N1Rm5nUm9PRGU5bHh3dURqZVZ4MEZLWHA0bC1fSGx2ZzlLZjlBRllqRS1JTm5YdFFxRVhxd1lPY2VkNk1GNHFEMTljLVB4dDBoVUt5blV6RHVnTXlxem9iZ3g4Y29IQWdNZE56TWVoeDUxOW5Lb2dxU2RB?oc=5).*
