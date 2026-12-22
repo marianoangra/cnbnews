@@ -1,0 +1,11 @@
+---
+title: "Bragança Paulista sanciona leis para parcerias, impostos e fios urbanos"
+date: 2026-12-22T18:10:20.942036-03:00
+description: "A cidade de Bragança Paulista assinou leis que regulam parcerias, impostos e instalações de fios urbanos."
+fonte: "Guarulhos Online"
+fonte_url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXJqdmxLQ3NBTENTVzhzZkxObnd4MndwWjlzanJBVjNwUUhNZUE1bWNKbDJYOWM1aVlJMmpiU0hVMzZIelpIVlk2RnpKOEozWTdYdmNQQUFIWXcybTZEZGdDOWI5Ym8tclNKQnFtV05xQzF0OW9tVHlLeUU5b203dkx1LWhXV3huelExWUFHUDNYdjRaYnfSAZsBQVVfeXFMT3dBNU44ZU84eV9wSlRUdVFPaFVtWER0Si0zcXlrckc1ZE4xSGJINmFxUVlKRGx6Q0N1TG8tZThRUWh5aXMzVEo5X2oxZU04aFJqb2d0XzcxM2hWc2lOc3NtdDV2ZTY3QVZRaDNvTGNTODdNd2k3UEVDTGsxeWpwYjZVaURDUEVfazVXOXhxYkNtNTBRVmVPWUNhWlU?oc=5"
+---
+
+Bragança Paulista aprovou leis específicas para definir regras sobre parcerias com empresas, sistema tributário e infraestrutura de fios urbanos.
+
+*A informação é de Guarulhos Online. [Leia a matéria original](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXJqdmxLQ3NBTENTVzhzZkxObnd4MndwWjlzanJBVjNwUUhNZUE1bWNKbDJYOWM1aVlJMmpiU0hVMzZIelpIVlk2RnpKOEozWTdYdmNQQUFIWXcybTZEZGdDOWI5Ym8tclNKQnFtV05xQzF0OW9tVHlLeUU5b203dkx1LWhXV3huelExWUFHUDNYdjRaYnfSAZsBQVVfeXFMT3dBNU44ZU84eV9wSlRUdVFPaFVtWER0Si0zcXlrckc1ZE4xSGJINmFxUVlKRGx6Q0N1TG8tZThRUWh5aXMzVEo5X2oxZU04aFJqb2d0XzcxM2hWc2lOc3NtdDV2ZTY3QVZRaDNvTGNTODdNd2k3UEVDTGsxeWpwYjZVaURDUEVfazVXOXhxYkNtNTBRVmVPWUNhWlU?oc=5).*
