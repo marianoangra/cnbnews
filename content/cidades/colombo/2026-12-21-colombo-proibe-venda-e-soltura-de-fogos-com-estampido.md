@@ -1,0 +1,11 @@
+---
+title: "Colombo proíbe venda e soltura de fogos com estampido"
+date: 2026-12-21T20:49:28.886771-03:00
+description: "A prefeitura de Colombo determinou que não haverá vendas nem solturas de fogos de artifício com estampidos na região."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOei1UaUpNU0R4VWtkWWU0N2dqSVluaFotVHgtN1BnbWtMNEhpSXh2UUM5Mm5ocXpzSjZ4TUZrUWhoUERKUjF6M25iVzc3NW5ydUJpNVpUdXY4bFJyUXJYWmJMc3RhRUotaEVTN1VxVS1tTDBhcDJHN05BR282eVRPSE1ERGV6MV9DX2FJdlNYc3lFT2p3ZC1feXVISTRNZkgweVZMXzFn0gGrAUFVX3lxTE9GME00UnlKMC1lNW9ySVpXVVdwU1ZWdm44c2xvQU1sNUJCQzlGRTlmRGgwdkdtRWZoZnFkei01eDJwcW1uUDN4SW1yd09IZnlCb2VXVTBiTTI3dGZOdnd0YlF2cEVkTGNHUHVJeFp1M093RDVtbktxRzdwOGxjZW5Mek5hY0dMQWZ3UlQwMGJkTU00OUpfUkVKcm1FWlBfN1JFdUhiVm9tVk1kRQ?oc=5"
+---
+
+De acordo com a medida, os moradores do município devem evitar qualquer atividade relacionada à venda ou liberação de fogos de artifício que produzam estampido durante o período em questão.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMipgFBVV95cUxOei1UaUpNU0R4VWtkWWU0N2dqSVluaFotVHgtN1BnbWtMNEhpSXh2UUM5Mm5ocXpzSjZ4TUZrUWhoUERKUjF6M25iVzc3NW5ydUJpNVpUdXY4bFJyUXJYWmJMc3RhRUotaEVTN1VxVS1tTDBhcDJHN05BR282eVRPSE1ERGV6MV9DX2FJdlNYc3lFT2p3ZC1feXVISTRNZkgweVZMXzFn0gGrAUFVX3lxTE9GME00UnlKMC1lNW9ySVpXVVdwU1ZWdm44c2xvQU1sNUJCQzlGRTlmRGgwdkdtRWZoZnFkei01eDJwcW1uUDN4SW1yd09IZnlCb2VXVTBiTTI3dGZOdnd0YlF2cEVkTGNHUHVJeFp1M093RDVtbktxRzdwOGxjZW5Mek5hY0dMQWZ3UlQwMGJkTU00OUpfUkVKcm1FWlBfN1JFdUhiVm9tVk1kRQ?oc=5).*
