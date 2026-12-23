@@ -1,0 +1,11 @@
+---
+title: "Inscrições para concurso de saúde em Santana do Parnaíba concluídas"
+date: 2026-12-23T11:55:57.325927-03:00
+description: "As inscrições para o concurso público de saúde da cidade de Santana do Parnaíba foram encerradas conforme informado pelo órgão responsável."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWNWVXFZUVdwOGhJb1hqTThJUFBreFRjaUVFQjBvcjg5dUNhWDBPOHc2ZURVSFBzWTNOd1hvUXJlUHptSHRUU2JrRlc3ME5ocGVIMi1qWnE0cUF2MUwzS2pqZzhEdUp5UW9Ebk1oUDNIY245ajF5SjR2LThQckFFNG1KV0XSAYoBQVVfeXFMUGxOY0cwMy12U0xXUV9DS2RQUHMyODJpX1VLcS1MdEZhWkYtenR3cXNaaEZMXzJqeTRjTk5mdkJyUnR3ZHpSb0ZoOFBvZkExa28zQ3dTZHpDLTdRWUhzenhtN3E3bEhGZnJyWXljYjdUUnFWVFl5TjBtd0lDb250V2ZxQ2xwVWhBTF9n?oc=5"
+---
+
+O processo seletivo para cargos na área de saúde em Santana do Parnaíba concluiu suas inscrições, com todas as vagas já registradas no sistema oficial.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWNWVXFZUVdwOGhJb1hqTThJUFBreFRjaUVFQjBvcjg5dUNhWDBPOHc2ZURVSFBzWTNOd1hvUXJlUHptSHRUU2JrRlc3ME5ocGVIMi1qWnE0cUF2MUwzS2pqZzhEdUp5UW9Ebk1oUDNIY245ajF5SjR2LThQckFFNG1KV0XSAYoBQVVfeXFMUGxOY0cwMy12U0xXUV9DS2RQUHMyODJpX1VLcS1MdEZhWkYtenR3cXNaaEZMXzJqeTRjTk5mdkJyUnR3ZHpSb0ZoOFBvZkExa28zQ3dTZHpDLTdRWUhzenhtN3E3bEhGZnJyWXljYjdUUnFWVFl5TjBtd0lDb250V2ZxQ2xwVWhBTF9n?oc=5).*
