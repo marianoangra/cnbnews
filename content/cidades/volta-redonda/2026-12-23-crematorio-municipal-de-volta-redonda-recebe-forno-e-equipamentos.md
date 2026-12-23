@@ -1,0 +1,11 @@
+---
+title: "Crematório Municipal de Volta Redonda recebe forno e equipamentos para futura operação"
+date: 2026-12-23T11:07:44.207713-03:00
+description: "O crematório municipal em Volta Redonda foi equipado com novos dispositivos para iniciar suas atividades."
+fonte: "Prefeitura de Volta Redonda"
+fonte_url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSDUyNVpwM1pkN3UtZlBmcDBDNHU4bThSdFoxcEszMU1yelRmeDA5dUdsUmJMTGhfSU9hNXZUeHJKSjBrSF9Lcll1cG1WM1FpSTh4M2x2SUdFN3Y0WEs4MWU1a1dURnVOXzB1YVJ1aTU2X2RmeVR4aGQtS3RjM0drQS1DYlBucTV6bHYydGZEOVRRaURFUTFJeC12WGxPR085QmRlalFUbElhTklJZkxIQUgwWExnLU9DbHo5NElHWnViSjJQNFE3UmpKUDNFT1V2TzBMRVY3VDBLOHFaUzdRSktqbXJaUVdvX0xCUGFSeFBFVkc2cHRIYTJFem1zSUp2SmFV?oc=5"
+---
+
+O crematório municipal de Volta Redonda está recebendo um forno e outros equipamentos necessários para que a unidade possa operar no futuro.
+
+*A informação é de Prefeitura de Volta Redonda. [Leia a matéria original](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSDUyNVpwM1pkN3UtZlBmcDBDNHU4bThSdFoxcEszMU1yelRmeDA5dUdsUmJMTGhfSU9hNXZUeHJKSjBrSF9Lcll1cG1WM1FpSTh4M2x2SUdFN3Y0WEs4MWU1a1dURnVOXzB1YVJ1aTU2X2RmeVR4aGQtS3RjM0drQS1DYlBucTV6bHYydGZEOVRRaURFUTFJeC12WGxPR085QmRlalFUbElhTklJZkxIQUgwWExnLU9DbHo5NElHWnViSjJQNFE3UmpKUDNFT1V2TzBMRVY3VDBLOHFaUzdRSktqbXJaUVdvX0xCUGFSeFBFVkc2cHRIYTJFem1zSUp2SmFV?oc=5).*
