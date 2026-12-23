@@ -1,0 +1,11 @@
+---
+title: "Castelo Zenker em Ferraz de Vasconcelos oferece visitação natalina gratuita"
+date: 2026-12-23T17:01:09.656888-03:00
+description: "O castelo zenker em ferraz de vasconcelos recebe visitação natalina sem custo para os interessados."
+fonte: "Guarulhos Online"
+fonte_url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmJrT08xMGd0ODZRVHVGYUpsNURpWmt1RnZKdHlHYlVweWJVa182YlRMU2EzU3RLWXJ1em9ucGRpNE0tdVJkYUI0SHVqMGkyNEp3S3FtcVNBeEIwV0pwcEdKUmVKWTBwVW5xekViLUw4RXRkaExGUngyREFMM01ZadIBhgFBVV95cUxPakZuZTQ0eV9UVXd0WGZxQWlJUVNsLVAzQkZXUXVmbTkwVnhqd0FZcndOYVZRNlZnU0xQY0ZwMU56R080eFFPaEE3Vmd4X2l5bTlubVZqUjZSOEtGS1ZsUTNLVFM0LXJVLTZUcmF5WXE2VGoyOUVlZmZGUkpFb21MWTlabnRyZw?oc=5"
+---
+
+O castelo zenker, localizado em ferraz de vasconcelos, está recebendo visitantes durante uma atividade natalina gratuita que não exige pagamento.
+
+*A informação é de Guarulhos Online. [Leia a matéria original](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmJrT08xMGd0ODZRVHVGYUpsNURpWmt1RnZKdHlHYlVweWJVa182YlRMU2EzU3RLWXJ1em9ucGRpNE0tdVJkYUI0SHVqMGkyNEp3S3FtcVNBeEIwV0pwcEdKUmVKWTBwVW5xekViLUw4RXRkaExGUngyREFMM01ZadIBhgFBVV95cUxPakZuZTQ0eV9UVXd0WGZxQWlJUVNsLVAzQkZXUXVmbTkwVnhqd0FZcndOYVZRNlZnU0xQY0ZwMU56R080eFFPaEE3Vmd4X2l5bTlubVZqUjZSOEtGS1ZsUTNLVFM0LXJVLTZUcmF5WXE2VGoyOUVlZmZGUkpFb21MWTlabnRyZw?oc=5).*
