@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Camaçari mantém tarifa do transporte público constante para 2027"
+date: 2026-12-23T17:22:46.755189-03:00
+description: "A Prefeitura de Camaçari decidiu manter a tarifa atual do transporte público sem alterações até o ano de 2027."
+fonte: "A TARDE"
+fonte_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjRrV09DQkpXa0xCZk0xYklFMXYtX3BNVFVURGRtbDhJY3JYemVyY1RIN01xa0V0RWd0a0NVZ1dhTV9JSFM3TVJIQk0xYTdsSEJ1MnNJRU5fR2V2S29vREtlVk94RjdjY1RRaVJwMl9tWU4wbEwwYi0wTkR2QzFLWDdSdHVGNmdUOWhseDdhbFowYXZZazFlOFRGMm1yMDVBLVU4aHg5a1fSAbABQVVfeXFMUE1hXy0wd3dRbHdJR0E4NmxiMXhDVWI2RU5QQWVuUXhpbjRtN1V2NGFNclpTNjJoeTlxV2ZGX0NVX1RnTFluVVdSc2lEc1VCSzl1cl9jUWwyOXNOTWlXLXBIZFpJRzJIQWZyYWJQcW9JdmUzZWtzU2xLd3lWWXNiT1dIeDhlc1BFT1Z4c09zQm9NcEx1ZWNDbV90VktwVGY1bzNnZ3dCUk1WUmJGaFZ2X20?oc=5"
+---
+
+A administração municipal da cidade de Camaçari anunciou que a tarifa para uso do transporte público permanecerá inalterada no período de 2027, sem qualquer ajuste previsto.
+
+*A informação é de A TARDE. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjRrV09DQkpXa0xCZk0xYklFMXYtX3BNVFVURGRtbDhJY3JYemVyY1RIN01xa0V0RWd0a0NVZ1dhTV9JSFM3TVJIQk0xYTdsSEJ1MnNJRU5fR2V2S29vREtlVk94RjdjY1RRaVJwMl9tWU4wbEwwYi0wTkR2QzFLWDdSdHVGNmdUOWhseDdhbFowYXZZazFlOFRGMm1yMDVBLVU4aHg5a1fSAbABQVVfeXFMUE1hXy0wd3dRbHdJR0E4NmxiMXhDVWI2RU5QQWVuUXhpbjRtN1V2NGFNclpTNjJoeTlxV2ZGX0NVX1RnTFluVVdSc2lEc1VCSzl1cl9jUWwyOXNOTWlXLXBIZFpJRzJIQWZyYWJQcW9JdmUzZWtzU2xLd3lWWXNiT1dIeDhlc1BFT1Z4c09zQm9NcEx1ZWNDbV90VktwVGY1bzNnZ3dCUk1WUmJGaFZ2X20?oc=5).*

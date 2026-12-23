@@ -1,0 +1,11 @@
+---
+title: "Brigada Militar apreende Porsche com mercadorias sem procedência na RS-124 em Montenegro"
+date: 2026-12-23T17:35:39.155156-03:00
+description: "A Brigada Militar de Montenegro apreendeu um veículo Porsche que transportava mercadorias sem documentos de origem na rodovia RS-124."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQjlPZGEzUWpuWXRBanlMLWNBU1cwZ3NCRUcxbE9uTEJtOXA3VTk4R196cWpKdjdHQmpiY0NHV19vendjd2d3cUJfSS1MMnpvek5HWVZ5NS15cmJHc1ZSeUEwdWk2UHdiWFBYbjVhbnR2Q1lmclNSRXdoWDllOER0LUNFZzJJSjlRTFNGelhLVGNEU3BZOWloR0JVeG9GbFA1bUoyQ0tHNkdjbHJiMjBMRjdnMjBySXpRU3JfQUxqVWJ5RXFfSlY0cExzQXNseVVNamhtdWZhY21RaF80eXlZczY5dldoYWltLVF5YmN0WlJwcFhoandpMVBkWmJxMDY4Qnc1VmN4Zy1KbWxCbTdrMGxXX2ZUNnNMNk5rVmVVTXRNUFNiazBoa2xR?oc=5"
+---
+
+A Brigada Militar de Montenegro prendeu um motorista e apreendeu uma Porsche com mercadorias sem procedência durante fiscalização na rodovia RS-124.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQjlPZGEzUWpuWXRBanlMLWNBU1cwZ3NCRUcxbE9uTEJtOXA3VTk4R196cWpKdjdHQmpiY0NHV19vendjd2d3cUJfSS1MMnpvek5HWVZ5NS15cmJHc1ZSeUEwdWk2UHdiWFBYbjVhbnR2Q1lmclNSRXdoWDllOER0LUNFZzJJSjlRTFNGelhLVGNEU3BZOWloR0JVeG9GbFA1bUoyQ0tHNkdjbHJiMjBMRjdnMjBySXpRU3JfQUxqVWJ5RXFfSlY0cExzQXNseVVNamhtdWZhY21RaF80eXlZczY5dldoYWltLVF5YmN0WlJwcFhoandpMVBkWmJxMDY4Qnc1VmN4Zy1KbWxCbTdrMGxXX2ZUNnNMNk5rVmVVTXRNUFNiazBoa2xR?oc=5).*
