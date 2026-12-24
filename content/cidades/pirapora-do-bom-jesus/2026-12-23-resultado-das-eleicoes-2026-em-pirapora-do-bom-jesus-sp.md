@@ -1,0 +1,12 @@
+---
+title: "Resultado das eleições 2026 em Pirapora do Bom Jesus (SP)"
+date: 2026-12-23T20:16:21.112149-03:00
+description: "Pirapora do Bom Jesus divulgou os resultados das eleições de 2026 para a escolha dos representantes políticos locais."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2NGV1dXNUtiZTgwdUFOU2JYRmRZbzlfbW1MOTJfTUp3b0FPRkswVF9OR2s2SHZZQTZnczF3cnpWVS0tTTdIZWhhU0xIOEtQTFV2aXJwbC1YS2VUOF8zT1lSUHV5RHAyb3B3elZFVVprWnotUDJKVkRFUkhCOTdIRkhHYVJSSUVFTDhTZFRNSWt5by1uREhEY3E3Zi11aUhTbWVpZjdEdHhfZ1U4RTZaZlg4a9IBwgFBVV95cUxNaXUzUzd5V0R2dndxYjVhbE1wWW83blRVMzVIaHV5azNuc0h6ZE9PVzZZTGgtd00tWGE2cFVFRlc3Sms3dVNpV0VBRkNneVI2QjJIaGhOZmEzbkd2Qk9NNjNERDZQMnI1bkh3YUhoT1BpQVVlSWk5aURXTlBQQjJfSlVPcFdLU1lGbDlDTmF4Z2RMc3B4MFdYSFdpb0UwOThtS3U0RDd2b2c1bDdWRDNuRFNNeHkxeUFFY3RERTdjWllZUQ?oc=5"
+foto_banco: "/fotos/pirapora-do-bom-jesus/pirapora-do-bom-jesus-05.jpg"
+---
+
+O município de Pirapora do Bom Jesus publicou o resultado final das eleições municipais de 2026, indicando as vitórias e derrotas nas candidaturas locais.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2NGV1dXNUtiZTgwdUFOU2JYRmRZbzlfbW1MOTJfTUp3b0FPRkswVF9OR2s2SHZZQTZnczF3cnpWVS0tTTdIZWhhU0xIOEtQTFV2aXJwbC1YS2VUOF8zT1lSUHV5RHAyb3B3elZFVVprWnotUDJKVkRFUkhCOTdIRkhHYVJSSUVFTDhTZFRNSWt5by1uREhEY3E3Zi11aUhTbWVpZjdEdHhfZ1U4RTZaZlg4a9IBwgFBVV95cUxNaXUzUzd5V0R2dndxYjVhbE1wWW83blRVMzVIaHV5azNuc0h6ZE9PVzZZTGgtd00tWGE2cFVFRlc3Sms3dVNpV0VBRkNneVI2QjJIaGhOZmEzbkd2Qk9NNjNERDZQMnI1bkh3YUhoT1BpQVVlSWk5aURXTlBQQjJfSlVPcFdLU1lGbDlDTmF4Z2RMc3B4MFdYSFdpb0UwOThtS3U0RDd2b2c1bDdWRDNuRFNNeHkxeUFFY3RERTdjWllZUQ?oc=5).*
