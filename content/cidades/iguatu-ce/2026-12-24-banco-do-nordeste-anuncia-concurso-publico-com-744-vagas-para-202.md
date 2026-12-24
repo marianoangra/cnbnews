@@ -1,0 +1,11 @@
+---
+title: "Banco do Nordeste anuncia concurso público com 744 vagas para 2027"
+date: 2026-12-24T12:56:48.921460-03:00
+description: "O Banco do Nordeste divulgou um concurso público que oferece 744 vagas para candidaturas em 2027."
+fonte: "Mais FM Iguatu"
+fonte_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUp0cVpTUjR1YVRnUmNXUW1vYm8tNmpXVXdrSFVTSWd0Nld5UW13YWhGWE9oU2NXcnpOWnZ3Nll4blJUNnBVVVVjT3Jram1YeWZOb0RrS29iSzFSVDdQSkkxc0ZJeHc5TnM0Ull2bXJybngwdUlTaDlCUms5YjJfZVlFdTlGaGlVTXctYnpKY9IBjwFBVV95cUxPeUp0cVpTUjR1YVRnUmNXUW1vYm8tNmpXVXdrSFVTSWd0Nld5UW13YWhGWE9oU2NXcnpOWnZ3Nll4blJUNnBVVVVjT3Jram1YeWZOb0RrS29iSzFSVDdQSkkxc0ZJeHc5TnM0Ull2bXJybngwdUlTaDlCUms5YjJfZVlFdTlGaGlVTXctYnpKYw?oc=5"
+---
+
+O Banco do Nordeste anunciou o lançamento de um concurso público com 744 vagas destinadas a serem preenchidas no ano de 2027.
+
+*A informação é de Mais FM Iguatu. [Leia a matéria original](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUp0cVpTUjR1YVRnUmNXUW1vYm8tNmpXVXdrSFVTSWd0Nld5UW13YWhGWE9oU2NXcnpOWnZ3Nll4blJUNnBVVVVjT3Jram1YeWZOb0RrS29iSzFSVDdQSkkxc0ZJeHc5TnM0Ull2bXJybngwdUlTaDlCUms5YjJfZVlFdTlGaGlVTXctYnpKY9IBjwFBVV95cUxPeUp0cVpTUjR1YVRnUmNXUW1vYm8tNmpXVXdrSFVTSWd0Nld5UW13YWhGWE9oU2NXcnpOWnZ3Nll4blJUNnBVVVVjT3Jram1YeWZOb0RrS29iSzFSVDdQSkkxc0ZJeHc5TnM0Ull2bXJybngwdUlTaDlCUms5YjJfZVlFdTlGaGlVTXctYnpKYw?oc=5).*
