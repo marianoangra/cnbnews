@@ -1,0 +1,12 @@
+---
+title: "Santana recebe decoração natalina com luzes que transformam espaços públicos em cenários encantadores"
+date: 2026-12-24T13:16:43.268515-03:00
+description: "A decoração natalina de Feira de Santana utiliza iluminação para criar ambientes luminosos e agradáveis em áreas públicas da cidade."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdS1QSkx1M2NZNVl6d2U3aGp3SlRHTHZMa3lscVZqek1KY2ozSUZCVDRYVGE0NU1qVXpEd1JFcTV6NTQyWHo2MTQwZmhTZnZ4RFN2cE5hZDZ1UU1RbS1UdmtjcHBSLXR4cFBUWmdtOWVxb0Z6X3NvY0EzTWZOYjM0M3pYM253SFBITU9weFhrWURRLWxGSzRWUkhGS1RZelB6WTdaZVJrRGhQUDV1MDlPc2Rmd3pHSEZFcWROekRtVHRqZlBVcl9VeEFkajVEZV82Q2h0cGVWblF1My1ZMFFUdVdKbG5fMVZOaUJmYVhlZWUwaUh0dFRFSW1TSU1WSVNNYXlxeGdsSXZidXpHekduVGx2UEpDc1JCRFp3TjNEbXpKaURNckdwbURBVmtCU0dvYWpfeHpZaWdERXFEUkt0bUNOZzIyTnlLdWo1LThLd1pvaFBMSHc?oc=5"
+foto_banco: "/fotos/santana-ap/santana-ap-04.jpg"
+---
+
+Feira de Santana está decorando seus espaços públicos com luzes que transformam ruas e praças em cenários encantadores durante o período natalino.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdS1QSkx1M2NZNVl6d2U3aGp3SlRHTHZMa3lscVZqek1KY2ozSUZCVDRYVGE0NU1qVXpEd1JFcTV6NTQyWHo2MTQwZmhTZnZ4RFN2cE5hZDZ1UU1RbS1UdmtjcHBSLXR4cFBUWmdtOWVxb0Z6X3NvY0EzTWZOYjM0M3pYM253SFBITU9weFhrWURRLWxGSzRWUkhGS1RZelB6WTdaZVJrRGhQUDV1MDlPc2Rmd3pHSEZFcWROekRtVHRqZlBVcl9VeEFkajVEZV82Q2h0cGVWblF1My1ZMFFUdVdKbG5fMVZOaUJmYVhlZWUwaUh0dFRFSW1TSU1WSVNNYXlxeGdsSXZidXpHekduVGx2UEpDc1JCRFp3TjNEbXpKaURNckdwbURBVmtCU0dvYWpfeHpZaWdERXFEUkt0bUNOZzIyTnlLdWo1LThLd1pvaFBMSHc?oc=5).*
