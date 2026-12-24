@@ -1,0 +1,11 @@
+---
+title: "Justiça ordena que prefeitura de Canoas pare a gestão do Hospital Nossa Senhora das Graças"
+date: 2026-12-24T08:13:54.085062-03:00
+description: "A Justiça determinou que a prefeitura de Canoas deixe de administrar o Hospital Nossa Senhora das Graças."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMikgJBVV95cUxNQ19XS3JiSjhXbE1wTnI1TThSWi1wQ3YtbkVDaE5uS0ZMaUlLUlVwMkV1WWxXRnpMclJMSkkyLTdVYTVKNFRQa0dKSTNVWjRmenRvSGxsMXpjOVA3bThQT3JYVU1XQ1JTeVdrZjBlRnA3X09MLS1Qc1lwOExzZDBFYlc2SEN5a2ZPeXdsNEJsWks4cVFzX1hyWVYzSjdRWmpvTzlseG5CeUM4NThwWkZvRHN0Y3BvT3RYSWotQ2xUaWNMekY5blE1T3MyTTNMb05aYWJ4cXRVMjVnRVRPdC1TLVQyLURweHlIOFdTcjg4R2RBSzNNcUNnRURUUnlzNTNuVGl2Y0JXVzFKOGo0MmFFOTRn?oc=5"
+---
+
+O juiz ordenou que a prefeitura municipal de Canoas interrompa temporariamente a gestão do Hospital Nossa Senhora das Graças, conforme decisão judicial.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMikgJBVV95cUxNQ19XS3JiSjhXbE1wTnI1TThSWi1wQ3YtbkVDaE5uS0ZMaUlLUlVwMkV1WWxXRnpMclJMSkkyLTdVYTVKNFRQa0dKSTNVWjRmenRvSGxsMXpjOVA3bThQT3JYVU1XQ1JTeVdrZjBlRnA3X09MLS1Qc1lwOExzZDBFYlc2SEN5a2ZPeXdsNEJsWks4cVFzX1hyWVYzSjdRWmpvTzlseG5CeUM4NThwWkZvRHN0Y3BvT3RYSWotQ2xUaWNMekY5blE1T3MyTTNMb05aYWJ4cXRVMjVnRVRPdC1TLVQyLURweHlIOFdTcjg4R2RBSzNNcUNnRURUUnlzNTNuVGl2Y0JXVzFKOGo0MmFFOTRn?oc=5).*
