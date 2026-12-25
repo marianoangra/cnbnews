@@ -1,0 +1,13 @@
+---
+title: "Jovem acusado de ameaça agravada por incitar ataque à casa de Montenegro com tijolo"
+date: 2026-12-25T18:58:22.397390-03:00
+description: "Um jovem foi acusado de ameaça agravada após incentivar um ataque à residência em Montenegro utilizando tijolos."
+fonte: "Jornal de Notícias"
+fonte_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOExWR2xaLTQxVEtmVjVnOEY5MDBySkJCaXV1YXBXckZKdGFJSnFhZTZRQ19tSWdoUDNybW5xVVYxcFpWdFJiVnpOU3B0QU1BQVFHUC05X01mLUlvOE40RU5od1ZiRHNYRkRkNXVTbW9sLWROZXpnTnhfaVlIMElsTkxqZkZSd0h5eWdHdEtDSXo0WkZSY29xYXFLR2FRQk9DN0ZFeFVEdExMRkV2WGdwOXEtRzYzWXhRQ2R4X19YbEZBbmvSAbQBQVVfeXFMUDA3eFdZMVFFUGVfWGdQNV8zMGpEcW55M2JhY3o3bW54TUhrYUNZSlJ0cTZzZWt4b1VxdDJBTFduS0stbGpkQWVsZVJRdUJEQzN5UGVpTHdWYks1dDlqNDVMdGp2RkU2QXlmZlZnTEZJUjZtTFBMTGcxakJsbmlVdk1rbEE2NHdIMGlXeFppejFPOXRoZ3FzeS1vR1c3eV9MNmw4YS1pYjV3N3A0SVRRU3kzYWsw?oc=5"
+---
+
+Em Montenegro (RS), um jovem está sob suspeita por ter sido acusado de ameaça agravada, já que incitou ataque à sua casa com o uso de tijolos.
+
+*A informação é de Jornal de Notícias. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOExWR2xaLTQxVEtmVjVnOEY5MDBySkJCaXV1YXBXckZKdGFJSnFhZTZRQ19tSWdoUDNybW5xVVYxcFpWdFJiVnpOU3B0QU1BQVFHUC05X01mLUlvOE40RU5od1ZiRHNYRkRkNXVTbW9sLWROZXpnTnhfaVlIMElsTkxqZkZSd0h5eWdHdEtDSXo0WkZSY29xYXFLR2FRQk9DN0ZFeFVEdExMRkV2WGdwOXEtRzYzWXhRQ2R4X19YbEZBbmvSAbQBQVVfeXFMUDA3eFdZMVFFUGVfWGdQNV8zMGpEcW55M2JhY3o3bW54TUhrYUNZSlJ0cTZzZWt4b1VxdDJBTFduS0stbGpkQWVsZVJRdUJEQzN5UGVpTHdWYks1dDlqNDVMdGp2RkU2QXlmZlZnTEZJUjZtTFBMTGcxakJsbmlVdk1rbEE2NHdIMGlXeFppejFPOXRoZ3FzeS1vR1c3eV9MNmw4YS1pYjV3N3A0SVRRU3kzYWsw?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
