@@ -1,0 +1,11 @@
+---
+title: "Justiça suspende aumento do subsídio dos ônibus de São Luís, mas mantém obras no Terminal da Cohab"
+date: 2026-12-25T11:50:11.372302-03:00
+description: "A Justiça suspensão temporária do reajuste do subsídio para os ônibus em São Luís, enquanto as obras no Terminal da Cohab permanecem em andamento."
+fonte: "Imirante.com"
+fonte_url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFpsc25NOUJ0bjRjUDFXZUJoeGZuZzcyV0Y0NnE0UkdpOFBnZkNlaTZMQ3d0S0Q4eUg5dERPSGFQWm1Md3VRd21xSl9udXNZZU1TX2FKT0NOcDc2YWVWVUtaVENYTE84NXVUemFqcE1adHZXeFMyQ2MxTzlXR2ZwSEJNalhhckdrZ2ZyX3N6NGpJUGVTUmk0STBuYWxmRHhOaUHSAacBQVVfeXFMTWZLbXJkVXA1SS1jWl9ZUGFzRlRpYTUzWDZyMHJGaFN3WFJMemd0TEY5enBuRmtaMXk3TGduWUtQWGJTaHZXa0JNQ0s0alh6NGV1bUtIcm1laTdYaDZBcE1MVEc3RDZnZEk1RmVScnNJQ0Q2MEtST3BSeVNMZ1pwakdELTFUQTdBOXRuMmJDUUlvOGhUV2l0M3dKZlRDci0wclBpTEQ0bXM?oc=5"
+---
+
+O tribunal suspendeu temporariamente o aumento do subsídio dos ônibus na capital maranhense, mas decidiu manter a execução das obras no Terminal da Cohab.
+
+*A informação é de Imirante.com. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFpsc25NOUJ0bjRjUDFXZUJoeGZuZzcyV0Y0NnE0UkdpOFBnZkNlaTZMQ3d0S0Q4eUg5dERPSGFQWm1Md3VRd21xSl9udXNZZU1TX2FKT0NOcDc2YWVWVUtaVENYTE84NXVUemFqcE1adHZXeFMyQ2MxTzlXR2ZwSEJNalhhckdrZ2ZyX3N6NGpJUGVTUmk0STBuYWxmRHhOaUHSAacBQVVfeXFMTWZLbXJkVXA1SS1jWl9ZUGFzRlRpYTUzWDZyMHJGaFN3WFJMemd0TEY5enBuRmtaMXk3TGduWUtQWGJTaHZXa0JNQ0s0alh6NGV1bUtIcm1laTdYaDZBcE1MVEc3RDZnZEk1RmVScnNJQ0Q2MEtST3BSeVNMZ1pwakdELTFUQTdBOXRuMmJDUUlvOGhUV2l0M3dKZlRDci0wclBpTEQ0bXM?oc=5).*
