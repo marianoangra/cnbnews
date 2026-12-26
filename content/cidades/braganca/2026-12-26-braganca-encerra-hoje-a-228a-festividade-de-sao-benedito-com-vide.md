@@ -1,0 +1,12 @@
+---
+title: "Bragança encerra hoje a 228ª Festividade de São Benedito com vídeo"
+date: 2026-12-26T18:54:08.307331-03:00
+description: "Bragança conclui hoje a edição da 228ª festividade de São Benedito, evento que será registrado em vídeo para divulgação."
+fonte: "DOL"
+fonte_url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNandyU2dUYWg3eWxQR3JZOVl5Tm5PckRTem5KMGttWDBXZFhBYnZ6U2ZKTGpqQ1ptdjcyZm4xQUNGUnhoNC1HUlVfdXhUeXpSNUtPWExic3NEdTdLY00yMUxpYjMxSHpxLTRDREJ6UG5ySGMzS25xdGZaM0N5Ym82VV9GRlVZNWtMM0ZfVDRCN0JsQVNURW1FQ2xUWHpHUVNmVlJB0gGrAUFVX3lxTE91bzJjY1FLLUlXVFpMM051N0hqVzgyX21wWHE4b1R0d05wS3lObnozQnVZd3c5YlZnYlFLNFRZLTlVSUlEbHhtMVNKSjFueEJ6MGxKMlUydUx6X0MycHlQcHVwRUEzVGRtM1laeGREQzZaOXV2SWtkOG9oZUZrTmhkZVdXUC1wb0I1OGxDRVpXOURFblotTVBPOTVTV1VkWTNuQ3Z2VzBHQ05KYw?oc=5"
+foto_banco: "/fotos/braganca/braganca-05.jpg"
+---
+
+A cidade de Bragança encerra hoje o ciclo da 228ª Festividade de São Benedito, com um vídeo sendo produzido para registro do evento.
+
+*A informação é de DOL. [Leia a matéria original](https://news.google.com/rss/articles/CBMiowFBVV95cUxNandyU2dUYWg3eWxQR3JZOVl5Tm5PckRTem5KMGttWDBXZFhBYnZ6U2ZKTGpqQ1ptdjcyZm4xQUNGUnhoNC1HUlVfdXhUeXpSNUtPWExic3NEdTdLY00yMUxpYjMxSHpxLTRDREJ6UG5ySGMzS25xdGZaM0N5Ym82VV9GRlVZNWtMM0ZfVDRCN0JsQVNURW1FQ2xUWHpHUVNmVlJB0gGrAUFVX3lxTE91bzJjY1FLLUlXVFpMM051N0hqVzgyX21wWHE4b1R0d05wS3lObnozQnVZd3c5YlZnYlFLNFRZLTlVSUlEbHhtMVNKSjFueEJ6MGxKMlUydUx6X0MycHlQcHVwRUEzVGRtM1laeGREQzZaOXV2SWtkOG9oZUZrTmhkZVdXUC1wb0I1OGxDRVpXOURFblotTVBPOTVTV1VkWTNuQ3Z2VzBHQ05KYw?oc=5).*
