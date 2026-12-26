@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Criciúma antecipa salários com R$ 41,8 milhões para economia local"
+date: 2026-12-26T05:10:40.516661-03:00
+description: "A prefeitura de Criciúma adiantou os salários dos servidores e injetou cerca de R$ 41,8 milhões na economia do município."
+fonte: "Blog do Prisco"
+fonte_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFJLQk5TR3FLb0pvWjRGS19OMmYzNEM1MzloYjlHWXp1QnJwdHVHbzEybDR3a053YVQzWUIyQ2VzdkpMMm5JZEN1ZFQ0QTRNUXAwTmQxbno4MWJFeXV6NVlGd1FWdU8yVXlYbXk3NFpmYVIzZkJOYk12YTlBRVhzQ1pzMnNBVGxLa2tsdEZhWmE2Y093OWdmV1o3T1dKMGpaOVg0ZmFGNmVuQ3NpOUo0RGJCLUnSAboBQVVfeXFMUDdXWllZMjZUTnBETlJBNTJLcWFaZVJjMEhqTUwxMmpmZGJOanpfUlJReFpiRFJoTHFwRlVxRGw2YjB1Vk5RUFN4UVAxMnlkbWQzNzJCT3dxUEFSV3dNZHlxdkR6OEM5NUhoZU4xd1htVFdJV09iMnl4aG1QUnNFTk85YnR4TFFaT2Z4a1ZYZ3k2ZmN6czJvcUhfSl8tNk9fVkx4M0dwdDNXNlFlcWJ4YmZjbVNUY2F4WFZB?oc=5"
+---
+
+A administração municipal de Criciúma decidiu antecipar o pagamento dos salários para os funcionários públicos e incluir um valor total de R$ 41,8 milhões em recursos diretos na circulação local.
+
+*A informação é de Blog do Prisco. [Leia a matéria original](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFJLQk5TR3FLb0pvWjRGS19OMmYzNEM1MzloYjlHWXp1QnJwdHVHbzEybDR3a053YVQzWUIyQ2VzdkpMMm5JZEN1ZFQ0QTRNUXAwTmQxbno4MWJFeXV6NVlGd1FWdU8yVXlYbXk3NFpmYVIzZkJOYk12YTlBRVhzQ1pzMnNBVGxLa2tsdEZhWmE2Y093OWdmV1o3T1dKMGpaOVg0ZmFGNmVuQ3NpOUo0RGJCLUnSAboBQVVfeXFMUDdXWllZMjZUTnBETlJBNTJLcWFaZVJjMEhqTUwxMmpmZGJOanpfUlJReFpiRFJoTHFwRlVxRGw2YjB1Vk5RUFN4UVAxMnlkbWQzNzJCT3dxUEFSV3dNZHlxdkR6OEM5NUhoZU4xd1htVFdJV09iMnl4aG1QUnNFTk85YnR4TFFaT2Z4a1ZYZ3k2ZmN6czJvcUhfSl8tNk9fVkx4M0dwdDNXNlFlcWJ4YmZjbVNUY2F4WFZB?oc=5).*
