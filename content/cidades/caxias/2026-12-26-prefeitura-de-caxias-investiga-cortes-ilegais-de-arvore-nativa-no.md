@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Caxias investiga cortes ilegais de árvore nativa no bairro São Pelegrino"
+date: 2026-12-26T13:05:27.209608-03:00
+description: "A prefeitura de Caxias está tentando identificar quem removeu uma árvore nativa sem permissão na região do bairro São Pelegrino."
+fonte: "GZH"
+fonte_url: "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaG9zUHd3eDNwZF9nWjdKOVEwZnZTQlBzYVQ5Ni1lRndwMmU3WWZNOXl3THZxQTA5bkFNUWlnMm5rU3dtMTRRQkRoT1VYTlhpRDJoYloxcjhOYTc1andSMkVuVm5rWVhiRVh1RjlLMnR6NHVRWGYybk1Ua2YyR2FzN0lrT0RuNzFocGdnTHdia0ViTFo1X0JaV1FTWU9CekVVU2kxbW1UTVE5LTBHa3B3c2d4UGRwRldVeDk1MjJBMlVPYU9RTnJvSzN0MFNVN0VtLUtRVzFTdi1pUVd1MHhnVVZwanVSRm5EOGZZUjk4d3F1WHBmd1pQMzV0aWxtTG1pTkdIeUJvVlFtak5POC1DT3VKUWQ5UnQ0YVVFYk9CaGJsTmxH?oc=5"
+---
+
+A administração municipal de Caxias pretende descobrir qual responsável cortou uma planta nativa sem autorização no local específico do bairro São Pelegrino.
+
+*A informação é de GZH. [Leia a matéria original](https://news.google.com/rss/articles/CBMipAJBVV95cUxPaG9zUHd3eDNwZF9nWjdKOVEwZnZTQlBzYVQ5Ni1lRndwMmU3WWZNOXl3THZxQTA5bkFNUWlnMm5rU3dtMTRRQkRoT1VYTlhpRDJoYloxcjhOYTc1andSMkVuVm5rWVhiRVh1RjlLMnR6NHVRWGYybk1Ua2YyR2FzN0lrT0RuNzFocGdnTHdia0ViTFo1X0JaV1FTWU9CekVVU2kxbW1UTVE5LTBHa3B3c2d4UGRwRldVeDk1MjJBMlVPYU9RTnJvSzN0MFNVN0VtLUtRVzFTdi1pUVd1MHhnVVZwanVSRm5EOGZZUjk4d3F1WHBmd1pQMzV0aWxtTG1pTkdIeUJvVlFtak5POC1DT3VKUWQ5UnQ0YVVFYk9CaGJsTmxH?oc=5).*
