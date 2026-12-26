@@ -1,0 +1,11 @@
+---
+title: "Casa do Trabalhador oferece 981 vagas de emprego com 800 disponíveis para contratação imediata na Atento"
+date: 2026-12-26T03:06:32.414514-03:00
+description: "A Casa do Trabalhador registrou 981 oportunidades de emprego, incluindo 800 vagas que estão disponíveis para contratação imediatamente na empresa Atento."
+fonte: "PMFS - Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcnZNbjVVSnp5MDduVWVlTnlLNkN1YW5CMkdCeDNHd05OQmJ3YkhSUVZFdndQbkZWRXJLcWFmNGc2dENINGhCWEhaMzg4X2dRNVlKMlAwelNSZ3JCbTk1RExBSUJ4eHMyOTdteldwOXJUb3dkaGkzdlRWMVkzLUhHNFJWXzFxUExNbHowMlZxU1VtYlN5SzNLcUNrZUd3MTB5Qm9YcmhTYzMzMlVEQTdwNTdRRXphbXIwUXdmNEJOODhyXzZqWXlWNVJ5UDc3bFVFYUxEcFhLTEVOd1NuMURFWGZRd01BM25lWDhHQjJCOERUMk8zZWhpYTRVUFc0MWlzQ3cwdEpFbzZqdEhGU3RpcW1Sc2x2dWVJdEY1OTNiQXloZExWRE5iYnZzaGRGcUM2YVJoX3h4T3BIdFk?oc=5"
+---
+
+O programa Casa do Trabalhador da Prefeitura Municipal de Feira de Santana anunciou a disponibilidade de 981 vagas de emprego, com destaque para 800 posições que podem ser contratadas imediatamente pela empresa Atento.
+
+*A informação é de PMFS - Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcnZNbjVVSnp5MDduVWVlTnlLNkN1YW5CMkdCeDNHd05OQmJ3YkhSUVZFdndQbkZWRXJLcWFmNGc2dENINGhCWEhaMzg4X2dRNVlKMlAwelNSZ3JCbTk1RExBSUJ4eHMyOTdteldwOXJUb3dkaGkzdlRWMVkzLUhHNFJWXzFxUExNbHowMlZxU1VtYlN5SzNLcUNrZUd3MTB5Qm9YcmhTYzMzMlVEQTdwNTdRRXphbXIwUXdmNEJOODhyXzZqWXlWNVJ5UDc3bFVFYUxEcFhLTEVOd1NuMURFWGZRd01BM25lWDhHQjJCOERUMk8zZWhpYTRVUFc0MWlzQ3cwdEpFbzZqdEhGU3RpcW1Sc2x2dWVJdEY1OTNiQXloZExWRE5iYnZzaGRGcUM2YVJoX3h4T3BIdFk?oc=5).*
