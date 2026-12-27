@@ -298,7 +298,7 @@ Responda {{"valido": false}} se o comunicado não for notícia (aviso interno, g
 
 JSON:
 - "valido": true
-- "title": título de 50 a 90 caracteres com {cidade_pura}.
+- "title": título de 45 a 65 caracteres (nunca mais de 65) com {cidade_pura}.
 - "description": 1 frase de 100 a 160 caracteres com o fato principal.
 - "artigo": a matéria em 3 a 5 parágrafos, de 150 a 300 palavras no total, separados por linha em branco.
 

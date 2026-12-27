@@ -147,10 +147,10 @@ export async function processarItem(item: ItemBruto, llms: Llm | Llms, opcoes: O
     return { manchete: texto(o, 'manchete_home', 10), subtitulo: texto(o, 'subtitulo', 10) };
   };
   let seo = await llm('seo').gerarJson(PROMPT_EDITOR_SEO, promptSeo(revisao.corpo), validarSeo, 0.3);
-  if (seo.manchete.length > 70) {
+  if (seo.manchete.length > 65) {
     seo = await llm('seo').gerarJson(PROMPT_EDITOR_SEO, promptSeo(revisao.corpo, seo.manchete), validarSeo, 0.3);
   }
-  const manchete = limitarManchete(corrigirMeses(seo.manchete), 70);
+  const manchete = limitarManchete(corrigirMeses(seo.manchete), 65);
   const subtitulo = limitarLinhaFina(corrigirMeses(seo.subtitulo), 155);
 
   // Score final = maior entre triagem, revisor e travas determinísticas.

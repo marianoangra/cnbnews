@@ -94,7 +94,7 @@ test('guia: cidades do portal e fila "viagens" no painel', () => {
   assert.equal(itens[0].id, 'viagens/paraty.md');
   assert.deepEqual(itens[0].motivos, ['conferir']);
   const r = moverParaSite({ repo }, 'viagens/paraty.md', undefined, '2026-11-27T15:00:00Z');
-  assert.equal(r.url, 'https://news.cnbmobile.com/viagens/paraty/');
-  assert.equal(urlPublica('viagens', 'paraty.md'), 'https://news.cnbmobile.com/viagens/paraty/');
+  assert.equal(r.url, 'https://cnbmobile.com.br/viagens/paraty/');
+  assert.equal(urlPublica('viagens', 'paraty.md'), 'https://cnbmobile.com.br/viagens/paraty/');
   assert.deepEqual([...cidadesComGuia(fila, join(repo, 'content', 'viagens'))], ['paraty']);
 });

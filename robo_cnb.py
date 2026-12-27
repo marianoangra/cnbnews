@@ -782,7 +782,7 @@ REGRAS ANTI-ALUCINAÇÃO (OBRIGATÓRIAS):
 
 FORMATO DE SAÍDA (JSON válido):
 - "valido": true
-- "title": Título jornalístico claro e objetivo (55 a 85 caracteres), mencionando {cidade_pura}, sem o nome do veículo no fim.
+- "title": Título jornalístico claro e objetivo (45 a 65 caracteres, nunca mais de 65), mencionando {cidade_pura}, sem o nome do veículo no fim.
 - "description": Lide em 1 frase objetiva (110 a 170 caracteres) sem repetir o título.
 - "artigo": UMA string (não lista) com o texto jornalístico em 3 parágrafos curtos e bem escritos (500 a 800 caracteres no total), separados por quebra de linha dupla (\\n\\n):
   1º parágrafo: O fato principal ocorrido em {cidade_nome}.
@@ -918,7 +918,7 @@ Responda {{"valido": false}} SOMENTE se a manchete não for notícia (página de
 
 JSON:
 - "valido": true
-- "title": título de 45 a 85 caracteres, com {cidade_pura}, sem o nome do veículo.
+- "title": título de 45 a 65 caracteres (nunca mais de 65), com {cidade_pura}, sem o nome do veículo.
 - "description": 1 frase de 80 a 160 caracteres com o fato da manchete, sem repetir o título palavra por palavra.
 - "artigo": UMA frase (120 a 260 caracteres) com o fato da manchete e nada além: sem objetivo, motivo, efeito ou avaliação.
 

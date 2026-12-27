@@ -70,7 +70,7 @@ test('aprovar move pro content certo (com texto editado) e tira da fila', () => 
   const repo = repoFalso();
   const r = moverParaSite({ repo }, 'cidades/pelotas/2026-11-24-pm-apreende.md', undefined, '2026-11-27T15:00:00Z');
   assert.ok(existsSync(join(repo, 'content', 'cidades', 'pelotas', '2026-11-24-pm-apreende.md')));
-  assert.equal(r.url, 'https://news.cnbmobile.com/pelotas/2026-11-24-pm-apreende/');
+  assert.equal(r.url, 'https://cnbmobile.com.br/pelotas/2026-11-24-pm-apreende/');
   assert.equal(listarFila({ repo }).some((i) => i.tipo === 'cidades'), false);
   const editado = '---\ntitle: "Bolsa sobe 6% (editado)"\ndate: 2026-11-26T20:13:39-03:00\n---\n\nNovo texto.\n';
   moverParaSite({ repo }, 'nacional/2026-11-26-bolsa-sobe.md', editado, '2026-11-27T15:00:00Z');
@@ -88,8 +88,8 @@ test('recusar esconde da lista mas mantém o arquivo (robô não regera a pauta)
 });
 
 test('urlPublica de cada tipo', () => {
-  assert.equal(urlPublica('nacional', '2026-11-27-a.md'), 'https://news.cnbmobile.com/noticias/2026-11-27-a/');
-  assert.equal(urlPublica('colunas', '2026-11-27-b.md'), 'https://news.cnbmobile.com/colunas/2026-11-27-b/');
+  assert.equal(urlPublica('nacional', '2026-11-27-a.md'), 'https://cnbmobile.com.br/noticias/2026-11-27-a/');
+  assert.equal(urlPublica('colunas', '2026-11-27-b.md'), 'https://cnbmobile.com.br/colunas/2026-11-27-b/');
 });
 
 test('produção conta por dia de Brasília e equipe reflete serviço parado', () => {
@@ -199,7 +199,7 @@ test('urgentes: só urgente/plantão das últimas 24 h; decisão some do aviso; 
   const r = { repo };
   const l = listarUrgentes(r, '2026-11-27T15:00:00Z');
   assert.deepEqual(l.map((x) => x.arquivo), ['2026-11-27-plantao.md', '2026-11-27-chuva.md']);
-  assert.equal(l[1].url, 'https://news.cnbmobile.com/noticias/2026-11-27-chuva/');
+  assert.equal(l[1].url, 'https://cnbmobile.com.br/noticias/2026-11-27-chuva/');
   registrarDecisao(r, '2026-11-27-chuva.md', { acao: 'ignorado', em: 'x' });
   assert.equal(listarUrgentes(r, '2026-11-27T15:00:00Z').find((x) => x.arquivo === '2026-11-27-chuva.md')!.decisao!.acao, 'ignorado');
   assert.throws(() => registrarDecisao(r, '../x.md', { acao: 'ignorado', em: 'x' }));
@@ -209,7 +209,7 @@ test('urgentes: só urgente/plantão das últimas 24 h; decisão some do aviso; 
     pedido = { url, auth: String((o.headers as Record<string, string>).authorization), body: String(o.body) };
     return new Response(JSON.stringify({ ok: true, enviados: 3 }), { status: 200 });
   }) as unknown as typeof fetch;
-  const ok = await dispararAlerta('https://news.cnbmobile.com/noticias/a/', { ALERTA_SECRET: 's3' }, falso);
+  const ok = await dispararAlerta('https://cnbmobile.com.br/noticias/a/', { ALERTA_SECRET: 's3' }, falso);
   assert.equal(ok.enviados, 3);
   assert.equal(pedido!.auth, 'Bearer s3');
   assert.match(pedido!.body, /noticias\/a/);

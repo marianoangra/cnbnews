@@ -57,7 +57,7 @@ test('esteira completa: redator → revisor → SEO gera matéria publicável', 
   assert.equal(a.autor_atribuicao, 'Redação CNB News (Editor-Chefe: Rafael Mariano)');
 });
 
-test('manchete longa: pede de novo ao SEO e, se insistir, corta em 70', async () => {
+test('manchete longa: pede de novo ao SEO e, se insistir, corta em 65', async () => {
   const longa = 'Governo federal confirma prorrogação do subsídio ao diesel importado por mais trinta dias corridos';
   const llm = llmFalso({
     redator: [{ categoria: 'inventada', corpo_artigo_markdown: CORPO }],
@@ -69,7 +69,7 @@ test('manchete longa: pede de novo ao SEO e, se insistir, corta em 70', async ()
   });
   const a = await processarItem(item, llm);
   assert.deepEqual(llm.chamadas, ['?', 'redator', 'revisor', 'seo', 'seo', '?']);
-  assert.ok(a.manchete_home.length <= 70);
+  assert.ok(a.manchete_home.length <= 65);
   assert.equal(a.categoria, 'economia', 'categoria fora da lista cai na padrão da fonte');
 });
 

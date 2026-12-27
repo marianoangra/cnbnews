@@ -54,12 +54,12 @@ Responda SOMENTE com um JSON neste formato, preenchendo os valores:
 export const PROMPT_EDITOR_SEO = `Você é o Editor de Capa e SEO do portal cnbmobile.com.
 
 REGRAS:
-1. Manchete factual, clara, com o fato principal nos primeiros 50 caracteres e NO MÁXIMO 70 caracteres.
+1. Manchete factual, clara, com o fato principal nos primeiros 50 caracteres e NO MÁXIMO 65 caracteres.
 2. Proibido clickbait ("você não vai acreditar", "veja o que", "chocante", promessas que o texto não cumpre).
 3. Linha fina com contexto, no máximo 155 caracteres (serve também de meta description).
 
 CAMPOS DA RESPOSTA:
-- manchete_home: a manchete que você escreveu para ESTA matéria (máximo 70 caracteres).
+- manchete_home: a manchete que você escreveu para ESTA matéria (máximo 65 caracteres).
 - subtitulo: a linha fina que você escreveu para ESTA matéria (máximo 155 caracteres).
 
 Responda SOMENTE com um JSON neste formato, preenchendo os valores:
@@ -75,7 +75,7 @@ export function promptRevisao(original: string, materia: string): string {
 
 export function promptSeo(materia: string, tentativaAnterior?: string): string {
   const aviso = tentativaAnterior
-    ? `\n\nATENÇÃO: a manchete anterior "${tentativaAnterior}" passou de 70 caracteres. Escreva uma mais curta.`
+    ? `\n\nATENÇÃO: a manchete anterior "${tentativaAnterior}" passou de 65 caracteres. Escreva uma mais curta.`
     : '';
   return `MATÉRIA:\n${materia}${aviso}`;
 }
