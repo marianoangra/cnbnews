@@ -6,7 +6,7 @@
 // Termos do MET: User-Agent identificado, coordenadas com no máximo 4 casas e cache (aqui 20 min por
 // ponto de ~11 km, em memória da função e na CDN quando a URL tem coordenadas).
 
-const UA = 'CNBNewsClima/1.0 (+https://news.cnbmobile.com/contato/)';
+const UA = 'CNBNewsClima/1.0 (+https://cnbmobile.com.br/contato/)';
 const TTL = 20 * 60 * 1000;
 const cache = new Map();
 // Sem geolocalização (fora do Brasil, robô, IP desconhecido): São Paulo.
@@ -42,7 +42,7 @@ function numero(v, min, max) {
 }
 
 export function local(req) {
-  const u = new URL(req.url, 'https://news.cnbmobile.com');
+  const u = new URL(req.url, 'https://cnbmobile.com.br');
   const lat = numero(u.searchParams.get('lat'), -34, 6);
   const lon = numero(u.searchParams.get('lon'), -75, -28);
   if (lat !== null && lon !== null) {

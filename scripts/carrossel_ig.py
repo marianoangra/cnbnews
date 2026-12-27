@@ -19,7 +19,7 @@ from cartoes_og import RAIZ, VERMELHO, PRETO, BRANCO, CINZA, fonte, selo, cobrir
 
 W, H = 1080, 1350
 BRT = datetime.timezone(datetime.timedelta(hours=-3))
-UA = "Mozilla/5.0 (compatible; CNBNewsBot/1.0; +https://news.cnbmobile.com/sobre/)"
+UA = "Mozilla/5.0 (compatible; CNBNewsBot/1.0; +https://cnbmobile.com.br/sobre/)"
 FORA = {"policia"}
 POR_CAT = {"agro": "agro", "natureza": "clima", "saude": "saude", "politica": "politica", "economia": "economia"}
 SEM_FOTO_GERAL = {"mundo", "esportes", "entretenimento", "tecnologia"}  # foto de Brasília engana nesses temas
@@ -33,7 +33,7 @@ DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-
 def carregar_indice(arquivo):
     if arquivo:
         return json.load(open(arquivo, encoding="utf-8"))
-    req = urllib.request.Request("https://news.cnbmobile.com/busca.json", headers={"User-Agent": UA})
+    req = urllib.request.Request("https://cnbmobile.com.br/busca.json", headers={"User-Agent": UA})
     return json.load(urllib.request.urlopen(req, timeout=30))
 
 
@@ -150,7 +150,7 @@ def slide_noticia(item, n, total):
                 break
             d.text((60, y), l, font=fonte(34, 450), fill=CINZA)
             y += 46
-    rodape = "news.cnbmobile.com"
+    rodape = "cnbmobile.com.br"
     d.text((60, H - 90), rodape, font=fonte(32, 700), fill=BRANCO)
     d.text((W - 60 - d.textlength(f"{n}/{total}", font=fonte(32, 700)), H - 90), f"{n}/{total}", font=fonte(32, 700), fill=CINZA)
     if f:
@@ -171,7 +171,7 @@ def slide_final():
     d.text((72, 725), "com as fontes, estão no", font=fonte(70), fill=BRANCO)
     d.text((72, 810), "link da bio.", font=fonte(70), fill=VERMELHO)
     d.text((72, 960), "Notícias do Brasil e de mais de 240 cidades.", font=fonte(38, 600), fill=CINZA)
-    d.text((72, H - 110), "news.cnbmobile.com", font=fonte(38, 700), fill=BRANCO)
+    d.text((72, H - 110), "cnbmobile.com.br", font=fonte(38, 700), fill=BRANCO)
     return img
 
 
@@ -179,7 +179,7 @@ def legenda(itens, fotos, agora):
     linhas = [f"📰 Resumo do dia · {agora.day:02d}/{agora.month:02d}", ""]
     for n, i in enumerate(itens, 1):
         linhas.append(f"{n}. {i['t']}" + (f" ({i['c']})" if i["c"] != "Brasil" else ""))
-    linhas += ["", "As matérias completas, com as fontes, estão no link da bio: news.cnbmobile.com"]
+    linhas += ["", "As matérias completas, com as fontes, estão no link da bio: cnbmobile.com.br"]
     creditos = sorted({f"{f['autor']} ({f['licenca']})" if f.get("licenca") else f["autor"] for f in fotos if f})
     if creditos:
         linhas += ["", "Fotos de arquivo, Wikimedia Commons: " + "; ".join(creditos) + "."]

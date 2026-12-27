@@ -1,7 +1,7 @@
 // Peças comuns da newsletter (resumo diário e descadastro). Pasta _lib: a Vercel não expõe como rota.
 import crypto from 'node:crypto';
 
-export const BASE = 'https://news.cnbmobile.com';
+export const BASE = 'https://cnbmobile.com.br';
 export const LISTA = () => Number(process.env.BREVO_LIST_ID || 0);
 
 export async function brevo(caminho, { method = 'GET', body } = {}) {

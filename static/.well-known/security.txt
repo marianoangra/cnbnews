@@ -1,5 +1,5 @@
 Contact: mailto:contato@rafaelmariano.com.br
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: pt, en
-Policy: https://news.cnbmobile.com/erro-de-seguranca/
-Canonical: https://news.cnbmobile.com/.well-known/security.txt
+Policy: https://cnbmobile.com.br/erro-de-seguranca/
+Canonical: https://cnbmobile.com.br/.well-known/security.txt

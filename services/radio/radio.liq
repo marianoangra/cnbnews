@@ -54,6 +54,6 @@ radio_cnb = mksafe(radio_cnb)
 output.icecast(
   %mp3(bitrate=128, samplerate=44100, stereo=true),
   host="127.0.0.1", port=8000, password=senha, mount="/radio",
-  name="Rádio CNB News", description="Música e notícia 24h — news.cnbmobile.com",
-  url="https://news.cnbmobile.com/radio/", genre="News",
+  name="Rádio CNB News", description="Música e notícia 24h — cnbmobile.com.br",
+  url="https://cnbmobile.com.br/radio/", genre="News",
   radio_cnb)

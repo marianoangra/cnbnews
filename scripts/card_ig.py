@@ -43,7 +43,7 @@ def ja_postados(rede):
 
 
 # Vale do Paraíba + Litoral Norte (RMVale): a região onde a @cnbnewstv segue prefeituras, câmaras e vereadores.
-# Slug = 1º pedaço do caminho da URL da matéria (news.cnbmobile.com/<slug>/...).
+# Slug = 1º pedaço do caminho da URL da matéria (cnbmobile.com.br/<slug>/...).
 REGIAO = {
     "aparecida", "arapei", "areias", "bananal", "cacapava", "cachoeira-paulista", "campos-do-jordao", "canas",
     "caraguatatuba", "cruzeiro-sp", "cunha", "guaratingueta", "igarata", "ilhabela", "jacarei", "jambeiro",
@@ -127,7 +127,7 @@ def desenhar(item, larg, alt, alto_foto, tam_tit, story):
         chamada = "Matéria completa no link da bio"
         fc = fonte(44)
         d.text(((larg - d.textlength(chamada, font=fc)) / 2, alt - 275), chamada, font=fc, fill=BRANCO)
-    d.text((60, alt - 90), "news.cnbmobile.com", font=fonte(32, 700), fill=BRANCO)
+    d.text((60, alt - 90), "cnbmobile.com.br", font=fonte(32, 700), fill=BRANCO)
     if f:
         cred = f"foto de arquivo · {f['autor']}" + (f" ({f['licenca']})" if f.get("licenca") else "")
         fc = fonte(24, 500)
@@ -141,7 +141,7 @@ def legenda(item, f):
     linhas = [("📢 " if item["c"] == "Brasil" else f"📍 {item['c']} · ") + item["t"]]
     if item.get("d"):
         linhas += ["", item["d"].rstrip("…").rstrip() + ("…" if item["d"].endswith("…") else "")]
-    linhas += ["", "Matéria completa, com a fonte, no link da bio: news.cnbmobile.com"]
+    linhas += ["", "Matéria completa, com a fonte, no link da bio: cnbmobile.com.br"]
     if f:
         linhas += ["", f"Foto de arquivo: {f['autor']}" + (f" ({f['licenca']})" if f.get("licenca") else "") + ", Wikimedia Commons."]
     tag = "#" + item["s"].replace("-", "") if item["c"] != "Brasil" and item.get("s") else "#brasil"

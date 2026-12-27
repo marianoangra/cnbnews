@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cnbmobile.com
+Sitemap: https://cnbmobile.com.br

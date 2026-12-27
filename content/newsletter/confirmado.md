@@ -11,4 +11,4 @@ Para não perder nenhuma edição, adicione o nosso remetente aos seus contatos.
 
 Quer sair? Todo e-mail tem o link "descadastrar" no rodapé, e a saída é imediata.
 
-[Voltar para a capa](https://news.cnbmobile.com/)
+[Voltar para a capa](https://cnbmobile.com.br/)

@@ -199,8 +199,8 @@ export function prepararParaPublicar(md: string, agoraIso: string): string {
 
 export function urlPublica(tipo: TipoFila, arquivo: string, slug?: string): string {
   const nome = arquivo.replace(/\.md$/, '');
-  if (tipo === 'cidades') return `https://news.cnbmobile.com/${slug}/${nome}/`; // pasta da cidade desde 30/11/2026
-  return `https://news.cnbmobile.com/${tipo === 'nacional' ? 'noticias' : tipo}/${nome}/`;
+  if (tipo === 'cidades') return `https://cnbmobile.com.br/${slug}/${nome}/`; // pasta da cidade desde 30/11/2026
+  return `https://cnbmobile.com.br/${tipo === 'nacional' ? 'noticias' : tipo}/${nome}/`;
 }
 
 export function lerItem(r: Raizes, id: string): { item: ItemFila; markdown: string } {

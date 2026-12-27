@@ -1,5 +1,5 @@
 {{/* Link, rótulo e cidade de uma notícia na capa. Matéria de cidade vive na pasta
-     da cidade (news.cnbmobile.com/<slug>/); nacional vive em /noticias/. Devolve dict u, rotulo, slug ("" se nacional). */}}
+     da cidade (cnbmobile.com.br/<slug>/); nacional vive em /noticias/. Devolve dict u, rotulo, slug ("" se nacional). */}}
 {{- $r := dict "u" .Permalink "rotulo" "Brasil" "slug" "" -}}
 {{- if eq .Section "cidades" -}}
   {{- $slug := path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) -}}

@@ -2,13 +2,13 @@
    Sem rádio tocando, nada muda no site (cada clique recarrega a página: AdSense e GA4 como sempre).
    Com a rádio tocando: o clique em link interno busca a página, troca o #pagina (a barra fica), reexecuta
    os scripts da página, atualiza título/URL e manda page_view ao GA4. AdSense NÃO é reinserido (sem refresh de anúncio).
-   Cidade mora em news.cnbmobile.com/<cidade>/ desde 30/11/2026. Link antigo de subdomínio vira a mesma página no principal. */
+   Cidade mora em cnbmobile.com.br/<cidade>/ desde 30/11/2026. Link antigo de subdomínio vira a mesma página no principal. */
 (function () {
   "use strict";
   var barra = document.querySelector("[data-radio-barra]");
   if (!barra || !window.fetch || !window.history || !window.DOMParser) return;
 
-  var PRINCIPAL = "news.cnbmobile.com";
+  var PRINCIPAL = "cnbmobile.com.br";
   var COOKIE_TESTE = "cnb-radio-teste";
   var url = barra.getAttribute("data-url");
   var btPlay = barra.querySelector("[data-rb-play]"), st = barra.querySelector("[data-rb-st]");

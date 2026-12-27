@@ -233,7 +233,7 @@ def orgao(slug, cidade_nome):
     return ORGAOS.get(slug) or f"Prefeitura de {cidade_nome.split('(')[0].strip()}"
 
 
-UA = "Mozilla/5.0 (compatible; CNBNewsBot/1.0; +https://news.cnbmobile.com/sobre/)"
+UA = "Mozilla/5.0 (compatible; CNBNewsBot/1.0; +https://cnbmobile.com.br/sobre/)"
 # Muitas prefeituras têm cadeia de certificado incompleta; é leitura de conteúdo público.
 _CTX = ssl.create_default_context()
 _CTX.check_hostname = False

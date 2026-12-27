@@ -1,6 +1,6 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 {{/* Sitemap principal com as URLs CANÔNICAS (a mesma do <link rel=canonical> de cada página):
-     cidades em news.cnbmobile.com/<slug>/ (pasta, desde 30/11/2026), nacionais em news.cnbmobile.com/noticias/.
+     cidades em cnbmobile.com.br/<slug>/ (pasta, desde 30/11/2026), nacionais em cnbmobile.com.br/noticias/.
      URLs de outros hosts só valem com a propriedade de DOMÍNIO cnbmobile.com no Search Console. */}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>

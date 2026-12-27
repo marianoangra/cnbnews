@@ -131,7 +131,7 @@ def camada_final(caminho):
     f = fonte(64)
     d.text((X0, 860), "Mais notícias no", font=f, fill=BRANCO)
     d.text((X0, 940), "link da bio.", font=f, fill=VERMELHO)
-    d.text((X0, 1090), "news.cnbmobile.com", font=fonte(44, 700), fill=(201, 204, 211))
+    d.text((X0, 1090), "cnbmobile.com.br", font=fonte(44, 700), fill=(201, 204, 211))
     img.save(caminho)
 
 

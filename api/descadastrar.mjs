@@ -15,7 +15,7 @@ function lerCorpo(req) {
 }
 
 export default async function handler(req, res) {
-  const url = new URL(req.url, 'https://news.cnbmobile.com');
+  const url = new URL(req.url, 'https://cnbmobile.com.br');
   const email = String(url.searchParams.get('e') || '').trim().toLowerCase();
   const t = url.searchParams.get('t') || '';
   const html = (s, b) => { res.statusCode = s; res.setHeader('Content-Type', 'text/html; charset=utf-8'); res.setHeader('Cache-Control', 'no-store'); res.end(b); };
@@ -38,5 +38,5 @@ export default async function handler(req, res) {
       return html(502, pagina('Tente de novo', '<h1>Não deu certo agora</h1><p>Tente de novo em instantes ou escreva para <a href="mailto:contato@rafaelmariano.com.br">contato@rafaelmariano.com.br</a>.</p>'));
     }
   }
-  return html(200, pagina('Descadastrado', `<h1>Pronto, você saiu da lista</h1><p>O e-mail <b>${esc(email)}</b> não recebe mais a newsletter. Se mudar de ideia, é só se inscrever de novo no portal.</p><p><a class="b" href="https://news.cnbmobile.com/">Voltar para a CNB News</a></p>`));
+  return html(200, pagina('Descadastrado', `<h1>Pronto, você saiu da lista</h1><p>O e-mail <b>${esc(email)}</b> não recebe mais a newsletter. Se mudar de ideia, é só se inscrever de novo no portal.</p><p><a class="b" href="https://cnbmobile.com.br/">Voltar para a CNB News</a></p>`));
 }

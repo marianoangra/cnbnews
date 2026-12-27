@@ -33,9 +33,9 @@
   "articleSection": {{ $secao }},
   "inLanguage": "pt-BR",
   {{ with .Params.fonte_url }}"isBasedOn": {{ . }},{{ end }}
-  "author": [{"@type": "Organization", "name": "Redação CNB News", "url": "https://news.cnbmobile.com/"}],
+  "author": [{"@type": "Organization", "name": "Redação CNB News", "url": "https://cnbmobile.com.br/"}],
   "editor": {"@type": "Person", "name": "Rafael Mariano", "jobTitle": "Editor-chefe", "url": {{ "autor/rafael-mariano/" | absURL }}},
-  "publisher": {"@type": "Organization", "name": "CNB News", "url": "https://news.cnbmobile.com/", "sameAs": [{{ site.Params.instagram }}{{ with site.Params.youtube }}, {{ replaceRE "/live$" "" . }}{{ end }}], "logo": {"@type": "ImageObject", "url": {{ "img/logo-cnb-news.png" | absURL }}, "width": 600, "height": 120}}
+  "publisher": {"@type": "Organization", "name": "CNB News", "url": "https://cnbmobile.com.br/", "sameAs": [{{ site.Params.instagram }}{{ with site.Params.youtube }}, {{ replaceRE "/live$" "" . }}{{ end }}], "logo": {"@type": "ImageObject", "url": {{ "img/logo-cnb-news.png" | absURL }}, "width": 600, "height": 120}}
 }
 </script>
 {{ end }}

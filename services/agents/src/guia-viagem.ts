@@ -46,7 +46,7 @@ export function cidadesComGuia(...dirs: string[]): Set<string> {
 }
 
 // ---------- Wikipédia ----------
-const UA = 'CNBNewsViagens/1.0 (https://news.cnbmobile.com/contato/)';
+const UA = 'CNBNewsViagens/1.0 (https://cnbmobile.com.br/contato/)';
 
 export interface Verbete {
   titulo: string;

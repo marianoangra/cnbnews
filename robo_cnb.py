@@ -965,20 +965,20 @@ def montar_texto(artigo, fonte, link):
 
 def atualizar_sitemap_e_git(novos):
     urls = [
-        "https://cnbmobile.com/",
-        "https://cnbmobile.com/sobre/",
-        "https://cnbmobile.com/privacidade/",
-        "https://cnbmobile.com/termos/",
-        "https://cnbmobile.com/contato/"
+        "https://cnbmobile.com.br/",
+        "https://cnbmobile.com.br/sobre/",
+        "https://cnbmobile.com.br/privacidade/",
+        "https://cnbmobile.com.br/termos/",
+        "https://cnbmobile.com.br/contato/"
     ]
     for root_dir, _, files in os.walk("content/cidades"):
         c_slug = os.path.basename(root_dir)
         if c_slug == "cidades":
             continue
-        urls.append(f"https://news.cnbmobile.com/{c_slug}/")
+        urls.append(f"https://cnbmobile.com.br/{c_slug}/")
         for f in sorted(files, reverse=True):
             if f.endswith(".md") and f != "_index.md":
-                urls.append(f"https://news.cnbmobile.com/{c_slug}/{f[:-3]}/")
+                urls.append(f"https://cnbmobile.com.br/{c_slug}/{f[:-3]}/")
 
     sm = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

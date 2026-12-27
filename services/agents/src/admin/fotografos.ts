@@ -173,7 +173,7 @@ export function removerFoto(r: Raizes, arquivo: string) {
 }
 
 /** Para a aba do painel: cadastros (com link de envio dos aprovados) e as fotos de colaborador que estão no ar. */
-export function resumo(r: Raizes, base = 'https://news.cnbmobile.com') {
+export function resumo(r: Raizes, base = 'https://cnbmobile.com.br') {
   const l = ler(r);
   const dir = join(r.repo, 'data', 'fotos');
   const fotos: (FotoBanco & { cidade: string })[] = [];

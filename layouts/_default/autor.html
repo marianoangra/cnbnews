@@ -14,7 +14,7 @@
     "jobTitle": {{ .Params.cargo }},
     "description": {{ .Description }},
     "url": {{ .Permalink }},
-    "worksFor": {"@type": "NewsMediaOrganization", "name": "CNB News", "url": "https://news.cnbmobile.com/"},
+    "worksFor": {"@type": "NewsMediaOrganization", "name": "CNB News", "url": "https://cnbmobile.com.br/"},
     "sameAs": [{{ range $i, $l := .Params.links }}{{ if $i }}, {{ end }}{{ $l.url }}{{ end }}]
   }
 }

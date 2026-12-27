@@ -12,7 +12,7 @@ A Rádio CNB News toca música instrumental o dia inteiro e para para dar as not
 * **Meia hora (:30):** manchetes rápidas.
 * **:15 e :45:** vinheta com o crédito das músicas.
 
-Notícias de polícia não entram na rádio. A matéria completa, com a fonte, está sempre em [news.cnbmobile.com](https://news.cnbmobile.com/).
+Notícias de polícia não entram na rádio. A matéria completa, com a fonte, está sempre em [cnbmobile.com.br](https://cnbmobile.com.br/).
 
 ### Como ouvir
 

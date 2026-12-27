@@ -27,9 +27,10 @@ dotenv.config({ path: join(AGENTS, '.env'), quiet: true });
 const PORTA = Number(process.env.ADMIN_PORT) || 8790;
 const PREFIXO = '/cnb-admin';
 const ORIGENS = new Set([
+  'https://cnbmobile.com.br',
+  'https://www.cnbmobile.com.br',
   'https://cnbmobile.com',
   'https://www.cnbmobile.com',
-  'https://news.cnbmobile.com',
   ...(process.env.ADMIN_ORIGENS_EXTRA ?? '').split(',').filter(Boolean),
 ]);
 

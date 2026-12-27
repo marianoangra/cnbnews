@@ -55,7 +55,7 @@ export function listarUrgentes(r: Raizes, agoraIso: string, horas = 24): Urgente
 export async function dispararAlerta(url: string, env: NodeJS.ProcessEnv, fetchImpl: typeof fetch = fetch) {
   const segredo = env.ALERTA_SECRET;
   if (!segredo) throw new Error('ALERTA_SECRET não configurado na rig');
-  const r = await fetchImpl(env.ALERTA_URL || 'https://news.cnbmobile.com/api/alerta-urgente', {
+  const r = await fetchImpl(env.ALERTA_URL || 'https://cnbmobile.com.br/api/alerta-urgente', {
     method: 'POST',
     headers: { authorization: `Bearer ${segredo}`, 'content-type': 'application/json' },
     body: JSON.stringify({ url }),

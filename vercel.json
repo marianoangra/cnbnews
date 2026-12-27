@@ -55,12 +55,12 @@
       "has": [
         {
           "type": "host",
-          "value": "^(www[.])?cnbmobile[.]com$"
+          "value": "^((www|news)[.])?cnbmobile[.]com$"
         }
       ],
-      "status": 308,
+      "status": 302,
       "headers": {
-        "Location": "https://news.cnbmobile.com/$1"
+        "Location": "https://cnbmobile.com.br/$1"
       }
     },
     {
@@ -71,9 +71,9 @@
           "value": "^(?<c>[a-z0-9-]+)[.]news[.]cnbmobile[.]com$"
         }
       ],
-      "status": 301,
+      "status": 302,
       "headers": {
-        "Location": "https://news.cnbmobile.com/$c/$1"
+        "Location": "https://cnbmobile.com.br/$c/$1"
       }
     },
     {
@@ -81,12 +81,12 @@
       "has": [
         {
           "type": "host",
-          "value": "^news[.]cnbmobile[.]com$"
+          "value": "^cnbmobile[.]com[.]br$"
         }
       ],
       "status": 301,
       "headers": {
-        "Location": "https://news.cnbmobile.com/$1/$2"
+        "Location": "https://cnbmobile.com.br/$1/$2"
       }
     },
     {

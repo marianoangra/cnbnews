@@ -36,7 +36,7 @@ def vinheta():
     G.selo(d, 160, 330, 2.6)
     d.text((165, 640), "Notícias do Brasil e de mais de 240 cidades, 24 horas por dia.", font=G.fonte(58, 700), fill=G.BRANCO)
     d.text((165, 730), "Matérias completas, com as fontes:", font=G.fonte(44, 500), fill=G.CINZA)
-    d.text((165, 790), "news.cnbmobile.com", font=G.fonte(64), fill=G.VERMELHO)
+    d.text((165, 790), "cnbmobile.com.br", font=G.fonte(64), fill=G.VERMELHO)
     d.text((165, G.H - 120), "Conteúdo produzido com inteligência artificial e revisado por regras editoriais.", font=G.fonte(30, 500), fill=G.CINZA)
     os.makedirs(SEG, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:

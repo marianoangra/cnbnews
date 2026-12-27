@@ -26,7 +26,7 @@ import urllib.error
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "CNBNewsFotos/1.1 (https://news.cnbmobile.com/contato/) python-urllib"
+UA = "CNBNewsFotos/1.1 (https://cnbmobile.com.br/contato/) python-urllib"
 LICENCAS_OK = re.compile(r"^(CC BY(-SA)? [0-9.]+.*|CC0|Public domain|Domínio público)", re.I)
 TITULO_RUIM = re.compile(
     r"\.(pdf|svg|tif|tiff|gif|webm|ogv)$|mapa|map|locator|bandeira|flag|brasão|brasao|coat of arms|"

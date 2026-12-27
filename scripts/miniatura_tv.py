@@ -54,7 +54,7 @@ def main():
     d.text((x, 535), 'Notícias do Brasil e da sua cidade · 24 horas', font=fs, fill=CINZA)
 
     fr = fonte(32, 700)
-    d.text((x, 630), 'news.cnbmobile.com', font=fr, fill=BRANCO)
+    d.text((x, 630), 'cnbmobile.com.br', font=fr, fill=BRANCO)
 
     tam = salvar(img, SAIDA, limite=1900 * 1024)
     print(f'{SAIDA}  {tam // 1024} KB')

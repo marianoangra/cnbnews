@@ -81,7 +81,7 @@ def cartao_nacional(n_cidades):
     fim = selo(d, 90, 170, escala=1.9)
     d.text((92, fim + 48), 'Notícias do Brasil e da sua cidade', font=fonte(50, 700), fill=BRANCO)
     d.text((92, fim + 118), f'{n_cidades} cidades com edição própria · 24 horas', font=fonte(34, 500), fill=CINZA)
-    d.text((92, H - 92), 'news.cnbmobile.com', font=fonte(32, 800), fill=(255, 96, 120))
+    d.text((92, H - 92), 'cnbmobile.com.br', font=fonte(32, 800), fill=(255, 96, 120))
     return salvar(img, os.path.join(SAIDA, 'cnb-news.jpg'))
 
 
@@ -115,7 +115,7 @@ def cartao_cidade(slug, nome, uf):
     d.text((80 - bb[0], y_nome - bb[1]), nome, font=fn, fill=BRANCO)
     fim_nome = y_nome + (bb[3] - bb[1])
     d.text((84, fim_nome + 34), f'Notícias de {nome} ({uf}) hoje', font=fonte(40, 600), fill=BRANCO)
-    d.text((84, H - 86), f'news.cnbmobile.com/{slug}', font=fonte(30, 800), fill=(255, 96, 120))
+    d.text((84, H - 86), f'cnbmobile.com.br/{slug}', font=fonte(30, 800), fill=(255, 96, 120))
     return salvar(img, os.path.join(SAIDA, f'{slug}.jpg'))
 
 

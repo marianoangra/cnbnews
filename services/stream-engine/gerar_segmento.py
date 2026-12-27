@@ -91,7 +91,7 @@ def quadro(m, foto):
     d.text((70, 945 - 22), gc, font=fonte(44), fill=BRANCO)
     d.rectangle([0, 985, W, H], fill=(245, 246, 248))
     linha = f"Fonte: {m['fonte']}" if m["fonte"] else ""
-    d.text((70, 1004), (linha + "   ·   " if linha else "") + "news.cnbmobile.com", font=fonte(34, 700), fill=PRETO)
+    d.text((70, 1004), (linha + "   ·   " if linha else "") + "cnbmobile.com.br", font=fonte(34, 700), fill=PRETO)
     if foto:
         cred = f"foto de arquivo · {foto['autor']}" + (f" ({foto['licenca']})" if foto.get("licenca") else "")
         fc = fonte(24, 500)

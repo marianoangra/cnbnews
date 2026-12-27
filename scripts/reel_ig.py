@@ -227,7 +227,7 @@ def legenda_post(p):
     linhas = [f"📢 {p['titulo']}", ""]
     if p.get("descricao"):
         linhas += [p["descricao"], ""]
-    linhas += ["📲 Manda pra quem precisa saber!", "", f"Fonte: {p['fonte']}. Matéria completa no link da bio: news.cnbmobile.com"]
+    linhas += ["📲 Manda pra quem precisa saber!", "", f"Fonte: {p['fonte']}. Matéria completa no link da bio: cnbmobile.com.br"]
     if p.get("credito"):
         linhas += ["", p["credito"][0].upper() + p["credito"][1:] + " (Wikimedia Commons)."]
     linhas += ["Narração com voz gerada por IA (voz de Rafael Mariano, editor-chefe).", ""]

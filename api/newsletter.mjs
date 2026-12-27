@@ -67,7 +67,7 @@ export default async function handler(req, res) {
         email,
         includeListIds: [Number(lista)],
         templateId: Number(modelo),
-        redirectionUrl: 'https://news.cnbmobile.com/newsletter/confirmado/',
+        redirectionUrl: 'https://cnbmobile.com.br/newsletter/confirmado/',
         attributes: {
           CIDADE: cidade || 'brasil',
           ORIGEM: 'portal',

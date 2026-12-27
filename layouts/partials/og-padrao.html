@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "NewsMediaOrganization",
   "name": "CNB News",
-  "url": "https://news.cnbmobile.com/",
+  "url": "https://cnbmobile.com.br/",
   "logo": {"@type": "ImageObject", "url": {{ "img/logo-cnb-news.png" | absURL }}, "width": 600, "height": 120},
   "sameAs": [{{ site.Params.instagram }}{{ with site.Params.youtube }}, {{ replaceRE "/live$" "" . }}{{ end }}],
   "founder": {"@type": "Person", "name": "Rafael Mariano", "url": {{ "autor/rafael-mariano/" | absURL }}},
@@ -39,9 +39,9 @@
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "CNB News",
-  "url": "https://news.cnbmobile.com/",
+  "url": "https://cnbmobile.com.br/",
   "inLanguage": "pt-BR",
-  "potentialAction": {"@type": "SearchAction", "target": "https://news.cnbmobile.com/busca/?q={q}", "query-input": "required name=q"}
+  "potentialAction": {"@type": "SearchAction", "target": "https://cnbmobile.com.br/busca/?q={q}", "query-input": "required name=q"}
 }]
 </script>
 {{- end }}

@@ -326,7 +326,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     if (!f) return '<div class="vazio" style="margin-top:16px">Carregando…</div>';
     var ig = function (u) { return u ? ' · <a href="https://www.instagram.com/' + esc(u) + '/" target="_blank" rel="noopener">@' + esc(u) + "</a>" : " · sem Instagram"; };
     var quando = function (iso) { return iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" }) : ""; };
-    var topo = '<p class="sub" style="margin-top:16px">Quem se cadastra em <a href="/fotografos/" target="_blank">news.cnbmobile.com/fotografos</a> aparece aqui. Confira o Instagram antes de aprovar: a foto de quem foi aprovado entra direto no banco da cidade. Depois de aprovar, copie o link de envio e mande para a pessoa.</p>';
+    var topo = '<p class="sub" style="margin-top:16px">Quem se cadastra em <a href="/fotografos/" target="_blank">cnbmobile.com.br/fotografos</a> aparece aqui. Confira o Instagram antes de aprovar: a foto de quem foi aprovado entra direto no banco da cidade. Depois de aprovar, copie o link de envio e mande para a pessoa.</p>';
     var pend = f.pendentes.length ? f.pendentes.map(function (x) {
       return '<div class="caixa"><h3>' + esc(x.nome) + ' <small style="font-weight:600;color:var(--muted)">· ' + esc(x.cidade) + " · " + quando(x.criadoEm) + "</small></h3><p>" + esc(x.contato) + ig(x.instagram) + "</p>" +
         '<p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ok" type="button" data-fotografo="' + esc(x.id) + '" data-acao="aprovar">Aprovar</button><button class="btn nao" type="button" data-fotografo="' + esc(x.id) + '" data-acao="recusar">Recusar</button></p></div>';
@@ -641,7 +641,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
       return "▪️ *" + limpo(i.t) + "*" + (i.c !== "Brasil" ? "\n📍 " + i.c : "") + "\n" + i.u;
     });
     if (!linhas.length) return "";
-    return "📰 *CNB News · Resumo " + waPeriodo() + "*\n_" + dia + "_\n\n" + linhas.join("\n\n") + "\n\nMais notícias da sua cidade: news.cnbmobile.com";
+    return "📰 *CNB News · Resumo " + waPeriodo() + "*\n_" + dia + "_\n\n" + linhas.join("\n\n") + "\n\nMais notícias da sua cidade: cnbmobile.com.br";
   }
   function htmlWA() {
     var w = estado.wa;
@@ -698,7 +698,7 @@ h2.sec small{font-family:var(--f-ui);font-size:.72rem;font-weight:600;color:var(
     if (!l.length) return topo + '<div class="vazio">Nenhum reel proposto ainda. O robô roda todo dia às 7h30.</div>';
     return topo + '<div class="reels">' + l.map(function (r) {
       var e = reelEd(r), dec = r.estado === "proposta" || r.estado === "erro";
-      var capa = '<div class="capa" style="background-image:url(' + (r.foto ? "https://news.cnbmobile.com" + esc(r.foto) : "") + ')"><span>' + esc(e.manchete) + "</span></div>";
+      var capa = '<div class="capa" style="background-image:url(' + (r.foto ? "https://cnbmobile.com.br" + esc(r.foto) : "") + ')"><span>' + esc(e.manchete) + "</span></div>";
       var cls = r.estado === "postado" ? "postado" : r.estado === "erro" ? "erro" : REEL_ANDANDO.indexOf(r.estado) > -1 ? "andando" : "";
       var cab = '<div class="meta"><span class="est ' + cls + '">' + esc(REEL_ROTULO[r.estado] || r.estado) + "</span> <span class=\"tipo\">" + esc(r.chip) + "</span></div>" +
         '<h3><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.titulo) + "</a></h3>" +
