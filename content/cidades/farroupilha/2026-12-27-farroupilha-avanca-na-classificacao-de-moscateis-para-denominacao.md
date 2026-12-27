@@ -1,0 +1,11 @@
+---
+title: "Farroupilha avança na classificação de moscatéis para Denominação de Origem"
+date: 2026-12-27T18:08:43.183011-03:00
+description: "A cidade de Farroupilha está em processo de validação para receber a denominação de origem dos vinhos moscatéis."
+fonte: "Revista ADEGA ·"
+fonte_url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0FLQ1NJRGFkTVNRdkpfVEh4bWNucGdxNGxxTko5cHJFM0xxd3JwVnlkZEh1dWY5NGNtaFkycldobzc5MU1QbEROc210a2xWQVdlNWh2c2dFSlRVb1dFVGZvU0pMQ25Gb3I2Y2h4UzNQM3BPZ29wa052REJXSGpYVlI2bnZzbk9hcFh6SmtDZS1JWDc3c1HSAZsBQVVfeXFMUG9YQzladjFJclluRTRuX1Fadi1VVEJfOERaUTFNSXFhSnpWeU5TT2ZSUEdKSmxjN2s2NzNKV3RHamNSOW41UmlqSVY5UGx5TFU1NXl6RW5TYVFYRXA0MDJ0WVJIY1VwYTJpTkg3UmlsMWM1UFlRYnNXU3d0RzRSWi1UaklVTl9ZenlNT3U4R0VfRFo0WHVidnJ2aGM?oc=5"
+---
+
+Farroupilha está se aproximando do reconhecimento oficial da Denominação de Origem para os moscatéis, um passo importante na identificação e proteção do produto local.
+
+*A informação é de Revista ADEGA ·. [Leia a matéria original](https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0FLQ1NJRGFkTVNRdkpfVEh4bWNucGdxNGxxTko5cHJFM0xxd3JwVnlkZEh1dWY5NGNtaFkycldobzc5MU1QbEROc210a2xWQVdlNWh2c2dFSlRVb1dFVGZvU0pMQ25Gb3I2Y2h4UzNQM3BPZ29wa052REJXSGpYVlI2bnZzbk9hcFh6SmtDZS1JWDc3c1HSAZsBQVVfeXFMUG9YQzladjFJclluRTRuX1Fadi1VVEJfOERaUTFNSXFhSnpWeU5TT2ZSUEdKSmxjN2s2NzNKV3RHamNSOW41UmlqSVY5UGx5TFU1NXl6RW5TYVFYRXA0MDJ0WVJIY1VwYTJpTkg3UmlsMWM1UFlRYnNXU3d0RzRSWi1UaklVTl9ZenlNT3U4R0VfRFo0WHVidnJ2aGM?oc=5).*
