@@ -12,7 +12,7 @@
   {{/* Tema escolhido no botão do topo (claro/escuro). Sem escolha: segue o sistema. Roda antes do CSS para não piscar. */}}
   <script>(function(){try{var m=document.cookie.match(/(?:^|; )cnb-tema=(claro|escuro)/),t=m?m[1]:null;if(!t&&!navigator.cookieEnabled){try{t=localStorage.getItem("cnb-tema")}catch(e){}}if(t==="claro"||t==="escuro")document.documentElement.setAttribute("data-tema",t)}catch(e){}})();</script>
   <title>{{ block "titulo" . }}{{ .Title }} · CNB News{{ end }}</title>
-  <meta name="description" content="{{ block "descricao" . }}{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.descricao }}{{ end }}{{ end }}">
+  <meta name="description" content="{{ block "descricao" . }}{{ with .Params.description }}{{ truncate 155 . }}{{ else }}{{ .Site.Params.descricao }}{{ end }}{{ end }}">
   <meta name="robots" content="{{ block "robots" . }}{{ .Params.robots | default "max-image-preview:large" }}{{ end }}">
   <meta name="theme-color" content="#0c0d10">
   <link rel="canonical" href="{{ block "canonical" . }}{{ .Permalink }}{{ end }}">

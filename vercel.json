@@ -58,7 +58,7 @@
           "value": "^((www|news)[.])?cnbmobile[.]com$"
         }
       ],
-      "status": 302,
+      "status": 301,
       "headers": {
         "Location": "https://cnbmobile.com.br/$1"
       }
@@ -71,7 +71,7 @@
           "value": "^(?<c>[a-z0-9-]+)[.]news[.]cnbmobile[.]com$"
         }
       ],
-      "status": 302,
+      "status": 301,
       "headers": {
         "Location": "https://cnbmobile.com.br/$c/$1"
       }
@@ -87,6 +87,13 @@
       "status": 301,
       "headers": {
         "Location": "https://cnbmobile.com.br/$1/$2"
+      }
+    },
+    {
+      "src": "/(?!api/|admin/|fotografos/api/)([a-z0-9-]+(?:/[a-z0-9-]+)*)",
+      "status": 308,
+      "headers": {
+        "Location": "/$1/"
       }
     },
     {

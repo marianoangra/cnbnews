@@ -1,4 +1,4 @@
-{{ define "titulo" }}{{ .Title }} · CNB News{{ end }}
+{{ define "titulo" }}{{ partial "titulo-curto.html" (dict "t" .Title "extra" (slice "CNB News")) }}{{ end }}
 {{/* Polícia fora do índice do Google (AdSense: conteúdo sensível, 05/12/2026) */}}
 {{ define "robots" }}{{ if eq (partial "editoria.html" .) "policia" }}noindex, follow{{ else }}{{ .Params.robots | default "max-image-preview:large" }}{{ end }}{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}

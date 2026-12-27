@@ -1,4 +1,4 @@
-{{ define "titulo" }}{{ $c := replaceRE " \\([A-Z]{2}\\)$" "" .Parent.Title }}{{ .Title }}{{ if not (in .Title $c) }} · {{ $c }}{{ end }} · CNB News{{ end }}
+{{ define "titulo" }}{{ $c := replaceRE " \\([A-Z]{2}\\)$" "" .Parent.Title }}{{ if in .Title $c }}{{ partial "titulo-curto.html" (dict "t" .Title "extra" (slice "CNB News")) }}{{ else }}{{ partial "titulo-curto.html" (dict "t" .Title "extra" (slice $c "CNB News")) }}{{ end }}{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}
 {{ define "canonical" }}https://{{ site.Params.baseDomain }}/{{ path.Base (strings.TrimSuffix "/" .Parent.RelPermalink) }}/{{ path.Base .RelPermalink }}/{{ end }}
 {{/* Nota curta (< 120 palavras) fica fora do índice do Google: ver layouts/sitemap.xml. */}}

@@ -1,0 +1,9 @@
+{{/* <title> de matéria: a manchete sempre inteira; cada complemento (cidade, editoria, marca) só entra
+     se o total couber em 65 caracteres, que é o que o Google mostra sem cortar. Uso:
+     partial "titulo-curto.html" (dict "t" .Title "extra" (slice "Lorena" "CNB News")) */}}
+{{- $t := .t -}}
+{{- range .extra -}}
+  {{- $n := printf "%s · %s" $t . -}}
+  {{- if le (strings.RuneCount $n) 65 -}}{{- $t = $n -}}{{- end -}}
+{{- end -}}
+{{- $t -}}

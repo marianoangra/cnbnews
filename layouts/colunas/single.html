@@ -1,4 +1,4 @@
-{{ define "titulo" }}{{ .Title }} · Colunas · CNB News{{ end }}
+{{ define "titulo" }}{{ partial "titulo-curto.html" (dict "t" .Title "extra" (slice "Colunas" "CNB News")) }}{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}
 {{ define "meta" }}
 {{ $img := "img/og/cnb-news.jpg" | absURL }}

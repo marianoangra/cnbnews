@@ -1,4 +1,4 @@
-{{ define "titulo" }}{{ .Title }} · Viagens · CNB News{{ end }}
+{{ define "titulo" }}{{ partial "titulo-curto.html" (dict "t" .Title "extra" (slice "Viagens" "CNB News")) }}{{ end }}
 {{ define "bodyclass" }}tem-wa{{ end }}
 {{ define "meta" }}
 {{ $f := false }}{{ with .Params.cidade }}{{ $f = partial "foto.html" (dict "p" $ "slug" . "ed" "") }}{{ end }}
