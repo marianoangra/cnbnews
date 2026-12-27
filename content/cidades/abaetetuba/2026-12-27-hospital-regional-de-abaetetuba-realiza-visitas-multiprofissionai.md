@@ -1,0 +1,11 @@
+---
+title: "Hospital Regional de Abaetetuba realiza visitas multiprofissionais para pacientes internados"
+date: 2026-12-27T05:09:40.536606-03:00
+description: "O Hospital Regional de Abaetetuba está implementando atendimento integrado com equipes multidisciplinares que realizam visitas aos pacientes internados."
+fonte: "Arena de Notícias"
+fonte_url: "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa0xhUDRldW1BNVpzMXAzcHFaVXJLRXRTTGk3UlB6MnZlWDNIQ05GSC1YRWh5czJPa0FQWXZpWW1hX2lZNTNUYXZYTkVyQ01xZVQ0NjBxbW1XQTdhRnRyeW5wMzczdktOQnFpWG9BWGU5NkpidEdjak5HelB4MHNsVGF2R1JXVmc2ei13RmdUTG10bWFmVmJPcUpXajBuaG04RG9mZGIwZ2hNMlpXSUxHb2IyUVJ0dlR3U2ZjbDZMRGh4dlJwQWZCN09yblIzQTBTQU51Vlp0TUR3c1ZXaHhSMllPVzdQdTFGck9YclNPOWJESE5ONDhYNWVsTQ?oc=5"
+---
+
+O Hospital Regional de Abaetetuba fortalece a assistência ao paciente por meio de visitas multiprofissionais durante o período em que os indivíduos estão internados.
+
+*A informação é de Arena de Notícias. [Leia a matéria original](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa0xhUDRldW1BNVpzMXAzcHFaVXJLRXRTTGk3UlB6MnZlWDNIQ05GSC1YRWh5czJPa0FQWXZpWW1hX2lZNTNUYXZYTkVyQ01xZVQ0NjBxbW1XQTdhRnRyeW5wMzczdktOQnFpWG9BWGU5NkpidEdjak5HelB4MHNsVGF2R1JXVmc2ei13RmdUTG10bWFmVmJPcUpXajBuaG04RG9mZGIwZ2hNMlpXSUxHb2IyUVJ0dlR3U2ZjbDZMRGh4dlJwQWZCN09yblIzQTBTQU51Vlp0TUR3c1ZXaHhSMllPVzdQdTFGck9YclNPOWJESE5ONDhYNWVsTQ?oc=5).*
