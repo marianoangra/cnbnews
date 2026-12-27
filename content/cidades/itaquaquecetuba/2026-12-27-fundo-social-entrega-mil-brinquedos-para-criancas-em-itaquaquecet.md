@@ -1,0 +1,11 @@
+---
+title: "Fundo Social entrega mil brinquedos para crianças em Itaquaquecetuba"
+date: 2026-12-27T18:21:37.071053-03:00
+description: "O Fundo Social de Itaquaquecetuba distribuiu mil brinquedos a crianças durante o Natal Solidário."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNkNzRG1kNHdROFJNVTV5QWlHM2VWYWhQcE9xOTN1c25uV3c3S1pVT19CWW9XYlJGdzA1YmxTX2U0QlJVdTk5eFJiNjd5V0psQS1jWjhhNDdFaU1xRk95R2ZjS1E2c0E2XzFqTGMzZk52TkFZcWZMRWlxY2p1QVlZRW84SURxeGE1UnFLNlU1d2VxZTRqOTM3M1BHaThwXzYyRm45TExPY2hGZGFqQmtSSk1PQ3Z0bUtsLU13ejBRYkVjWlVjcnFpaF9MaHg2TWpJYndNUUw2WWsyV2M0ZUFRSEZoWFZHNENhdk5iRmVqM3NYYmpDQTUwemZzdFozV1U3NUhXd2x6ajFlcG93TXdFRXBaNGdsTWpFV1FDZWp2TWtTZw?oc=5"
+---
+
+Durante o evento do Natal Solidário, o Fundo Social de Itaquaquecetuba realizou a entrega de mil brinquedos para crianças da região.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogJBVV95cUxPNkNzRG1kNHdROFJNVTV5QWlHM2VWYWhQcE9xOTN1c25uV3c3S1pVT19CWW9XYlJGdzA1YmxTX2U0QlJVdTk5eFJiNjd5V0psQS1jWjhhNDdFaU1xRk95R2ZjS1E2c0E2XzFqTGMzZk52TkFZcWZMRWlxY2p1QVlZRW84SURxeGE1UnFLNlU1d2VxZTRqOTM3M1BHaThwXzYyRm45TExPY2hGZGFqQmtSSk1PQ3Z0bUtsLU13ejBRYkVjWlVjcnFpaF9MaHg2TWpJYndNUUw2WWsyV2M0ZUFRSEZoWFZHNENhdk5iRmVqM3NYYmpDQTUwemZzdFozV1U3NUhXd2x6ajFlcG93TXdFRXBaNGdsTWpFV1FDZWp2TWtTZw?oc=5).*
