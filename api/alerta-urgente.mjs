@@ -80,7 +80,7 @@ export default async function handler(req, res) {
       return brevo('/smtp/email', {
         method: 'POST',
         body: {
-          sender: { name: 'CNB News', email: 'noticias@cnbmobile.com' },
+          sender: { name: 'CNB News', email: 'noticias@cnbmobile.com.br' },
           replyTo: { email: 'contato@rafaelmariano.com.br', name: 'Redação CNB News' },
           to: [{ email }],
           subject: `URGENTE: ${item.t}`.slice(0, 120),
