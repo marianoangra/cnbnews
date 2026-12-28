@@ -1,0 +1,14 @@
+---
+title: "Motorista de 68 anos preso às ferragens após acidente entre BYD e Audi em Colombo"
+date: 2026-12-28T02:06:32.297757-03:00
+description: "Um motorista com 68 anos ficou preso nas ferragens depois de um acidente envolvendo uma BYD e uma Audi na rodovia de Colombo."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHBxVWRhdzRhb08xRWtPYUZVaWJTb1F6TjAzV2szZzFwTXoxY2w1WWhPOWdEcjRuZjZNaEw5SU1HeWYxOVlJOXZhNFRlRk00TFlERTltRkFkTlVSSXRZNXdfR09lRDZBZko2aWFaZF9LWHFSRUhERElSc0NLSlBsVW5EcC1ma0hJeE1lMXoyT3dFY2R6UW5heHlwWVdnR0I2Y3ZTVXA4NnRjODFZbGN0cjVjbVZZQUFuT0xfLTVza19JYWZ4NzIydC1R0gHPAUFVX3lxTE1LS2UtREdsZWJPMnRYMXlIc2VBR08xRENCMXVKUTN2LWRZclN4d2ZKdWVPRkRnR1ZzY1ZXTy1RODBJSDdKa2ZxaGRFX09kNXRxSmlHa1VEb2VvdHQwT29xYjdaclpGbGxYUmFaaGZSV0dkLUEtcFhqRUFfWm1qOFpoWkxsMld5aGJHTFVTZUs3SUE2TlQ2M2tCQkQ1T1FKdmF1dHdjV0lRcU1GczRVVVpRX0J4SEdsLVJYMXlDeTFRZENtcmdTbWVMR1RYU1p4UQ?oc=5"
+foto_banco: "/fotos/colombo/colombo-07.jpg"
+---
+
+Um homem de 68 anos permanece preso às ferragens após colisão entre um veículo da marca BYD e um Audi em local da rodovia de Colombo.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHBxVWRhdzRhb08xRWtPYUZVaWJTb1F6TjAzV2szZzFwTXoxY2w1WWhPOWdEcjRuZjZNaEw5SU1HeWYxOVlJOXZhNFRlRk00TFlERTltRkFkTlVSSXRZNXdfR09lRDZBZko2aWFaZF9LWHFSRUhERElSc0NLSlBsVW5EcC1ma0hJeE1lMXoyT3dFY2R6UW5heHlwWVdnR0I2Y3ZTVXA4NnRjODFZbGN0cjVjbVZZQUFuT0xfLTVza19JYWZ4NzIydC1R0gHPAUFVX3lxTE1LS2UtREdsZWJPMnRYMXlIc2VBR08xRENCMXVKUTN2LWRZclN4d2ZKdWVPRkRnR1ZzY1ZXTy1RODBJSDdKa2ZxaGRFX09kNXRxSmlHa1VEb2VvdHQwT29xYjdaclpGbGxYUmFaaGZSV0dkLUEtcFhqRUFfWm1qOFpoWkxsMld5aGJHTFVTZUs3SUE2TlQ2M2tCQkQ1T1FKdmF1dHdjV0lRcU1GczRVVVpRX0J4SEdsLVJYMXlDeTFRZENtcmdTbWVMR1RYU1p4UQ?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
