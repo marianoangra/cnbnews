@@ -1,0 +1,11 @@
+---
+title: "Previsão do tempo em Aparecida de Goiânia hoje: clima desta segunda-feira"
+date: 2026-12-28T16:24:25.445741-03:00
+description: "Aprenda como será o clima na cidade de Aparecida de Goiânia durante a segunda-feira atual."
+fonte: "Terra"
+fonte_url: "https://news.google.com/rss/articles/CBMilgJBVV95cUxNX3ZOeWVXUlFFUGVRTHJvSGJwblVoWjM4OEpUMWZ5RW82MEhXOWprdkQyN01NUjAyUFlqNVdVRmoyclVrUU9YZE16Wm44amJsTXlGRWFSWEU2bzdVYUg2QUs3R3g0OWdicEZmS0JCREphLWFiWWtIMUt3OXBCMlJsRFFza3VXdkoxWmRFM240TUZ5M3lrMktLdFdJanRrbWRRUndpVVVNVXlCcmFuSGdjbGtJVFo1VThEcGs5YmF3dmJ6a2hTeC04cEdwRjBJRWdXT3dGQVFmUHdCbEJ2aHBRWV9iTFM0MENxOENMczR5Y0M3cm8wUmFoMTFVb0VtSXo1Z3RvdUw1QVF4bkhFNWRTRjVNREtxZw?oc=5"
+---
+
+O jornalista informa que há uma previsão do tempo para Aparecida de Goiânia hoje, detalhando as condições climáticas esperadas nesta segunda-feira.
+
+*A informação é de Terra. [Leia a matéria original](https://news.google.com/rss/articles/CBMilgJBVV95cUxNX3ZOeWVXUlFFUGVRTHJvSGJwblVoWjM4OEpUMWZ5RW82MEhXOWprdkQyN01NUjAyUFlqNVdVRmoyclVrUU9YZE16Wm44amJsTXlGRWFSWEU2bzdVYUg2QUs3R3g0OWdicEZmS0JCREphLWFiWWtIMUt3OXBCMlJsRFFza3VXdkoxWmRFM240TUZ5M3lrMktLdFdJanRrbWRRUndpVVVNVXlCcmFuSGdjbGtJVFo1VThEcGs5YmF3dmJ6a2hTeC04cEdwRjBJRWdXT3dGQVFmUHdCbEJ2aHBRWV9iTFM0MENxOENMczR5Y0M3cm8wUmFoMTFVb0VtSXo1Z3RvdUw1QVF4bkhFNWRTRjVNREtxZw?oc=5).*
