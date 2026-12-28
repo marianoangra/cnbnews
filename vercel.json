@@ -1,5 +1,6 @@
 {
   "framework": "hugo",
+  "ignoreCommand": "bash scripts/vercel-publicar.sh",
   "buildCommand": "if [ \"$VERCEL_ENV\" = \"preview\" ]; then hugo --minify -b \"https://$VERCEL_URL/\"; else hugo --minify; fi",
   "outputDirectory": "public",
   "routes": [
