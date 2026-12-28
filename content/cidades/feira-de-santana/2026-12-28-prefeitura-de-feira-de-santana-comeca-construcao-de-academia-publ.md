@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Feira de Santana começa construção de academia pública de musculação na Avenida Noide Cerqueira"
+date: 2026-12-28T18:24:24.451598-03:00
+description: "A prefeitura iniciou a obra de construir uma academia de musculação localizada na Avenida Noide Cerqueira."
+fonte: "PMFS - Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPZ3gwSkZjVU82UndscmVBWmdCcko3UG5uSkpKbUJIOEU3LXUwWnhGYUlhVzlLSTVEdVVKQzhwUEllSVpWR3BtYWo1T2xjcTBKN19pYWU1elA2R1IySXFRLV9QSlMzaXdOS1c4Nk04OERCbkMzRUV5Sy1EakJGZnhOT3BHZjEtVHV1UW5TaHlqQlM0SmJOUG56Sy1uLWV0cFVJM0lubFJQM1BvUW9Sd2VXZjlLbHFUSk5zQVhOcnlaX3NOSEhMRVFFTnhQejdCSzFHbFRNck9rYTVRUjYxdEJJdVdSWklCRW9XSXlzQzFDcTNMUlBrMVMtWnRHVGdIUUJfQ1h5V2hFRlpyLVhWclY5ZjAtcVJydjR2cWk4RkliSjViZW1malpkWk10LTZEbS0wT0hDZUYyRU9iOElCODZZTkhKcVRGVHNWVGxwN3UwU1pCSmdOd3dla2Y2WWtiQQ?oc=5"
+---
+
+A Prefeitura Municipal de Feira de Santana começou a construção de uma academia pública para musculação situada na Avenida Noide Cerqueira.
+
+*A informação é de PMFS - Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPZ3gwSkZjVU82UndscmVBWmdCcko3UG5uSkpKbUJIOEU3LXUwWnhGYUlhVzlLSTVEdVVKQzhwUEllSVpWR3BtYWo1T2xjcTBKN19pYWU1elA2R1IySXFRLV9QSlMzaXdOS1c4Nk04OERCbkMzRUV5Sy1EakJGZnhOT3BHZjEtVHV1UW5TaHlqQlM0SmJOUG56Sy1uLWV0cFVJM0lubFJQM1BvUW9Sd2VXZjlLbHFUSk5zQVhOcnlaX3NOSEhMRVFFTnhQejdCSzFHbFRNck9rYTVRUjYxdEJJdVdSWklCRW9XSXlzQzFDcTNMUlBrMVMtWnRHVGdIUUJfQ1h5V2hFRlpyLVhWclY5ZjAtcVJydjR2cWk4RkliSjViZW1malpkWk10LTZEbS0wT0hDZUYyRU9iOElCODZZTkhKcVRGVHNWVGxwN3UwU1pCSmdOd3dla2Y2WWtiQQ?oc=5).*
