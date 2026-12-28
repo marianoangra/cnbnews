@@ -1,0 +1,11 @@
+---
+title: "Concurso Prefeitura de Teixeira de Freitas BA abre edital com 62 vagas imediatas"
+date: 2026-12-28T06:13:41.077352-03:00
+description: "A prefeitura de Teixeira de Freitas publicou um concurso que oferece 62 vagas para candidaturas imediatas."
+fonte: "Estratégia Concursos"
+fonte_url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTFjR3lKcWZSMno2bmh2LTBNYXJTMDdlZzJkVk5DcHIyVHp1THVtWnRiVXNUbEFiVzU0cElvdHBvTEVMYkliZUoxUFZ4VmlfS1BsdVJrbm5TMXFNYWdjTkJYckhkbzNLVk1EV1dRN0kwTmFzalEwbjR6cGhJanpiZktaVmM3R1HSAYwBQVVfeXFMTmVwVFFROHVhOE5YMXd0dUZ4OXd4X0MwM1IzTGpZclhMR2RtOVhMb25oWTVfV0lad3JMa243MGdpRm9ZZkNuTEZyTTM5V0k5UzZiS25IWmtvOGh1Z0t5ekh4dDMweTFHUk1nZmdabG56bVVPWEF5MkJtVVdhZFMxS2M1bDJNWHlmV3hLeGQ?oc=5"
+---
+
+O município de Teixeira de Freitas lançou um edital de concursos públicos com a oferta de 62 vagas disponíveis para inscrições imediatas.
+
+*A informação é de Estratégia Concursos. [Leia a matéria original](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTFjR3lKcWZSMno2bmh2LTBNYXJTMDdlZzJkVk5DcHIyVHp1THVtWnRiVXNUbEFiVzU0cElvdHBvTEVMYkliZUoxUFZ4VmlfS1BsdVJrbm5TMXFNYWdjTkJYckhkbzNLVk1EV1dRN0kwTmFzalEwbjR6cGhJanpiZktaVmM3R1HSAYwBQVVfeXFMTmVwVFFROHVhOE5YMXd0dUZ4OXd4X0MwM1IzTGpZclhMR2RtOVhMb25oWTVfV0lad3JMa243MGdpRm9ZZkNuTEZyTTM5V0k5UzZiS25IWmtvOGh1Z0t5ekh4dDMweTFHUk1nZmdabG56bVVPWEF5MkJtVVdhZFMxS2M1bDJNWHlmV3hLeGQ?oc=5).*

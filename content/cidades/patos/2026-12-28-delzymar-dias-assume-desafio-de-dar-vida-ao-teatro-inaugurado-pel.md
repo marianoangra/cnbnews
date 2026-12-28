@@ -1,0 +1,11 @@
+---
+title: "Delzymar Dias assume desafio de dar vida ao teatro inaugurado pela Prefeitura de Patos"
+date: 2026-12-28T05:08:48.200188-03:00
+description: "O responsável pelo teatro que a Prefeitura de Patos inaugurou sem entregar às pessoas deve iniciar as atividades, mas não foi divulgada data para início."
+fonte: "Polêmica Patos"
+fonte_url: "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZjJRclZRQ3NtS0NlX1lFdEt0c1hkbDE1T0tNTWhXZDktZU1VVjAxT3JPdnBhdFVMVFg0Qmw3czlacnl4UkUxZ1J4QWdiWWhSaGZKY0FEeVkxSDZ2UVFyOWpHYUsxUXExejJMdW5UMDk2SFVad25rRWVlWElkRm1wRHhpN1RBQWh2QkNTZExJdVNjTkRINm1uU2Z1WG1KaXc1YWZ4cTJvMV9fbk52bV9Gb2ZJMzF2Qm1uSy1Ya0NXMHI4bXpsMm1YQ3pqdU9zZzBOU25STWU5SGlweHladjBNSElyOWtqakF5QXB3alp2eFlOclZieTdlUG51RVpGSzUwMDdvWWM1NFNscU0zbGNrSGJEd1JLWWp5R3dxTXNMUW5pZGt5VVVGOWdNby1WRHNQTExhOFVmTy1SZ2VPOHNz?oc=5"
+---
+
+Delzymar Dias assumiu o desafio de dar vida ao teatro que a Prefeitura de Patos inaugurou, porém não houve divulgação da data para iniciativa das atividades.
+
+*A informação é de Polêmica Patos. [Leia a matéria original](https://news.google.com/rss/articles/CBMivwJBVV95cUxPZjJRclZRQ3NtS0NlX1lFdEt0c1hkbDE1T0tNTWhXZDktZU1VVjAxT3JPdnBhdFVMVFg0Qmw3czlacnl4UkUxZ1J4QWdiWWhSaGZKY0FEeVkxSDZ2UVFyOWpHYUsxUXExejJMdW5UMDk2SFVad25rRWVlWElkRm1wRHhpN1RBQWh2QkNTZExJdVNjTkRINm1uU2Z1WG1KaXc1YWZ4cTJvMV9fbk52bV9Gb2ZJMzF2Qm1uSy1Ya0NXMHI4bXpsMm1YQ3pqdU9zZzBOU25STWU5SGlweHladjBNSElyOWtqakF5QXB3alp2eFlOclZieTdlUG51RVpGSzUwMDdvWWM1NFNscU0zbGNrSGJEd1JLWWp5R3dxTXNMUW5pZGt5VVVGOWdNby1WRHNQTExhOFVmTy1SZ2VPOHNz?oc=5).*
