@@ -1,0 +1,11 @@
+---
+title: "Farmácia de retaguarda Pinhais atende hoje, amanhã e quarta-feira na USF Tarumã"
+date: 2026-12-28T12:50:05.977100-03:00
+description: "A farmácia de retaguarda em Pinhais mantém funcionamento nos dias de hoje, amanhã e quarta-feira no postos da USF Tarumã."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFRRcTM3c1BOcXFTd3ZYZmUtNGwtNmY4OGVvZXFubTB2QkMxNXFxeVZkc185QjBWbUNDWVZYc0VualJVOTdHUEpQRUtwcG0wS28ySkkwRnY5ZTAweHdET2NaOWN6a3RZYzNVM0VoUTBIZ0w2ZjJPQ2ZaMzZJX0o5Z3NHMmc2cUNHS3pIb25BS3lfMkF5Z0lnSHZmT1ZvRHlnUjJDeWh4RkpvZkQ0QmI1VFNUSTDSAboBQVVfeXFMTUZKc2ZLLUk3Ym1wc1UyRlprcGQ3MzRJRC1LMmFleWtRV3RTRm40VWs3dnhSTkxyZmxORjEzQ2t3allPcmUxR2c2NHFWV2RTeUVUbVFCMWlGNFNnNDlkX1Q1QnZORmVLdDFQSUxKUXJITXFvRGVjRXQ4eTVFVzJzaEtfWmsxNDMxOTM2S1NuMUFOWk5KWE1nY1ZwelBSbnQ1QkR6RUFIYUZ1bXFqXzgyLUhZZnA5Wmt0RDRR?oc=5"
+---
+
+A farmácia de retaguarda localizada em Pinhais está aberta para atendimento nos dias de hoje, amanhã e quarta-feira na unidade de saúde Tarumã.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFRRcTM3c1BOcXFTd3ZYZmUtNGwtNmY4OGVvZXFubTB2QkMxNXFxeVZkc185QjBWbUNDWVZYc0VualJVOTdHUEpQRUtwcG0wS28ySkkwRnY5ZTAweHdET2NaOWN6a3RZYzNVM0VoUTBIZ0w2ZjJPQ2ZaMzZJX0o5Z3NHMmc2cUNHS3pIb25BS3lfMkF5Z0lnSHZmT1ZvRHlnUjJDeWh4RkpvZkQ0QmI1VFNUSTDSAboBQVVfeXFMTUZKc2ZLLUk3Ym1wc1UyRlprcGQ3MzRJRC1LMmFleWtRV3RTRm40VWs3dnhSTkxyZmxORjEzQ2t3allPcmUxR2c2NHFWV2RTeUVUbVFCMWlGNFNnNDlkX1Q1QnZORmVLdDFQSUxKUXJITXFvRGVjRXQ4eTVFVzJzaEtfWmsxNDMxOTM2S1NuMUFOWk5KWE1nY1ZwelBSbnQ1QkR6RUFIYUZ1bXFqXzgyLUhZZnA5Wmt0RDRR?oc=5).*
