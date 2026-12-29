@@ -1,0 +1,11 @@
+---
+title: "Colombo celebra Natal Mágico entre os maiores eventos regionais"
+date: 2026-12-28T20:48:04.194461-03:00
+description: "O evento de Colombo foi destacado como um dos principais natalinos da Região Metropolitana em sua edição mais recente."
+fonte: "Prefeitura Municipal de Colombo (PR)"
+fonte_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWFlQS3F6NndxZzFWN0FlT0NHTm9OQWM1Q0RwNkVka0M4RzdJOEVJVUt2N05VdjdnVjBMaGFQS19EUXBZdWMzNTctUDAyLUpESmg5X2N0M2Y3eHo0NjlvbTFLdGN1NGFPY3A1VVVHSV9LUlhBVnNTWjN3di1YVEgtNDB4LTE3Vk1zZUNfUzBoNDhqekdCLXNMQ25IZVRBXzREZU83X3dGaW5UemdCRHk0eXhmb9IBuAFBVV95cUxNNmZXbFducHdJa1B1RXkwY0c1Z0M4VHB1Q0ZpUGtNNWJzbjhVSHMxZXZIVDlvVVYzNmtNVWVDSVdFdkV5cUViZ2RrakhmTjVULWpmMl8tb0tTUjRSZXRDbnEwaTlOVHlDbHZwRFFYbUhWZ0JobmFicnBQbzBKdjZmanoxSXpyU3h0dmg5cjRKbDNlQk5KYkRIQkNWbVlWRWxLV2REMk1LV3FPUkV6OWpKdmNGaUFsS3ho?oc=5"
+---
+
+A cidade de Colombo realizou um Natal Mágico que se destacou entre os maiores eventos festivos da região metropolitana, conquistando destaque por seu porte e atratividade durante a temporada natalina.
+
+*A informação é de Prefeitura Municipal de Colombo (PR). [Leia a matéria original](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWFlQS3F6NndxZzFWN0FlT0NHTm9OQWM1Q0RwNkVka0M4RzdJOEVJVUt2N05VdjdnVjBMaGFQS19EUXBZdWMzNTctUDAyLUpESmg5X2N0M2Y3eHo0NjlvbTFLdGN1NGFPY3A1VVVHSV9LUlhBVnNTWjN3di1YVEgtNDB4LTE3Vk1zZUNfUzBoNDhqekdCLXNMQ25IZVRBXzREZU83X3dGaW5UemdCRHk0eXhmb9IBuAFBVV95cUxNNmZXbFducHdJa1B1RXkwY0c1Z0M4VHB1Q0ZpUGtNNWJzbjhVSHMxZXZIVDlvVVYzNmtNVWVDSVdFdkV5cUViZ2RrakhmTjVULWpmMl8tb0tTUjRSZXRDbnEwaTlOVHlDbHZwRFFYbUhWZ0JobmFicnBQbzBKdjZmanoxSXpyU3h0dmg5cjRKbDNlQk5KYkRIQkNWbVlWRWxLV2REMk1LV3FPUkV6OWpKdmNGaUFsS3ho?oc=5).*
