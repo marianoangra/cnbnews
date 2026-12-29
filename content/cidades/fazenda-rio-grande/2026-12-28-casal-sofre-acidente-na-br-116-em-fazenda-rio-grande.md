@@ -1,0 +1,12 @@
+---
+title: "Casal sofre acidente na BR-116 em Fazenda Rio Grande"
+date: 2026-12-28T21:53:22.989723-03:00
+description: "Um casal teve susto ao perder o controle de seu carro que bateu contra uma mureta e capotou na rodovia BR-116, localidade de Fazenda Rio Grande."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU9sTzg2WEpuOFFMRVJWUkZhRllxS3BOaWNPNTZXZDRXcE5KS3B0enZ1S3ZKOVJRWnFHdFNpenJwVVpaRXhlcU5IUnBJZDVUNzNNM0MyVHkzakl2UDVvZHU4Ym5tTElDbFpLXzdZdzUxQ0ZKSDdXQ1dGNDVSNVFwczc1ZGdjU0dYX1ZxTmpBZTNvR2p3YnlOYlFISHdIbk9XaXRFTVVYd01idkdIdDlxRFRPbjZkMzJLTmFMX0RzcTVCQdIBxwFBVV95cUxPS1NBck15U3FNWll1dTJEOEFTRjdiLTFtSmkzaVdyZjNpT2Z3VjBQM1NGVGdQeVNzQUpPS1k0R0IyUHNZOG5vc0ZycnlGOTV1cWlLa1daQUF2VUxRcmExNjZJU0V1cHFRYXdNMjZrcnVuaWRYNHNZVGdfWUFfMVpHa3ZwQ29iNUlJSlowWGFoM0hqMlJ1OUJvUnJ6WmV2VEhWblNzYlZKQ1NsbzB1aEQtNmYxR25oYklhQmhMRmhLV2VMSDhoR0dR?oc=5"
+foto_banco: "/fotos/fazenda-rio-grande/fazenda-rio-grande-09.jpg"
+---
+
+Em Fazenda Rio Grande (PR), um casal passou por susto quando seu veículo perdeu o controle, colidindo com uma mureta e capotando na via da BR-116.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU9sTzg2WEpuOFFMRVJWUkZhRllxS3BOaWNPNTZXZDRXcE5KS3B0enZ1S3ZKOVJRWnFHdFNpenJwVVpaRXhlcU5IUnBJZDVUNzNNM0MyVHkzakl2UDVvZHU4Ym5tTElDbFpLXzdZdzUxQ0ZKSDdXQ1dGNDVSNVFwczc1ZGdjU0dYX1ZxTmpBZTNvR2p3YnlOYlFISHdIbk9XaXRFTVVYd01idkdIdDlxRFRPbjZkMzJLTmFMX0RzcTVCQdIBxwFBVV95cUxPS1NBck15U3FNWll1dTJEOEFTRjdiLTFtSmkzaVdyZjNpT2Z3VjBQM1NGVGdQeVNzQUpPS1k0R0IyUHNZOG5vc0ZycnlGOTV1cWlLa1daQUF2VUxRcmExNjZJU0V1cHFRYXdNMjZrcnVuaWRYNHNZVGdfWUFfMVpHa3ZwQ29iNUlJSlowWGFoM0hqMlJ1OUJvUnJ6WmV2VEhWblNzYlZKQ1NsbzB1aEQtNmYxR25oYklhQmhMRmhLV2VMSDhoR0dR?oc=5).*

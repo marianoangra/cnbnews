@@ -1,0 +1,11 @@
+---
+title: "Motociclista morre após colisão violenta entre moto e BYD na Rodovia do Xisto em Araucária"
+date: 2026-12-28T22:12:31.935744-03:00
+description: "Um motociclista faleceu no local após uma batida intensa com um veículo BYD na rodovia do Xisto, em Araucária."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5"
+---
+
+Em Araucária (PR), um motociclista perdeu a vida imediatamente após colidir violentamente com um carro BYD na Rodovia do Xisto.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5).*
