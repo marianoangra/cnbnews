@@ -1,0 +1,11 @@
+---
+title: "Mulher morta por facadas em Santa Luzia"
+date: 2026-12-28T21:55:29.668852-03:00
+description: "Uma mulher foi assassinada com facadas pelo ex-companheiro na região de Santa Luzia."
+fonte: "Imirante.com"
+fonte_url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUtFMnRsVjRUOTQtX0oxOGRLQzZleXR6WUp1dTRKRERhRzBqMEJkSjdoNk9JQ0lwcEQ2MVRjb1Nqck1NalJfTUdsVHRUMG1oV043ODBOYzMtUUdGdkJFaElhM21ia3c2TkotZEQyV0E3OUdfSmhnUnoxbTBCbG5iejg2QjdqRG5EMkJKM2syc050cnhqMm1jVzY3NzQtLThkQmfSAacBQVVfeXFMTzhicDg3bmphR2hFOWVqVllpYWNXUVVJQ3hSTkRuQ2tlNDB2QVJRb3IxOWN2czBpSFVJRmhCVFhpZTM2WW9OSXI3SThzTzF4ZUNtZ0hvcldxTWhYRHJ1RXFQNXYyUl95WHdWY0N6MVc5c3owVXpkb2gwU0h6aUV3RmJpZTZIOTMwbGdkWlZtMkw3NzJ3dnVnMkVLdkxMbHpibWQtaEpyTzg?oc=5"
+---
+
+Em Santa Luzia, um caso de violência doméstica resultou na morte de uma mulher que foi atingida por facadas no corpo pelo seu ex-companheiro.
+
+*A informação é de Imirante.com. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUtFMnRsVjRUOTQtX0oxOGRLQzZleXR6WUp1dTRKRERhRzBqMEJkSjdoNk9JQ0lwcEQ2MVRjb1Nqck1NalJfTUdsVHRUMG1oV043ODBOYzMtUUdGdkJFaElhM21ia3c2TkotZEQyV0E3OUdfSmhnUnoxbTBCbG5iejg2QjdqRG5EMkJKM2syc050cnhqMm1jVzY3NzQtLThkQmfSAacBQVVfeXFMTzhicDg3bmphR2hFOWVqVllpYWNXUVVJQ3hSTkRuQ2tlNDB2QVJRb3IxOWN2czBpSFVJRmhCVFhpZTM2WW9OSXI3SThzTzF4ZUNtZ0hvcldxTWhYRHJ1RXFQNXYyUl95WHdWY0N6MVc5c3owVXpkb2gwU0h6aUV3RmJpZTZIOTMwbGdkWlZtMkw3NzJ3dnVnMkVLdkxMbHpibWQtaEpyTzg?oc=5).*
