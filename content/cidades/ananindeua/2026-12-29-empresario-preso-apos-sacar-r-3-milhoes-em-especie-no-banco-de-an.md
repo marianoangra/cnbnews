@@ -1,0 +1,13 @@
+---
+title: "Empresário preso após sacar R$3 milhões em espécie no banco de Ananindeua"
+date: 2026-12-29T18:50:41.226948-03:00
+description: "Um empresário foi detido por sacar mais de três milhão de reais em espécie em um banco local na cidade de Ananindeua."
+fonte: "DOL"
+fonte_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMnpsaktMNE80OW16bVkwWU5ONE1ZWmxOTTA5Ty1MdDFsOXdJclFKcEtvUjJtZnpDNm1iVTUtS0tMWmx2TmJhZUx4eXJvaUFBNE5lOUhVa25wSG5wVzQ2eWZwSFhTaDV4M0lkN1N0X3c1bmh5bE5OeVE1dE5vbkRQMlBZNG9hQWZWZk1UYmRuUjhteDctbUpTZzlpNWhKSXVwQW1sendqWmZQcjVhc0xfaC12WE9JM0VoR2t6Z0pB0gHGAUFVX3lxTE9TTFU5VlFsZ21IZmtqZ1d1NDFLU0xCazlSLUE5T01xTVBiZzFKdDljdFNINkdreE1IU3ZJQ0VrbmFGdzVtVDNwNDhQdFlYSHhpcjAwRjNVdDF6aUVOUVE5RFVvWEVCbnhxMU9NUHhwXzRfblZvbS1BWlVLam5fZ2hCM2xsRVNYdHFuVlRGejVJRmtOdXpKanRvX3BxcVNXamNwODBFajVtdElfVl8wd1k0ZF9nWW5TMnpvSV9QOVp3emswZk81QQ?oc=5"
+---
+
+Em Ananindeua, PA, um empresário foi preso após realizar o saque de mais de R$3 milhões em dinheiro em uma instituição bancária da região.
+
+*A informação é de DOL. [Leia a matéria original](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMnpsaktMNE80OW16bVkwWU5ONE1ZWmxOTTA5Ty1MdDFsOXdJclFKcEtvUjJtZnpDNm1iVTUtS0tMWmx2TmJhZUx4eXJvaUFBNE5lOUhVa25wSG5wVzQ2eWZwSFhTaDV4M0lkN1N0X3c1bmh5bE5OeVE1dE5vbkRQMlBZNG9hQWZWZk1UYmRuUjhteDctbUpTZzlpNWhKSXVwQW1sendqWmZQcjVhc0xfaC12WE9JM0VoR2t6Z0pB0gHGAUFVX3lxTE9TTFU5VlFsZ21IZmtqZ1d1NDFLU0xCazlSLUE5T01xTVBiZzFKdDljdFNINkdreE1IU3ZJQ0VrbmFGdzVtVDNwNDhQdFlYSHhpcjAwRjNVdDF6aUVOUVE5RFVvWEVCbnhxMU9NUHhwXzRfblZvbS1BWlVLam5fZ2hCM2xsRVNYdHFuVlRGejVJRmtOdXpKanRvX3BxcVNXamNwODBFajVtdElfVl8wd1k0ZF9nWW5TMnpvSV9QOVp3emswZk81QQ?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
