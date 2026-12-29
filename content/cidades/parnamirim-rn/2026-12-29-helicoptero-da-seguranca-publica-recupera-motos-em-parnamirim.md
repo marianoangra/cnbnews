@@ -1,0 +1,11 @@
+---
+title: "Helicóptero da Segurança Pública recupera motos em Parnamirim"
+date: 2026-12-29T06:39:42.068101-03:00
+description: "A operação envolveu a recuperação de motos com auxílio de helicóptero da Segurança Pública em Parnamirim."
+fonte: "Ponta Negra News"
+fonte_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY29CSnVleWsxbVFaSjRXX20xQkdZTHpKdUtUWHVXVmtmSUt6VkFUNG1QOHVWQTJ1MFpWaHVjQXNjT2p2bWFNQUlRZHlhNE95TDZjRlpRNEt6c01ULWpUUnUwOW5MaFJEcS12cGdfMkRhem55V1FuSnE3UGx4OUJfNld1c2dHQ0lSRHFCT0Y2ONIBlAFBVV95cUxNYTlnTmlsR2YxSE45VGhXVUdYQmx2VVItUFJZNjB2ekxuN0hCbVR2Nm1QbHJsRktfc3QxWWM2SUduZ3k1ZG5PWjN6TmNyM1RmR0Q4N2U3ODk1aTZUMW9qa2pjc1RkclJNNzVZSWx1cEdhVFByVDRFUEQtcG5XcjJJR2NTUzBkV29NVHlVMVpCSzNYRUM5?oc=5"
+---
+
+Em Parnamirim, equipes da Segurança Pública utilizaram um helicóptero para recuperar motos durante uma operação específica.
+
+*A informação é de Ponta Negra News. [Leia a matéria original](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY29CSnVleWsxbVFaSjRXX20xQkdZTHpKdUtUWHVXVmtmSUt6VkFUNG1QOHVWQTJ1MFpWaHVjQXNjT2p2bWFNQUlRZHlhNE95TDZjRlpRNEt6c01ULWpUUnUwOW5MaFJEcS12cGdfMkRhem55V1FuSnE3UGx4OUJfNld1c2dHQ0lSRHFCT0Y2ONIBlAFBVV95cUxNYTlnTmlsR2YxSE45VGhXVUdYQmx2VVItUFJZNjB2ekxuN0hCbVR2Nm1QbHJsRktfc3QxWWM2SUduZ3k1ZG5PWjN6TmNyM1RmR0Q4N2U3ODk1aTZUMW9qa2pjc1RkclJNNzVZSWx1cEdhVFByVDRFUEQtcG5XcjJJR2NTUzBkV29NVHlVMVpCSzNYRUM5?oc=5).*
