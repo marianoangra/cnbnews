@@ -1,0 +1,13 @@
+---
+title: "Mulher de 54 anos morre após suspeita de infecção por bactéria em restaurante cearense"
+date: 2026-12-30T07:01:58.995785-03:00
+description: "Uma mulher com 54 anos faleceu após ser suspeita de ter adquirido uma infecção bacteriana durante um jantar em estabelecimento local do Ceará."
+fonte: "Mais FM Iguatu"
+fonte_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN2ZDa3Ria0Qxai1jdWp4dE8yTkhaMVlRdW9DbVg1X2NpRUtsMXk0ZWZONXlFSE82dXY5SzFFRkZQNHc1WnctRXRsWmpuTS01X0xnZFRzdVFlYngyMWVscDVwX0s4bENoUVQ0azk5TkRoTUtPRkNDcmlFaHotWkwyUDVfeWVEUFBpODRUaHhodzFxN28wbWx6blJkSkVBd2R1RkgwS1U0LTZxYmlJSTlzYWl6bHZHbjlxSWFtd3VnRmLSAcABQVVfeXFMTTdmQ2t0YmtEMWotY3VqeHRPMk5IWjFZUXVvQ21YNV9jaUVLbDF5NGVmTjV5RUhPNnV2OUsxRUZGUDR3NVp3LUV0bFpqbk0tNV9MZ2RUc3VRZWJ4MjFlbHA1cF9LOGxDaFFUNGs5OU5EaE1LT0ZDQ3JpRWh6LVpMMlA1X3llRFBQaTg0VGh4aHcxcTdvMG1sem5SZEpFQXdkdUZIMEtVNC02cWJpSUk5c2Fpemx2R245cUlhbXd1Z0Zi?oc=5"
+---
+
+Em Iguatu, no Ceará, uma mulher de 54 anos perdeu a vida após apresentar sinais de infecção por bactéria que foi associada a um jantar realizado em restaurante da região.
+
+*A informação é de Mais FM Iguatu. [Leia a matéria original](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN2ZDa3Ria0Qxai1jdWp4dE8yTkhaMVlRdW9DbVg1X2NpRUtsMXk0ZWZONXlFSE82dXY5SzFFRkZQNHc1WnctRXRsWmpuTS01X0xnZFRzdVFlYngyMWVscDVwX0s4bENoUVQ0azk5TkRoTUtPRkNDcmlFaHotWkwyUDVfeWVEUFBpODRUaHhodzFxN28wbWx6blJkSkVBd2R1RkgwS1U0LTZxYmlJSTlzYWl6bHZHbjlxSWFtd3VnRmLSAcABQVVfeXFMTTdmQ2t0YmtEMWotY3VqeHRPMk5IWjFZUXVvQ21YNV9jaUVLbDF5NGVmTjV5RUhPNnV2OUsxRUZGUDR3NVp3LUV0bFpqbk0tNV9MZ2RUc3VRZWJ4MjFlbHA1cF9LOGxDaFFUNGs5OU5EaE1LT0ZDQ3JpRWh6LVpMMlA1X3llRFBQaTg0VGh4aHcxcTdvMG1sem5SZEpFQXdkdUZIMEtVNC02cWJpSUk5c2Fpemx2R245cUlhbXd1Z0Zi?oc=5).*
+
+*A reportagem procurou a defesa/assessoria do(s) citado(s) e o espaço permanece aberto para manifestação e devida atualização desta matéria.*
