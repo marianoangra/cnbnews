@@ -1,0 +1,11 @@
+---
+title: "Nova Iguaçu empenha R$ 11 milhões para pagar kits escolares de 2026"
+date: 2026-12-30T02:10:54.479962-03:00
+description: "A prefeitura de Nova Iguaçu destinou mais de R$ 11 milhões para cobrir os custos dos kits escolares utilizados pelos alunos da rede municipal durante o ano letivo de 2026."
+fonte: "Elizeu Pires"
+fonte_url: "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPUUdKanNrTXhQRkNVRlFZWG56eWw5YmJ6RWJ5em1wYlFYWWVHQnVQQmZYMDk2SGdpOEctaXdnaWdRLWlyYWN2aERQQUQtQjN5YnVpYXJTOVR6QkgwMFhtOXlpcDBuUlRza1NraVNyQkRKRW12WUdoSkpRYzU5Vjg4ckhkdEM4a1NCZjZjUnV1YXZQMm92RVNPeV96SW44YVFvaHVnU2xGX1IyYU5DeDRxZS03UFhlV2Q3aXRFOTM3Y3c2V01oSVdWb1MxeEJpaTAxOVhuYlFkcnpwcWJsZmNiWDRqSGtOOWRMc2d1Um1kMS1tbGp6THFpVVNLWE90bnRBNUhrMkhsXzJ0bmx1ZVFiT1pianVuWmNFb3VpZU5aNVJsUVNkM1Q0NTVVWEJaQTYtUXNPbklpb0tZSHVBWWZNR1ZYb21Mang4ajhnUVFmR0I2VmxB?oc=5"
+---
+
+A Prefeitura Municipal de Nova Iguaçu realizou o empenho de mais de R$ 11 milhões referente aos kits escolares que os estudantes da rede municipal utilizaram ao longo do ano letivo de 2026.
+
+*A informação é de Elizeu Pires. [Leia a matéria original](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPUUdKanNrTXhQRkNVRlFZWG56eWw5YmJ6RWJ5em1wYlFYWWVHQnVQQmZYMDk2SGdpOEctaXdnaWdRLWlyYWN2aERQQUQtQjN5YnVpYXJTOVR6QkgwMFhtOXlpcDBuUlRza1NraVNyQkRKRW12WUdoSkpRYzU5Vjg4ckhkdEM4a1NCZjZjUnV1YXZQMm92RVNPeV96SW44YVFvaHVnU2xGX1IyYU5DeDRxZS03UFhlV2Q3aXRFOTM3Y3c2V01oSVdWb1MxeEJpaTAxOVhuYlFkcnpwcWJsZmNiWDRqSGtOOWRMc2d1Um1kMS1tbGp6THFpVVNLWE90bnRBNUhrMkhsXzJ0bmx1ZVFiT1pianVuWmNFb3VpZU5aNVJsUVNkM1Q0NTVVWEJaQTYtUXNPbklpb0tZSHVBWWZNR1ZYb21Mang4ajhnUVFmR0I2VmxB?oc=5).*
