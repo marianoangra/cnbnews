@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Itaúna manifesta solidariedade após morte do goleiro Diógenes"
+date: 2026-12-30T15:15:01.324975-03:00
+description: "A prefeitura de Itaúna expressou solidariedade com a esposa do goleiro Diógenes após sua morte."
+fonte: "Rádio Itatiaia"
+fonte_url: "https://news.google.com/rss/articles/CBMiigJBVV95cUxOczZFWHY3OEVSUG5JUjNjU2tCZVUzQWo1S2RYVWhadTVmaF90YzZKeGlrLVJibFdoeHhjMnFZdG9HQjJKb1pHWVdVQjlIUmczOWtpQkwxU0lKSjN5a2UteVhBLXBseGZUdWNLSTg4dGhtcXVNOG5XeGEzVnlteUV0NDlVaVpVbEJoOHlKdDUyNnRLci11WVFBbC13emdsM3gtdW04ZFY4MnJFSjkwMzk3TldLZG1HUTZ6MDFwbnYwRmwtNGtxOGdRSndRdF9wUUc3bG51VEM4Q3FYdXRXRjZoUVJyUl9xVG1ZVkZ0TnpWckhhX1ZCQkNLLUs0MkM2R05LQUtnUE5XWGpiZw?oc=5"
+---
+
+A Prefeitura Municipal de Itaúna publicou uma manifestação de solidariedade à família do goleiro Diógenes, que faleceu recentemente.
+
+*A informação é de Rádio Itatiaia. [Leia a matéria original](https://news.google.com/rss/articles/CBMiigJBVV95cUxOczZFWHY3OEVSUG5JUjNjU2tCZVUzQWo1S2RYVWhadTVmaF90YzZKeGlrLVJibFdoeHhjMnFZdG9HQjJKb1pHWVdVQjlIUmczOWtpQkwxU0lKSjN5a2UteVhBLXBseGZUdWNLSTg4dGhtcXVNOG5XeGEzVnlteUV0NDlVaVpVbEJoOHlKdDUyNnRLci11WVFBbC13emdsM3gtdW04ZFY4MnJFSjkwMzk3TldLZG1HUTZ6MDFwbnYwRmwtNGtxOGdRSndRdF9wUUc3bG51VEM4Q3FYdXRXRjZoUVJyUl9xVG1ZVkZ0TnpWckhhX1ZCQkNLLUs0MkM2R05LQUtnUE5XWGpiZw?oc=5).*
