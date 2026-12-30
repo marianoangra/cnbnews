@@ -1,0 +1,11 @@
+---
+title: "Coleta domiciliar em Rio Claro não ocorre em bairros e Prefeitura emite comunicado oficial"
+date: 2026-12-30T00:02:09.993524-03:00
+description: "A prefeitura de Rio Claro informou que a coleta de lixo residencial não é realizada em alguns bairros da cidade."
+fonte: "Jornal Cidade"
+fonte_url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGRjU1E1Q3RoeUMySFFuY1J0LS1haW10Wlg3N0ZheE9mTWJ3d0Z4ajhNTlFHQnJhR1RaT3pmV0VORHZrNDBFNW9RMk5kbHJNZzJ4amtXQUFPMmRnTjFESndxOUt0UEpHak5XWUFZQVdOUXpFa2c3R2dCLWR5bUZYanhzNTg1bEdMMGtHQlZvbzVMS1FwRVNZ0gGcAUFVX3lxTFBSVmlxN2h5MUo2NmdGaThtUl9SemVRSnZVRFIwcl9KZE1FZndUclM5TTl3WnZKbE8ydE9aTlE2UUlFaDA4eHpPQ2phVTc1YWp4SzI2cGl5SjFyVzJNcVZfdXhnbVZvRGwtRXFQRnBvMEVmRGM4ZXdNNFBtM0dISHlpWHRlRHVuaFEweGVPV2JvZGpyYXpsXzdTZGRrTg?oc=5"
+---
+
+De acordo com o comunicado oficial divulgado pela prefeitura, a coleta domiciliar de resíduos sólidos não está sendo executada em determinados bairros do município de Rio Claro.
+
+*A informação é de Jornal Cidade. [Leia a matéria original](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGRjU1E1Q3RoeUMySFFuY1J0LS1haW10Wlg3N0ZheE9mTWJ3d0Z4ajhNTlFHQnJhR1RaT3pmV0VORHZrNDBFNW9RMk5kbHJNZzJ4amtXQUFPMmRnTjFESndxOUt0UEpHak5XWUFZQVdOUXpFa2c3R2dCLWR5bUZYanhzNTg1bEdMMGtHQlZvbzVMS1FwRVNZ0gGcAUFVX3lxTFBSVmlxN2h5MUo2NmdGaThtUl9SemVRSnZVRFIwcl9KZE1FZndUclM5TTl3WnZKbE8ydE9aTlE2UUlFaDA4eHpPQ2phVTc1YWp4SzI2cGl5SjFyVzJNcVZfdXhnbVZvRGwtRXFQRnBvMEVmRGM4ZXdNNFBtM0dISHlpWHRlRHVuaFEweGVPV2JvZGpyYXpsXzdTZGRrTg?oc=5).*
