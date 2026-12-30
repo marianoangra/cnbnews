@@ -1,0 +1,11 @@
+---
+title: "Prefeitura de Teresina divulga terceira lista de convocados do Minha Casa, Minha Vida"
+date: 2026-12-30T12:48:44.296585-03:00
+description: "A prefeitura da cidade de Teresina publicou a terceira lista com os candidatos convocados para o programa Minha Casa, Minha Vida."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUJKcGhqVmdPbTdkVXRuVW1oWWZGc2U1Z0lNbk43bDBTMUZaeUM1VkdRREJhQ1NlM1NjQjVuNGZER1NCYWZKWFVYbEIyanVyNnh6YVJfR0pWSmZXM3dYVVgtRU1RaGFMelNfbHIxMWhiNEFsNFNrM2lxLTVEbXZ3SmFOVTA0eFR20gGXAUFVX3lxTE5mclN0YnJwZmpmOG5fQVhqQmJBQUpvTW5ZakIxT2Zhb0w3UTRSMDNFTnBfZDc5eHEyTXlfRVFaRGhnQVVEcnZJeHp2ZE05UmE4WlNENFZ3c0t4c3pLaWJFczdjNW1lTnljYzNzaC1SWnlnZnlBYmtBNXkzMmxnSHpIUEduUnQ5QWU5WFE2QkZFYWdndWhWWkE?oc=5"
+---
+
+A Prefeitura Municipal de Teresina divulgou na última semana a terceira lista de pessoas convocadas pelo programa Minha Casa, Minha Vida.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUJKcGhqVmdPbTdkVXRuVW1oWWZGc2U1Z0lNbk43bDBTMUZaeUM1VkdRREJhQ1NlM1NjQjVuNGZER1NCYWZKWFVYbEIyanVyNnh6YVJfR0pWSmZXM3dYVVgtRU1RaGFMelNfbHIxMWhiNEFsNFNrM2lxLTVEbXZ3SmFOVTA0eFR20gGXAUFVX3lxTE5mclN0YnJwZmpmOG5fQVhqQmJBQUpvTW5ZakIxT2Zhb0w3UTRSMDNFTnBfZDc5eHEyTXlfRVFaRGhnQVVEcnZJeHp2ZE05UmE4WlNENFZ3c0t4c3pLaWJFczdjNW1lTnljYzNzaC1SWnlnZnlBYmtBNXkzMmxnSHpIUEduUnQ5QWU5WFE2QkZFYWdndWhWWkE?oc=5).*
