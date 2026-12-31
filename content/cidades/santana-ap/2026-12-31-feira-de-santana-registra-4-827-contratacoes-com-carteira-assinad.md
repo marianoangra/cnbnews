@@ -1,0 +1,11 @@
+---
+title: "Feira de Santana registra 4.827 contratações com carteira assinada em novembro"
+date: 2026-12-31T19:55:07.625670-03:00
+description: "A cidade de Feira de Santana teve 4.827 novas contratações com carteira assinada no mês de novembro."
+fonte: "Prefeitura Municipal de Feira de Santana"
+fonte_url: "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNFdmajU4anhkWmNDY0J6ZzNkMU5QbGdGVGVlVHRSdkhDcjRPNGdNWFNYbjBxWEpuZ2JhazZBemM3REQ3dHo4WVBHZkp0bUhFc1Q4N1ZUMFE0WDdFVEJZd2RUMHlGYzNBMFVCblNlQzNtRVFHYjNaOWh0aUtQTjgtTEIwdGkwME5KclNKa1hWblk3QnRwMHFvc3VqajRwc1g1eDdGeWVZX0E4OEk3VXlsR2lUR3dfR0FVcXc0WWU1V2JCaHAwdUdTUmIydjhHbVoyOENhTDZKT1N0U1h0aElBRzdBMjhHbnJIRkFSQUZHbjNLYTFJVGpmLS1HaXBlcWdlekFoc1pDc09admI2Vl8zM290eVZ3b1c2Z3RlTXZWS0E?oc=5"
+---
+
+Feira de Santana registrou um total de 4.827 contratações com carteira assinada durante o mês de novembro, segundo dados da prefeitura.
+
+*A informação é de Prefeitura Municipal de Feira de Santana. [Leia a matéria original](https://news.google.com/rss/articles/CBMioAJBVV95cUxPNFdmajU4anhkWmNDY0J6ZzNkMU5QbGdGVGVlVHRSdkhDcjRPNGdNWFNYbjBxWEpuZ2JhazZBemM3REQ3dHo4WVBHZkp0bUhFc1Q4N1ZUMFE0WDdFVEJZd2RUMHlGYzNBMFVCblNlQzNtRVFHYjNaOWh0aUtQTjgtTEIwdGkwME5KclNKa1hWblk3QnRwMHFvc3VqajRwc1g1eDdGeWVZX0E4OEk3VXlsR2lUR3dfR0FVcXc0WWU1V2JCaHAwdUdTUmIydjhHbVoyOENhTDZKT1N0U1h0aElBRzdBMjhHbnJIRkFSQUZHbjNLYTFJVGpmLS1HaXBlcWdlekFoc1pDc09admI2Vl8zM290eVZ3b1c2Z3RlTXZWS0E?oc=5).*
