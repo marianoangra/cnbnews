@@ -1,0 +1,11 @@
+---
+title: "Prazo para credenciamento de imóveis na Prefeitura de Canoas é prorrogado"
+date: 2026-12-31T09:09:29.664806-03:00
+description: "A Prefeitura de Canoas estendeu o prazo para credenciar imóveis que serão adquiridos pelo município."
+fonte: "abc+"
+fonte_url: "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSHpWOE1kdHpTdDRzdHVyZHh4RXItU1BVdzZlUkdLUFFLOTdvdGZtRWxkRTN6V0hsS0JLblItNmVxOElzbGg2dEhOcktaMm9SVm9mcUVvQVdlQ3BVcXNMUEtlczBjOFZmRE16dDBFMG9maE1DR2tHTlkxU3VxaU12ODBidHE3aFcyT3FtZWNRY2FEYmdzbDJYRE9mZGEyNVozejE3Q1dyUnR5bWJPV2Iyd3g3TWhycTlSbElKS0Z4andZeGxQX3BpT01MZl93WkdGYlVYLTZXTzNQZWl4RENZR2laTVd4NVB2X2Y2ZlA2MnlaVW9hRjRsY1B0SXJEUS1fOS1xSGNNQzJHeFhYZ0JmUVU3N3F2cHltSnAxcnVFZXA?oc=5"
+---
+
+O governo municipal da cidade de Canoas decidiu prorrogar o período em que os imóveis devem ser credenciados antes de serem adquiridos pela prefeitura.
+
+*A informação é de abc+. [Leia a matéria original](https://news.google.com/rss/articles/CBMioAJBVV95cUxQSHpWOE1kdHpTdDRzdHVyZHh4RXItU1BVdzZlUkdLUFFLOTdvdGZtRWxkRTN6V0hsS0JLblItNmVxOElzbGg2dEhOcktaMm9SVm9mcUVvQVdlQ3BVcXNMUEtlczBjOFZmRE16dDBFMG9maE1DR2tHTlkxU3VxaU12ODBidHE3aFcyT3FtZWNRY2FEYmdzbDJYRE9mZGEyNVozejE3Q1dyUnR5bWJPV2Iyd3g3TWhycTlSbElKS0Z4andZeGxQX3BpT01MZl93WkdGYlVYLTZXTzNQZWl4RENZR2laTVd4NVB2X2Y2ZlA2MnlaVW9hRjRsY1B0SXJEUS1fOS1xSGNNQzJHeFhYZ0JmUVU3N3F2cHltSnAxcnVFZXA?oc=5).*
