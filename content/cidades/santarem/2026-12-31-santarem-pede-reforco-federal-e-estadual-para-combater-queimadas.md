@@ -1,0 +1,11 @@
+---
+title: "Santarém pede reforço federal e estadual para combater queimadas"
+date: 2026-12-31T05:18:12.269859-03:00
+description: "A prefeitura de Santarém solicita apoio governamental para continuar ações contra as queimadas."
+fonte: "Prefeitura de Santarém"
+fonte_url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFg2U2pQTFZ2Rk5IbC1MY3ZueV9uV2N4WFh6UmN2U2hOcEx4MnFQMVFFdTNqcTdFNnlkRDBFbnJLWG5JdG5mUm90ZnR5bVlVd05VZldMYy1pRFFMRmk1TnpVSWFjd0RVbDlWSVo0VW8teHJrWkt1Zm1iNURjOUIzcmMwd2NsNVhTNWthMWhKb3dhVG1jZ0RNVzVqWWdpR1g4eExiamlYZmVXcUY0MWgtSEJCUmxhRTBRMzJrTE9jQ2VpUEZnOExEUV9yYTlTNDY1MmlXcWg2V1JkVnJFSW43a25FZXNCemZzODM2MXJjd3UyY1FzNEo1VzVpY3ROSV9GWFpR?oc=5"
+---
+
+A administração municipal de Santarém está solicitando ao governo federal e estadual o reforço e continuidade do apoio necessário no combate às queimadas.
+
+*A informação é de Prefeitura de Santarém. [Leia a matéria original](https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFg2U2pQTFZ2Rk5IbC1MY3ZueV9uV2N4WFh6UmN2U2hOcEx4MnFQMVFFdTNqcTdFNnlkRDBFbnJLWG5JdG5mUm90ZnR5bVlVd05VZldMYy1pRFFMRmk1TnpVSWFjd0RVbDlWSVo0VW8teHJrWkt1Zm1iNURjOUIzcmMwd2NsNVhTNWthMWhKb3dhVG1jZ0RNVzVqWWdpR1g4eExiamlYZmVXcUY0MWgtSEJCUmxhRTBRMzJrTE9jQ2VpUEZnOExEUV9yYTlTNDY1MmlXcWg2V1JkVnJFSW43a25FZXNCemZzODM2MXJjd3UyY1FzNEo1VzVpY3ROSV9GWFpR?oc=5).*

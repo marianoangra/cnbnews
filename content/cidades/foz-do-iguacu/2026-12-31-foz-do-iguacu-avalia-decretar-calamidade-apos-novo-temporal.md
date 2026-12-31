@@ -1,0 +1,12 @@
+---
+title: "Foz do Iguaçu avalia decretar calamidade após novo temporal"
+date: 2026-12-31T04:54:09.113668-03:00
+description: "A prefeitura de Foz do Iguaçu está analisando a possibilidade de declarar estado de calamidade pública devido ao recente evento climático."
+fonte: "Banda B"
+fonte_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXA5a2ZQUWprY2o1NHc0aFhuampHREJVT3hLVVVOZE9mek4teFUwbXVLeWtuVVNlUjZpLTh6RTAwU3lsRUZQOGZhOXQxNnFUS05FbU5VT2lnS2tJUVZ5ZjlXY3l1Yk1NVkg5WjF3bjBvT0RMc1FGTDBpR0I5ZFBRYlU1bGN2TUhfc1ZSLWxfWXlEckZNTWVWVmxtc0c1N3RLRjNCUGRHeUptSWloSFZyalZTdVhEX1ZJOHM0Q2dR0gHDAUFVX3lxTE1pd2FqQ3Nfb2hpUW5ROURJeVB5MGczeUFycTNHcnJxTVRzUVRhcjdSU2tMdkFuNEhiV2duNHlXOWhFVVJHLWxNcFMwNmNPaWxjd2lUX0NBVnVnY3RnZVluNGJudXZwUFhKZ01JTzE4azZZTFVMTGtmUXJ0bTZzbC1fdG1JTFpEMkFXa2JkejNWRVMtOGs4OWljZWRUYkl5OVBMSnFrME44N09RR21oVEJMZ0EtaFdKSzFwaTc5eVFxT0l2TQ?oc=5"
+foto_banco: "/fotos/foz-do-iguacu/foz-do-iguacu-05.jpg"
+---
+
+Após um novo temporal atingir a região, a Prefeitura de Foz do Iguaçu avalia se deve ser decretado estado de calamidade pública para mitigar os impactos causados pelo fenômeno meteorológico.
+
+*A informação é de Banda B. [Leia a matéria original](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXA5a2ZQUWprY2o1NHc0aFhuampHREJVT3hLVVVOZE9mek4teFUwbXVLeWtuVVNlUjZpLTh6RTAwU3lsRUZQOGZhOXQxNnFUS05FbU5VT2lnS2tJUVZ5ZjlXY3l1Yk1NVkg5WjF3bjBvT0RMc1FGTDBpR0I5ZFBRYlU1bGN2TUhfc1ZSLWxfWXlEckZNTWVWVmxtc0c1N3RLRjNCUGRHeUptSWloSFZyalZTdVhEX1ZJOHM0Q2dR0gHDAUFVX3lxTE1pd2FqQ3Nfb2hpUW5ROURJeVB5MGczeUFycTNHcnJxTVRzUVRhcjdSU2tMdkFuNEhiV2duNHlXOWhFVVJHLWxNcFMwNmNPaWxjd2lUX0NBVnVnY3RnZVluNGJudXZwUFhKZ01JTzE4azZZTFVMTGtmUXJ0bTZzbC1fdG1JTFpEMkFXa2JkejNWRVMtOGs4OWljZWRUYkl5OVBMSnFrME44N09RR21oVEJMZ0EtaFdKSzFwaTc5eVFxT0l2TQ?oc=5).*
