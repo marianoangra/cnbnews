@@ -1,0 +1,11 @@
+---
+title: "Onça ataca cachorro em Breves causando alerta entre tutores"
+date: 2026-12-31T16:34:52.983719-03:00
+description: "Uma onça foi observada atacando um cachorro na região de Breves, gerando preocupação nos proprietários dos animais."
+fonte: "DOL"
+fonte_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmhkZVZwVVI3OThQeFV3SjJDTTZ5eS1NV21OYmp3S2s0SUNpbGxFV0VmMDJPU0xLSWdSRkxIME14LXcxYzdyTVQ4QWRVbXpnM2xRWkhUQzQ3V05tQXo5ZHN0dlNJWC0ydVNvTG9BaDNoX21BQUkxeEVmcHdtckQ2Z084blVZRmRyTWd6ZTZsQkhSS0NzQ2dQY1dBN1QyOGxZODg0MGlMNTPSAagBQVVfeXFMTUJoZGVWcFVSNzk4UHhVd0oyQ002eXktTVdtTmJqd0trNElDaWxsRVdFZjAyT1NMS0lnUkZMSDBNeC13MWM3ck1UOEFkVW16ZzNsUVpIVEM0N1dObUF6OWRzdHZTSVgtMnVTb0xvQWgzaF9tQUFJMXhFZnB3bXJENmdPOG5VWUZkck1nemU2bEJIUktDc0NnUGNXQTdUMjhsWTg4NDBpTDUz?oc=5"
+---
+
+Em uma situação recente, uma onça foi vista atacando um cachorro em área da cidade de Breves, levantando alertas entre os tutores locais sobre a possibilidade de contato com o animal.
+
+*A informação é de DOL. [Leia a matéria original](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmhkZVZwVVI3OThQeFV3SjJDTTZ5eS1NV21OYmp3S2s0SUNpbGxFV0VmMDJPU0xLSWdSRkxIME14LXcxYzdyTVQ4QWRVbXpnM2xRWkhUQzQ3V05tQXo5ZHN0dlNJWC0ydVNvTG9BaDNoX21BQUkxeEVmcHdtckQ2Z084blVZRmRyTWd6ZTZsQkhSS0NzQ2dQY1dBN1QyOGxZODg0MGlMNTPSAagBQVVfeXFMTUJoZGVWcFVSNzk4UHhVd0oyQ002eXktTVdtTmJqd0trNElDaWxsRVdFZjAyT1NMS0lnUkZMSDBNeC13MWM3ck1UOEFkVW16ZzNsUVpIVEM0N1dObUF6OWRzdHZTSVgtMnVTb0xvQWgzaF9tQUFJMXhFZnB3bXJENmdPOG5VWUZkck1nemU2bEJIUktDc0NnUGNXQTdUMjhsWTg4NDBpTDUz?oc=5).*
