@@ -1,0 +1,12 @@
+---
+title: "Barco de pesca encontrado virado a 10 km da costa entre Arraial do Cabo e Cabo Frio"
+date: 2026-12-31T22:09:24.736023-03:00
+description: "Um barco de pesca foi localizado virado a aproximadamente 10 quilômetros da costa, na região que abrange Arraial do Cabo e Cabo Frio, com pelo menos três pessoas desaparecidas."
+fonte: "G1"
+fonte_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0dWUkl3MUtHVm5CdkxvUjVrMlplYWdqalV0R3RGRGczSXV5TUxqeVh1TjNWdE5rMlpYTHdxZjdpSlp6RlFBRGZ2WHZ6S01qVFotcWRDWnFyT0tfVEZ6UGMyVUNSM1NCSjJIZzhqMkc1XzltWUpaUjgzekhvdmoxczFKd3YxdzZ0UDZhNjA4OUhvdmxTQnJmbmxscFZQZFVGQm5CUkpMb0pxZVF4MU52dXRn0gHAAUFVX3lxTE5jZ3dwdThUSGtvdFdGQTBTc1I3TjhMMnR0UG9sWk9Wam1OTEVoZFloWHZSMFlKcnA3djVNd3B2R2JGNDk1c2tBMjRXOFFKM1N4Z2JSY3dVSTNrY0xzMmdMeWdIZVMwYjhEeENpWWNJaktDdV9rcTNKRzNRN0xTeFVpMzVZTVUtYVh3MzNJa0lnUzNJb3VYMUFCM0g2MFBucG1kQ19tNk9FQURSaGMxU2FudmtaR2JjS05YME9KbTJqSQ?oc=5"
+foto_banco: "/fotos/arraial-do-cabo/arraial-do-cabo-09.jpg"
+---
+
+Um barco de pesca foi encontrado virado a cerca de 10 quilômetros da costa entre as cidades de Arraial do Cabo e Cabo Frio.
+
+*A informação é de G1. [Leia a matéria original](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0dWUkl3MUtHVm5CdkxvUjVrMlplYWdqalV0R3RGRGczSXV5TUxqeVh1TjNWdE5rMlpYTHdxZjdpSlp6RlFBRGZ2WHZ6S01qVFotcWRDWnFyT0tfVEZ6UGMyVUNSM1NCSjJIZzhqMkc1XzltWUpaUjgzekhvdmoxczFKd3YxdzZ0UDZhNjA4OUhvdmxTQnJmbmxscFZQZFVGQm5CUkpMb0pxZVF4MU52dXRn0gHAAUFVX3lxTE5jZ3dwdThUSGtvdFdGQTBTc1I3TjhMMnR0UG9sWk9Wam1OTEVoZFloWHZSMFlKcnA3djVNd3B2R2JGNDk1c2tBMjRXOFFKM1N4Z2JSY3dVSTNrY0xzMmdMeWdIZVMwYjhEeENpWWNJaktDdV9rcTNKRzNRN0xTeFVpMzVZTVUtYVh3MzNJa0lnUzNJb3VYMUFCM0g2MFBucG1kQ19tNk9FQURSaGMxU2FudmtaR2JjS05YME9KbTJqSQ?oc=5).*
