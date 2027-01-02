@@ -1,0 +1,11 @@
+---
+title: "Jequié recebe show pirotécnico e apresentações musicais na Praça Rui Barbosa com milhares de participantes"
+date: 2027-01-02T00:01:05.118682-03:00
+description: "A Prefeitura de Jequié realizou evento com música ao ar livre e fogos de artifício na praia pública que atraiu grande número de pessoas."
+fonte: "Prefeitura Municipal de Jequié"
+fonte_url: "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbU9EaWNCNElibGZzc2NuRFFnT1Z5NEpiWWNCX081a3hPaV9GMUk5LTVZOWFJMlItQkZqZnFwc3dYNnBDU1l4T1poOE0yeGpid09ralhadVdlYmN5YnFZT1ZYdVU5Uk1DZ3hSRlRCdlRETmJGSDZ3V3dTbjVnc2Y2bkRDTF93Wk5maXREUmhWdi0tTjJzNVN0RW05dzQ4THVyOVlWUUVzTmRaaXctLVRJU01lSXFaQXNkVkxHZWQ2b3lvR0twN3ExZHBWZDFEckd2QXN6UFdNNjZFZks2VTBaS1AxdFJqUDdDQlJkX2twZGFkY3dpaGhJRkVPOXlNTk1jWmhaTDd1ZHpMWHZKekRuVDdyTmNkZkFwLVdiOW5UV1JrUQ?oc=5"
+---
+
+O município de Jequié promoveu uma festa com apresentações musicais e um show pirotécnico na Praça Rui Barbosa, atraindo milhares de participantes durante o evento.
+
+*A informação é de Prefeitura Municipal de Jequié. [Leia a matéria original](https://news.google.com/rss/articles/CBMiogJBVV95cUxQbU9EaWNCNElibGZzc2NuRFFnT1Z5NEpiWWNCX081a3hPaV9GMUk5LTVZOWFJMlItQkZqZnFwc3dYNnBDU1l4T1poOE0yeGpid09ralhadVdlYmN5YnFZT1ZYdVU5Uk1DZ3hSRlRCdlRETmJGSDZ3V3dTbjVnc2Y2bkRDTF93Wk5maXREUmhWdi0tTjJzNVN0RW05dzQ4THVyOVlWUUVzTmRaaXctLVRJU01lSXFaQXNkVkxHZWQ2b3lvR0twN3ExZHBWZDFEckd2QXN6UFdNNjZFZks2VTBaS1AxdFJqUDdDQlJkX2twZGFkY3dpaGhJRkVPOXlNTk1jWmhaTDd1ZHpMWHZKekRuVDdyTmNkZkFwLVdiOW5UV1JrUQ?oc=5).*
